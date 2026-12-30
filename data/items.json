@@ -69484,15 +69484,18 @@
     ],
     "value": 500,
     "hasIcon": true,
-    "imageUrl": null,
+    "imageUrl": "https://cdn.pokopiapi.com/images/items/appley-blender.png",
     "hardness": {
       "durability": 200,
       "rockSmash": "普通",
       "cut": "无法破坏"
     },
-    "contentSource": "free-update",
+    "contentSource": "event",
     "x": 13,
-    "y": 15
+    "y": 15,
+    "locations": [
+      "Pokémon Center exchange (15 Syrupy Apples)"
+    ]
   },
   {
     "id": 525,
@@ -69517,15 +69520,18 @@
     ],
     "value": 500,
     "hasIcon": true,
-    "imageUrl": null,
+    "imageUrl": "https://cdn.pokopiapi.com/images/items/cooking-utensils.png",
     "hardness": {
       "durability": 200,
       "rockSmash": "普通",
       "cut": "无法破坏"
     },
-    "contentSource": "free-update",
+    "contentSource": "event",
     "x": 14,
-    "y": 15
+    "y": 15,
+    "locations": [
+      "Pokémon Center exchange (10 Syrupy Apples)"
+    ]
   },
   {
     "id": 526,
@@ -69549,15 +69555,18 @@
     ],
     "value": 500,
     "hasIcon": true,
-    "imageUrl": null,
+    "imageUrl": "https://cdn.pokopiapi.com/images/items/dipplin-mixing-bowl.png",
     "hardness": {
       "durability": 200,
       "rockSmash": "普通",
       "cut": "无法破坏"
     },
-    "contentSource": "free-update",
+    "contentSource": "event",
     "x": 15,
-    "y": 15
+    "y": 15,
+    "locations": [
+      "Pokémon Center exchange (15 Syrupy Apples)"
+    ]
   },
   {
     "id": 527,
@@ -69581,15 +69590,18 @@
     ],
     "value": 500,
     "hasIcon": true,
-    "imageUrl": null,
+    "imageUrl": "https://cdn.pokopiapi.com/images/items/kitchen-scale.png",
     "hardness": {
       "durability": 200,
       "rockSmash": "普通",
       "cut": "无法破坏"
     },
-    "contentSource": "free-update",
+    "contentSource": "event",
     "x": 16,
-    "y": 15
+    "y": 15,
+    "locations": [
+      "Pokémon Center exchange (15 Syrupy Apples)"
+    ]
   },
   {
     "id": 532,
@@ -69609,10 +69621,13 @@
     ],
     "value": 10,
     "hasIcon": true,
-    "imageUrl": null,
-    "contentSource": "free-update",
+    "imageUrl": "https://cdn.pokopiapi.com/images/items/pumpkin-candy.png",
+    "contentSource": "event",
     "x": 1,
-    "y": 16
+    "y": 16,
+    "locations": [
+      "Gift for surprising Pokémon with Camouflage during the event"
+    ]
   },
   {
     "id": 534,
@@ -69634,15 +69649,18 @@
     ],
     "value": 500,
     "hasIcon": true,
-    "imageUrl": null,
+    "imageUrl": "https://cdn.pokopiapi.com/images/items/apple-pie.png",
     "hardness": {
       "durability": 200,
       "rockSmash": "普通",
       "cut": "普通"
     },
-    "contentSource": "free-update",
+    "contentSource": "event",
     "x": 3,
-    "y": 16
+    "y": 16,
+    "locations": [
+      "Pokémon Center exchange (10 Syrupy Apples)"
+    ]
   },
   {
     "id": 535,
@@ -69759,15 +69777,18 @@
     ],
     "value": 500,
     "hasIcon": true,
-    "imageUrl": null,
+    "imageUrl": "https://cdn.pokopiapi.com/images/items/pumpkin-lantern.png",
     "hardness": {
       "durability": 300,
       "rockSmash": "普通",
       "cut": "普通"
     },
-    "contentSource": "free-update",
+    "contentSource": "event",
     "x": 17,
-    "y": 16
+    "y": 16,
+    "locations": [
+      "Pokémon Center exchange (2 Pumpkin candy)"
+    ]
   },
   {
     "id": 551,
@@ -69792,15 +69813,18 @@
     ],
     "value": 500,
     "hasIcon": true,
-    "imageUrl": null,
+    "imageUrl": "https://cdn.pokopiapi.com/images/items/pumpkin-lantern-tower.png",
     "hardness": {
       "durability": 400,
       "rockSmash": "普通",
       "cut": "普通"
     },
-    "contentSource": "free-update",
+    "contentSource": "event",
     "x": 18,
-    "y": 16
+    "y": 16,
+    "locations": [
+      "Pokémon Center exchange (2 Pumpkin candy)"
+    ]
   },
   {
     "id": 552,
@@ -69825,15 +69849,18 @@
     ],
     "value": 500,
     "hasIcon": true,
-    "imageUrl": null,
+    "imageUrl": "https://cdn.pokopiapi.com/images/items/trevenant-streetlight.png",
     "hardness": {
       "durability": 400,
       "rockSmash": "普通",
       "cut": "普通"
     },
-    "contentSource": "free-update",
+    "contentSource": "event",
     "x": 19,
-    "y": 16
+    "y": 16,
+    "locations": [
+      "Pokémon Center exchange (2 Pumpkin candy)"
+    ]
   },
   {
     "id": 553,
@@ -69855,15 +69882,18 @@
     ],
     "value": 500,
     "hasIcon": true,
-    "imageUrl": null,
+    "imageUrl": "https://cdn.pokopiapi.com/images/items/ghost-smoke-projector.png",
     "hardness": {
       "durability": 300,
       "rockSmash": "普通",
       "cut": "无法破坏"
     },
-    "contentSource": "free-update",
+    "contentSource": "event",
     "x": 0,
-    "y": 17
+    "y": 17,
+    "locations": [
+      "Pokémon Center exchange (3 Pumpkin candy)"
+    ]
   },
   {
     "id": 554,
@@ -69909,15 +69939,18 @@
     ],
     "value": 500,
     "hasIcon": true,
-    "imageUrl": null,
+    "imageUrl": "https://cdn.pokopiapi.com/images/items/candy-bucket.png",
     "hardness": {
       "durability": 200,
       "rockSmash": "普通",
       "cut": "无法破坏"
     },
-    "contentSource": "free-update",
+    "contentSource": "event",
     "x": 1,
-    "y": 17
+    "y": 17,
+    "locations": [
+      "Pokémon Center exchange (2 Pumpkin candy)"
+    ]
   },
   {
     "id": 556,
@@ -69942,15 +69975,18 @@
     ],
     "value": 500,
     "hasIcon": true,
-    "imageUrl": null,
+    "imageUrl": "https://cdn.pokopiapi.com/images/items/huge-table.png",
     "hardness": {
       "durability": 800,
       "rockSmash": "普通",
       "cut": "普通"
     },
-    "contentSource": "free-update",
+    "contentSource": "event",
     "x": 2,
-    "y": 17
+    "y": 17,
+    "locations": [
+      "Pokémon Center exchange (1 Pumpkin candy)"
+    ]
   },
   {
     "id": 557,
@@ -69975,15 +70011,18 @@
     ],
     "value": 500,
     "hasIcon": true,
-    "imageUrl": null,
+    "imageUrl": "https://cdn.pokopiapi.com/images/items/cofagrigus-locker.png",
     "hardness": {
       "durability": 700,
       "rockSmash": "普通",
       "cut": "无法破坏"
     },
-    "contentSource": "free-update",
+    "contentSource": "event",
     "x": 3,
-    "y": 17
+    "y": 17,
+    "locations": [
+      "Pokémon Center exchange (3 Pumpkin candy)"
+    ]
   },
   {
     "id": 558,
@@ -70008,15 +70047,18 @@
     ],
     "value": 500,
     "hasIcon": true,
-    "imageUrl": null,
+    "imageUrl": "https://cdn.pokopiapi.com/images/items/fun-balloons.png",
     "hardness": {
       "durability": 300,
       "rockSmash": "普通",
       "cut": "普通"
     },
-    "contentSource": "free-update",
+    "contentSource": "event",
     "x": 4,
-    "y": 17
+    "y": 17,
+    "locations": [
+      "Pokémon Center exchange (2 Pumpkin candy)"
+    ]
   },
   {
     "id": 559,
@@ -70041,15 +70083,18 @@
     ],
     "value": 500,
     "hasIcon": true,
-    "imageUrl": null,
+    "imageUrl": "https://cdn.pokopiapi.com/images/items/eerie-statue.png",
     "hardness": {
       "durability": 1200,
       "rockSmash": "普通",
       "cut": "无法破坏"
     },
-    "contentSource": "free-update",
+    "contentSource": "event",
     "x": 5,
-    "y": 17
+    "y": 17,
+    "locations": [
+      "Pokémon Center exchange (3 Pumpkin candy)"
+    ]
   },
   {
     "id": 560,
@@ -70074,15 +70119,18 @@
     ],
     "value": 500,
     "hasIcon": true,
-    "imageUrl": null,
+    "imageUrl": "https://cdn.pokopiapi.com/images/items/harvest-basket.png",
     "hardness": {
       "durability": 300,
       "rockSmash": "普通",
       "cut": "普通"
     },
-    "contentSource": "free-update",
+    "contentSource": "event",
     "x": 6,
-    "y": 17
+    "y": 17,
+    "locations": [
+      "Pokémon Center exchange (10 Syrupy Apples)"
+    ]
   },
   {
     "id": 570,
@@ -71539,10 +71587,13 @@
     ],
     "value": 10,
     "hasIcon": true,
-    "imageUrl": null,
-    "contentSource": "free-update",
+    "imageUrl": "https://cdn.pokopiapi.com/images/items/syrupy-apple.png",
+    "contentSource": "event",
     "x": 10,
-    "y": 22
+    "y": 22,
+    "locations": [
+      "Syrupy Apple trees on Dream Islands"
+    ]
   },
   {
     "id": 709,
@@ -71560,10 +71611,13 @@
     "favorites": [],
     "value": 50,
     "hasIcon": true,
-    "imageUrl": null,
-    "contentSource": "free-update",
+    "imageUrl": "https://cdn.pokopiapi.com/images/items/syrupy-apple-seeds.png",
+    "contentSource": "event",
     "x": 11,
-    "y": 22
+    "y": 22,
+    "locations": [
+      "Pokémon Center exchange (5 seeds for 5 Syrupy Apples)"
+    ]
   },
   {
     "id": 710,
@@ -71587,15 +71641,18 @@
     ],
     "value": 10,
     "hasIcon": true,
-    "imageUrl": null,
+    "imageUrl": "https://cdn.pokopiapi.com/images/items/syrupy-apple-tree.png",
     "hardness": {
       "durability": 80,
       "rockSmash": "无法破坏",
       "cut": "普通"
     },
-    "contentSource": "free-update",
+    "contentSource": "event",
     "x": 11,
-    "y": 22
+    "y": 22,
+    "locations": [
+      "Grows from a small Syrupy Apple tree"
+    ]
   },
   {
     "id": 711,
@@ -71617,15 +71674,18 @@
     ],
     "value": 10,
     "hasIcon": true,
-    "imageUrl": null,
+    "imageUrl": "https://cdn.pokopiapi.com/images/items/small-syrupy-apple-tree.png",
     "hardness": {
       "durability": 80,
       "rockSmash": "无法破坏",
       "cut": "普通"
     },
-    "contentSource": "free-update",
+    "contentSource": "event",
     "x": 11,
-    "y": 22
+    "y": 22,
+    "locations": [
+      "Grows from a Syrupy Apple tree sapling"
+    ]
   },
   {
     "id": 712,
@@ -71647,15 +71707,18 @@
     ],
     "value": 10,
     "hasIcon": true,
-    "imageUrl": null,
+    "imageUrl": "https://cdn.pokopiapi.com/images/items/small-syrupy-apple-tree.png",
     "hardness": {
       "durability": 80,
       "rockSmash": "无法破坏",
       "cut": "普通"
     },
-    "contentSource": "free-update",
+    "contentSource": "event",
     "x": 11,
-    "y": 22
+    "y": 22,
+    "locations": [
+      "Grows from a Syrupy Apple tree sapling"
+    ]
   },
   {
     "id": 713,
@@ -71675,15 +71738,18 @@
     ],
     "value": 10,
     "hasIcon": true,
-    "imageUrl": null,
+    "imageUrl": "https://cdn.pokopiapi.com/images/items/syrupy-apple-tree-sapling.png",
     "hardness": {
       "durability": 40,
       "rockSmash": "无法破坏",
       "cut": "无法破坏"
     },
-    "contentSource": "free-update",
+    "contentSource": "event",
     "x": 11,
-    "y": 22
+    "y": 22,
+    "locations": [
+      "Grows from planted Syrupy Apple seeds"
+    ]
   },
   {
     "id": 714,
@@ -71703,15 +71769,18 @@
     ],
     "value": 10,
     "hasIcon": true,
-    "imageUrl": null,
+    "imageUrl": "https://cdn.pokopiapi.com/images/items/syrupy-apple-tree-sapling.png",
     "hardness": {
       "durability": 40,
       "rockSmash": "无法破坏",
       "cut": "无法破坏"
     },
-    "contentSource": "free-update",
+    "contentSource": "event",
     "x": 11,
-    "y": 22
+    "y": 22,
+    "locations": [
+      "Grows from planted Syrupy Apple seeds"
+    ]
   },
   {
     "id": 715,
@@ -71733,15 +71802,18 @@
     ],
     "value": 10,
     "hasIcon": true,
-    "imageUrl": null,
+    "imageUrl": "https://cdn.pokopiapi.com/images/items/syrupy-apple-tree-stump.png",
     "hardness": {
       "durability": 80,
       "rockSmash": "无法破坏",
       "cut": "普通"
     },
-    "contentSource": "free-update",
+    "contentSource": "event",
     "x": 12,
-    "y": 22
+    "y": 22,
+    "locations": [
+      "Left after cutting down a Syrupy Apple tree"
+    ]
   },
   {
     "id": 716,
