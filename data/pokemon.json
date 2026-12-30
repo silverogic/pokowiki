@@ -32117,7 +32117,7 @@
   {
     "id": 366,
     "index": 10008,
-    "nationalNumber": 10008,
+    "nationalNumber": 710,
     "slug": "pumpkaboo",
     "name": "南瓜精",
     "english": "Pumpkaboo",
@@ -32166,15 +32166,29 @@
     "descriptions": {
       "zh": "在这个世界游荡的灵魂会被装到南瓜精的身体里，启程前往另一个世界。"
     },
-    "imageUrl": null,
+    "imageUrl": "https://cdn.pokopiapi.com/images/pokemon/pumpkaboo.png",
     "contentSource": "event",
     "x": 16,
-    "y": 15
+    "y": 15,
+    "typeIcons": [
+      "https://cdn.pokopiapi.com/images/types/ghost.png",
+      "https://cdn.pokopiapi.com/images/types/grass.png"
+    ],
+    "specialtyIcons": [
+      null
+    ],
+    "habitatDetails": [
+      {
+        "name": "Puesto de truco o trato",
+        "rarity": 1,
+        "iconUrl": null
+      }
+    ]
   },
   {
     "id": 367,
     "index": 10009,
-    "nationalNumber": 10009,
+    "nationalNumber": 711,
     "slug": "gourgeist",
     "name": "南瓜怪人",
     "english": "Gourgeist",
@@ -32225,15 +32239,30 @@
     "descriptions": {
       "zh": "深夜时分，它身体里发出的诡异叫声似乎是死者在另一个世界里的痛苦哭声。"
     },
-    "imageUrl": null,
+    "imageUrl": "https://cdn.pokopiapi.com/images/pokemon/gourgeist.png",
     "contentSource": "event",
     "x": 17,
-    "y": 15
+    "y": 15,
+    "typeIcons": [
+      "https://cdn.pokopiapi.com/images/types/ghost.png",
+      "https://cdn.pokopiapi.com/images/types/grass.png"
+    ],
+    "specialtyIcons": [
+      null,
+      null
+    ],
+    "habitatDetails": [
+      {
+        "name": "Calabazas espeluznantes",
+        "rarity": 1,
+        "iconUrl": null
+      }
+    ]
   },
   {
     "id": 368,
     "index": 10010,
-    "nationalNumber": 10010,
+    "nationalNumber": 840,
     "slug": "applin",
     "name": "啃果虫",
     "english": "Applin",
@@ -32285,15 +32314,39 @@
     "descriptions": {
       "zh": "一出生就躲进了苹果中。一边吃果肉一边成长。进化方向因苹果的味道而定。"
     },
-    "imageUrl": null,
+    "imageUrl": "https://cdn.pokopiapi.com/images/pokemon/applin.png",
     "contentSource": "event",
     "x": 18,
-    "y": 15
+    "y": 15,
+    "typeIcons": [
+      "https://cdn.pokopiapi.com/images/types/grass.png",
+      "https://cdn.pokopiapi.com/images/types/dragon.png"
+    ],
+    "specialtyIcons": [
+      "https://cdn.pokopiapi.com/images/specialties/fertilize.png"
+    ],
+    "habitatDetails": [
+      {
+        "name": "Abundant apples",
+        "rarity": 1,
+        "iconUrl": null
+      },
+      {
+        "name": "Sweet apple pie",
+        "rarity": 1,
+        "iconUrl": null
+      },
+      {
+        "name": "Apple kitchen",
+        "rarity": 1,
+        "iconUrl": null
+      }
+    ]
   },
   {
     "id": 369,
     "index": 10011,
-    "nationalNumber": 10011,
+    "nationalNumber": 841,
     "slug": "flapple",
     "name": "苹裹龙",
     "english": "Flapple",
@@ -32344,15 +32397,30 @@
     "descriptions": {
       "zh": "啃果虫吃了酸苹果后进化而成。颊囊里储存着足以造成灼伤的强酸性液体。"
     },
-    "imageUrl": null,
+    "imageUrl": "https://cdn.pokopiapi.com/images/pokemon/flapple.png",
     "contentSource": "event",
     "x": 19,
-    "y": 15
+    "y": 15,
+    "typeIcons": [
+      "https://cdn.pokopiapi.com/images/types/grass.png",
+      "https://cdn.pokopiapi.com/images/types/dragon.png"
+    ],
+    "specialtyIcons": [
+      "https://cdn.pokopiapi.com/images/specialties/fertilize.png",
+      "https://cdn.pokopiapi.com/images/specialties/fly.png"
+    ],
+    "habitatDetails": [
+      {
+        "name": "Apple kitchen",
+        "rarity": 1,
+        "iconUrl": null
+      }
+    ]
   },
   {
     "id": 370,
     "index": 10012,
-    "nationalNumber": 10012,
+    "nationalNumber": 842,
     "slug": "appletun",
     "name": "丰蜜龙",
     "english": "Appletun",
@@ -32403,15 +32471,30 @@
     "descriptions": {
       "zh": "啃果虫吃了甜苹果后进化而成。以虫宝可梦为食，会从体内发出甜甜的香味引诱它们上钩。"
     },
-    "imageUrl": null,
+    "imageUrl": "https://cdn.pokopiapi.com/images/pokemon/appletun.png",
     "contentSource": "event",
     "x": 0,
-    "y": 16
+    "y": 16,
+    "typeIcons": [
+      "https://cdn.pokopiapi.com/images/types/grass.png",
+      "https://cdn.pokopiapi.com/images/types/dragon.png"
+    ],
+    "specialtyIcons": [
+      "https://cdn.pokopiapi.com/images/specialties/fertilize.png",
+      "https://cdn.pokopiapi.com/images/specialties/pulverize.png"
+    ],
+    "habitatDetails": [
+      {
+        "name": "Sweet apple pie",
+        "rarity": 1,
+        "iconUrl": null
+      }
+    ]
   },
   {
     "id": 371,
     "index": 10013,
-    "nationalNumber": 10013,
+    "nationalNumber": 1011,
     "slug": "dipplin",
     "name": "裹蜜虫",
     "english": "Dipplin",
@@ -32462,15 +32545,30 @@
     "descriptions": {
       "zh": "露出脑袋的外头虫与露出尾巴的里头虫互相帮助，一起生活在苹果里面。"
     },
-    "imageUrl": null,
+    "imageUrl": "https://cdn.pokopiapi.com/images/pokemon/dipplin.png",
     "contentSource": "event",
     "x": 1,
-    "y": 16
+    "y": 16,
+    "typeIcons": [
+      "https://cdn.pokopiapi.com/images/types/grass.png",
+      "https://cdn.pokopiapi.com/images/types/dragon.png"
+    ],
+    "specialtyIcons": [
+      "https://cdn.pokopiapi.com/images/specialties/fertilize.png",
+      "https://cdn.pokopiapi.com/images/specialties/recycle.png"
+    ],
+    "habitatDetails": [
+      {
+        "name": "Abundant apples",
+        "rarity": 2,
+        "iconUrl": null
+      }
+    ]
   },
   {
     "id": 372,
     "index": 10014,
-    "nationalNumber": 10014,
+    "nationalNumber": 1019,
     "slug": "hydrapple",
     "name": "蜜集大蛇",
     "english": "Hydrapple",
@@ -32521,10 +32619,25 @@
     "descriptions": {
       "zh": "７只蛇虫虫生活在由蜜糖制成的苹果中。由正中间的蛇虫虫负责发号施令。"
     },
-    "imageUrl": null,
+    "imageUrl": "https://cdn.pokopiapi.com/images/pokemon/hydrapple.png",
     "contentSource": "event",
     "x": 2,
-    "y": 16
+    "y": 16,
+    "typeIcons": [
+      "https://cdn.pokopiapi.com/images/types/grass.png",
+      "https://cdn.pokopiapi.com/images/types/dragon.png"
+    ],
+    "specialtyIcons": [
+      "https://cdn.pokopiapi.com/images/specialties/negotiate.png",
+      "https://cdn.pokopiapi.com/images/specialties/recycle.png"
+    ],
+    "habitatDetails": [
+      {
+        "name": "Abundant apples",
+        "rarity": 2,
+        "iconUrl": null
+      }
+    ]
   },
   {
     "id": 373,
@@ -32704,7 +32817,7 @@
   {
     "id": 376,
     "index": 20028,
-    "nationalNumber": 20028,
+    "nationalNumber": 592,
     "slug": "frillish-1",
     "name": "轻飘飘",
     "english": "Frillish",
@@ -32756,12 +32869,32 @@
     "imageUrl": null,
     "contentSource": "expansion-pass",
     "x": 13,
-    "y": 17
+    "y": 17,
+    "typeIcons": [
+      "https://cdn.pokopiapi.com/images/types/water.png",
+      "https://cdn.pokopiapi.com/images/types/ghost.png"
+    ],
+    "specialtyIcons": [],
+    "habitatDetails": [
+      {
+        "name": "Playing sailor",
+        "rarity": null,
+        "iconUrl": null
+      },
+      {
+        "name": "Ocean treasures",
+        "rarity": null,
+        "iconUrl": null
+      }
+    ],
+    "spawnZones": [
+      "Bubbly Basin"
+    ]
   },
   {
     "id": 377,
     "index": 20028,
-    "nationalNumber": 20028,
+    "nationalNumber": 592,
     "slug": "frillish-2",
     "name": "轻飘飘",
     "english": "Frillish",
@@ -32813,12 +32946,32 @@
     "imageUrl": null,
     "contentSource": "expansion-pass",
     "x": 14,
-    "y": 17
+    "y": 17,
+    "typeIcons": [
+      "https://cdn.pokopiapi.com/images/types/water.png",
+      "https://cdn.pokopiapi.com/images/types/ghost.png"
+    ],
+    "specialtyIcons": [],
+    "habitatDetails": [
+      {
+        "name": "Playing sailor",
+        "rarity": null,
+        "iconUrl": null
+      },
+      {
+        "name": "Ocean treasures",
+        "rarity": null,
+        "iconUrl": null
+      }
+    ],
+    "spawnZones": [
+      "Bubbly Basin"
+    ]
   },
   {
     "id": 378,
     "index": 20029,
-    "nationalNumber": 20029,
+    "nationalNumber": 593,
     "slug": "jellicent-1",
     "name": "胖嘟嘟",
     "english": "Jellicent",
@@ -32869,12 +33022,27 @@
     "imageUrl": null,
     "contentSource": "expansion-pass",
     "x": 15,
-    "y": 17
+    "y": 17,
+    "typeIcons": [
+      "https://cdn.pokopiapi.com/images/types/water.png",
+      "https://cdn.pokopiapi.com/images/types/ghost.png"
+    ],
+    "specialtyIcons": [],
+    "habitatDetails": [
+      {
+        "name": "Marine teatime",
+        "rarity": null,
+        "iconUrl": null
+      }
+    ],
+    "spawnZones": [
+      "Bubbly Basin"
+    ]
   },
   {
     "id": 379,
     "index": 20029,
-    "nationalNumber": 20029,
+    "nationalNumber": 593,
     "slug": "jellicent-2",
     "name": "胖嘟嘟",
     "english": "Jellicent",
@@ -32925,7 +33093,22 @@
     "imageUrl": null,
     "contentSource": "expansion-pass",
     "x": 16,
-    "y": 17
+    "y": 17,
+    "typeIcons": [
+      "https://cdn.pokopiapi.com/images/types/water.png",
+      "https://cdn.pokopiapi.com/images/types/ghost.png"
+    ],
+    "specialtyIcons": [],
+    "habitatDetails": [
+      {
+        "name": "Marine teatime",
+        "rarity": null,
+        "iconUrl": null
+      }
+    ],
+    "spawnZones": [
+      "Bubbly Basin"
+    ]
   },
   {
     "id": 380,
