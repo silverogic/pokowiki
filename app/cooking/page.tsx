@@ -6,10 +6,10 @@ import { FC, Fragment, useEffect, useMemo, useState } from "react";
 
 import { ItemIcon, PageTitle } from "@/components";
 import { CookingData, CookingEntry, ItemDataById } from "@/data";
-import { Link, TableCommonProps, useI18n } from "@/utils";
+import { Link, TableCommonProps, translateGameTerm, useI18n } from "@/utils";
 
 const CookingPage: FC = () => {
-  const { t, getItemDisplayName, getFavoriteDisplayName } = useI18n();
+  const { t, locale, getItemDisplayName, getFavoriteDisplayName } = useI18n();
   const [query, setQuery] = useState("");
 
   useEffect(() => {
@@ -28,13 +28,15 @@ const CookingPage: FC = () => {
         row.utensilName,
         utensil ? getItemDisplayName(utensil) : "",
         row.taste,
+        getFavoriteDisplayName(row.taste),
         row.boostMove,
+        translateGameTerm(row.boostMove, locale),
       ]
         .join(" ")
         .toLowerCase();
       return text.includes(q);
     });
-  }, [query, getItemDisplayName]);
+  }, [query, locale, getItemDisplayName, getFavoriteDisplayName]);
 
   const columns: TableColumnsType<CookingEntry> = [
     {
@@ -59,7 +61,7 @@ const CookingPage: FC = () => {
       },
     },
     {
-      title: "조리 도구",
+      title: t("cookingUtensil"),
       dataIndex: "utensilName",
       width: 170,
       render: (_val, row) => {
@@ -80,21 +82,21 @@ const CookingPage: FC = () => {
       },
     },
     {
-      title: "맛",
+      title: t("cookingTaste"),
       dataIndex: "taste",
       width: 120,
       render: (taste: string) => (taste ? <Tag color="gold">{getFavoriteDisplayName(taste)}</Tag> : "—"),
     },
     {
-      title: "강화 기술 / 효과",
+      title: t("cookingEffect"),
       dataIndex: "boostMove",
       width: 180,
       render: (move: string, row) => (
         <div className="flex flex-wrap items-center gap-1">
-          {move ? <Tag color="blue">{move}</Tag> : null}
-          {row.boostLevel ? <Tag color="purple">{row.boostLevel}</Tag> : null}
-          {row.boostCount ? <span className="text-xs text-gray-500">{row.boostCount}회</span> : null}
-          {row.surfMinutes ? <span className="text-xs text-gray-500">{row.surfMinutes}분</span> : null}
+          {move ? <Tag color="blue">{translateGameTerm(move, locale)}</Tag> : null}
+          {row.boostLevel ? <Tag color="purple">{translateGameTerm(row.boostLevel, locale)}</Tag> : null}
+          {row.boostCount ? <span className="text-xs text-gray-500">×{row.boostCount}</span> : null}
+          {row.surfMinutes ? <span className="text-xs text-gray-500">{row.surfMinutes}m</span> : null}
         </div>
       ),
     },

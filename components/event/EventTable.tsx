@@ -5,7 +5,7 @@ import Image from "next/image";
 
 import { PokemonDataByName } from "@/data";
 import { Event } from "@/types";
-import { Link, TableCommonProps, TableTitle, useI18n } from "@/utils";
+import { Link, TableCommonProps, TableTitle, translateGameTerm, useI18n } from "@/utils";
 
 import { PokemonIconWithName } from "../pokemon";
 
@@ -48,7 +48,7 @@ const EventTitleCell = ({ row }: { row: Event }) => {
       )}
       {row.collectible && (
         <span className="text-xs text-gray-500">
-          {row.collectible}
+          {translateGameTerm(row.collectible, locale)}
           {row.exchangeCount ? ` · ${row.exchangeCount}` : ""}
         </span>
       )}

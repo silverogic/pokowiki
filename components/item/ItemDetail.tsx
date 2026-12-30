@@ -5,7 +5,7 @@ import { FC } from "react";
 
 import { HabitatData, ItemData, ItemDataByName, ItemDataBySlug, ShopData } from "@/data";
 import { Item } from "@/types";
-import { DescriptionsCommonProps2, Link, TranslationKey, useI18n } from "@/utils";
+import { DescriptionsCommonProps2, Link, SupportedLocale, TranslationKey, translateGameTerm, translateShopCondition, useI18n } from "@/utils";
 
 import { ItemIcon } from "./ItemIcon";
 import { ItemLink } from "./ItemLink";
@@ -18,7 +18,7 @@ const getDescriptions = (
   getItemCategoryDisplayName: (cat: string) => string,
   getFavoriteDisplayName: (fav?: string | null) => string,
   getLocationDisplayName: (loc?: string | null) => string,
-  locale: string,
+  locale: SupportedLocale,
 ): DescriptionsProps["items"] => [
   {
     key: "category",
@@ -28,7 +28,7 @@ const getDescriptions = (
   {
     key: "tag",
     label: t("tag"),
-    children: item.tag || item.label || "—",
+    children: translateGameTerm(item.tag || item.label, locale) || "—",
   },
   {
     key: "value",
@@ -58,12 +58,12 @@ const getDescriptions = (
               </Tag>
               {item.hardness.rockSmash ? (
                 <Tag color="orange">
-                  {t("rockSmash")}: {item.hardness.rockSmash}
+                  {t("rockSmash")}: {translateGameTerm(item.hardness.rockSmash, locale)}
                 </Tag>
               ) : null}
               {item.hardness.cut ? (
                 <Tag color="green">
-                  {t("cutMove")}: {item.hardness.cut}
+                  {t("cutMove")}: {translateGameTerm(item.hardness.cut, locale)}
                 </Tag>
               ) : null}
             </div>
@@ -323,11 +323,11 @@ export const ItemDetail: FC<IProps> = ({ item }) => {
               >
                 <div className="flex items-center justify-between gap-2">
                   <span className="font-semibold text-gray-800">
-                    {getLocationDisplayName(s.region) || s.region} · {s.shop}
+                    {getLocationDisplayName(s.region) || translateGameTerm(s.region, locale)} · {translateGameTerm(s.shop, locale)}
                   </span>
                   <Tag color={s.isRandom ? "orange" : "green"}>{s.price.toLocaleString()}</Tag>
                 </div>
-                {s.condition ? <div className="text-xs text-gray-500">{s.condition}</div> : null}
+                {s.condition ? <div className="text-xs text-gray-500">{translateShopCondition(s.condition, locale)}</div> : null}
               </div>
             ))}
           </div>

@@ -31,6 +31,7 @@ export interface DreamIslandEntry {
 export interface DittoMoveEntry {
   anchor: string;
   name: string;
+  korean?: string;
   japanese: string;
   english: string;
   tutor: string;
@@ -38,8 +39,11 @@ export interface DittoMoveEntry {
   category: string;
   habitatId: number | null;
   unlockCondition: string;
+  unlockConditionKo?: string;
   usage: string;
+  usageKo?: string;
   boostEffect: string;
+  boostEffectKo?: string;
 }
 
 export interface ShopStockItem {

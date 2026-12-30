@@ -1851,6 +1851,12 @@ export const ITEM_CATEGORY_TRANSLATIONS: Record<string, Record<SupportedLocale, 
 };
 
 export const FAVORITE_TRANSLATIONS: Record<string, Record<SupportedLocale, string>> = {
+  甜味: { zh: "甜味", en: "Sweet", ko: "단맛", ja: "甘い味" },
+  酸味: { zh: "酸味", en: "Sour", ko: "신맛", ja: "酸っぱい味" },
+  辣味: { zh: "辣味", en: "Spicy", ko: "매운맛", ja: "辛い味" },
+  苦味: { zh: "苦味", en: "Bitter", ko: "쓴맛", ja: "苦い味" },
+  涩味: { zh: "涩味", en: "Dry", ko: "떫은맛", ja: "渋い味" },
+  味道普通的: { zh: "味道普通的", en: "Plain", ko: "담백한 맛", ja: "ふつうの味" },
   交通工具: { zh: "交通工具", en: "Vehicle", ko: "탈것", ja: "乗り物" },
   会出声的: { zh: "会出声的", en: "Sound-making", ko: "소리가 나는", ja: "音が鳴る" },
   可爱的: { zh: "可爱的", en: "Cute", ko: "귀여운", ja: "かわいい" },

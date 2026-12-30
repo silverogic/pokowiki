@@ -8,6 +8,7 @@ import { EventData, HabitatDataById } from "@/data";
 import { Pokemon } from "@/types";
 import {
   DescriptionsCommonProps2,
+  SupportedLocale,
   TimeIcons,
   TranslationKey,
   TypeIcons,
@@ -15,6 +16,7 @@ import {
   getPokemonFullId,
   getPokemonFullName,
   renderId,
+  translateGameTerm,
   useI18n,
 } from "@/utils";
 
@@ -32,7 +34,7 @@ const getDescriptions = (
   getFavoriteDisplayName: (fav?: string | null) => string,
   getEnvironmentDisplayName: (env?: string | null) => string,
   getLocationDisplayName: (loc?: string | null) => string,
-  locale: string,
+  locale: SupportedLocale,
 ): DescriptionsProps["items"] => [
   {
     key: "dex",
@@ -127,7 +129,7 @@ const getDescriptions = (
             >
               <HabitatCell habitat={HabitatDataById[l]} />
               <div className="whitespace-normal">
-                （{HabitatDataById[l]?.pokemon?.find((p) => p.form === getPokemonFullName(pokemon))?.rarity || "普通"}，
+                （{translateGameTerm(HabitatDataById[l]?.pokemon?.find((p) => p.form === getPokemonFullName(pokemon))?.rarity || "普通", locale)}，
                 {HabitatDataById[l]?.detail?.map((d, i) => (
                   <Fragment key={i}>
                     {i === 0 ? null : "、"}

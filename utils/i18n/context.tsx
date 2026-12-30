@@ -149,9 +149,9 @@ export const I18nProvider: React.FC<{ children: ReactNode }> = ({ children }) =>
 
   const getPokemonCategory = (pokemon?: Pokemon | null): string => {
     if (!pokemon) return "";
-    if (locale === "ko" && pokemon.koreanCategory) return `${pokemon.koreanCategory}`;
-    if (locale === "en" && pokemon.englishCategory) return `${pokemon.englishCategory}`;
-    if (locale === "ja") return `${pokemon.category}ポケモン`;
+    if (locale === "ko") return pokemon.koreanCategory || (pokemon.category ? `${pokemon.category} 포켓몬` : "—");
+    if (locale === "en") return pokemon.englishCategory || (pokemon.category ? `${pokemon.category} Pokémon` : "—");
+    if (locale === "ja") return pokemon.category ? `${pokemon.category}ポケモン` : "—";
     return `${pokemon.category || "？？"}宝可梦`;
   };
 

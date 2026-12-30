@@ -10,7 +10,11 @@
     "habitatId": null,
     "unlockCondition": "序章在干巴巴荒野和杰尼龟交谈，从他身上学会水枪。",
     "usage": "滋润干旱的土壤，恢复枯萎的草、花和树，也能给田地浇水。",
-    "boostEffect": "喝汤后长按招式键，扩大浇水范围。"
+    "boostEffect": "喝汤后长按招式键，扩大浇水范围。",
+    "korean": "물대포",
+    "unlockConditionKo": "프롤로그에서 바싹바싹 황야의 꼬부기와 대화해 물대포를 배웁니다.",
+    "usageKo": "메마른 땅을 적셔 시든 풀·꽃·나무를 회복시키고 밭에 물을 줄 수 있습니다.",
+    "boostEffectKo": "수프를 마신 뒤 기술 버튼을 길게 누르면 물 뿌리기 범위가 넓어집니다."
   },
   {
     "anchor": "leafage",
@@ -23,7 +27,11 @@
     "habitatId": null,
     "unlockCondition": "用水枪恢复 10 丛枯萎的绿色草，完成妙蛙种子的心愿。",
     "usage": "让地面长出草，草的颜色由当地环境决定，可用来打造栖息地。",
-    "boostEffect": "吃沙拉后长按招式键，扩大长草范围，也能在岩石上长出苔藓、在水面长出浮萍。"
+    "boostEffect": "吃沙拉后长按招式键，扩大长草范围，也能在岩石上长出苔藓、在水面长出浮萍。",
+    "korean": "나뭇잎",
+    "unlockConditionKo": "물대포로 시든 풀 10포기를 회복시켜 이상해씨의 소원을 완료합니다.",
+    "usageKo": "땅에 풀을 자라게 합니다. 풀의 색은 지역 환경에 따라 달라지며 서식지 제작에 쓰입니다.",
+    "boostEffectKo": "샐러드를 먹은 뒤 기술 버튼을 길게 누르면 풀 생성 범위가 넓어지고 바위 이끼·물 위 부평초도 생성됩니다."
   },
   {
     "anchor": "cut",
@@ -36,7 +44,11 @@
     "habitatId": 2,
     "unlockCondition": "打造树荫的草丛，让飞天螳螂现身，再交给他 2 个结实的树枝。",
     "usage": "砍伐树木、藤蔓与草，破坏木制物件，也可用于收割作物。",
-    "boostEffect": "吃面包后可蓄力把斩击打得更远，并切断平时砍不断的障碍，例如锁链。"
+    "boostEffect": "吃面包后可蓄力把斩击打得更远，并切断平时砍不断的障碍，例如锁链。",
+    "korean": "풀베기",
+    "unlockConditionKo": "나무그늘 풀숲을 만들어 스라크를 부른 뒤 단단한 나뭇가지 2개를 건네줍니다.",
+    "usageKo": "나무·덩굴·풀을 베거나 목재 오브젝트를 부수고 작물을 수확할 수 있습니다.",
+    "boostEffectKo": "빵을 먹은 뒤 차지하면 참격 사거리가 늘어나고 사슬 등 평소 자를 수 없는 장애물도 절단합니다."
   },
   {
     "anchor": "rock-smash",
@@ -49,7 +61,11 @@
     "habitatId": 24,
     "unlockCondition": "打造健身区休息处，让快拳郎现身，再交给他 2 个石头。",
     "usage": "破坏泥土、石头、矿石与墙壁，可清除障碍、挖出材料或开辟道路。",
-    "boostEffect": "吃汉堡排后可蓄力破坏更坚硬的岩石。马铃薯汉堡排和多彩汉堡排的强化效果更强。"
+    "boostEffect": "吃汉堡排后可蓄力破坏更坚硬的岩石。马铃薯汉堡排和多彩汉堡排的强化效果更强。",
+    "korean": "바위깨기",
+    "unlockConditionKo": "트레이닝 구역 쉼터를 만들어 홍수몬을 부른 뒤 돌 2개를 건네줍니다.",
+    "usageKo": "흙·돌·광석·벽을 부숴 장애물을 치우거나 재료를 채굴하고 길을 엽니다.",
+    "boostEffectKo": "함바그를 먹은 뒤 차지하면 더 단단한 바위도 부술 수 있습니다(감자/컬러풀 함바그 효과 강화)."
   },
   {
     "anchor": "rototiller",
@@ -62,7 +78,10 @@
     "habitatId": null,
     "unlockCondition": "用水枪滋润螺钉地鼠附近的干旱土壤，完成他的心愿。",
     "usage": "将土地耕成可以播种的田地，也能将部分植物移到别处种植。",
-    "boostEffect": ""
+    "boostEffect": "",
+    "korean": "땅갈기",
+    "unlockConditionKo": "물대포로 두더류 주변의 메마른 땅을 적셔 소원을 완료합니다.",
+    "usageKo": "땅을 갈아 씨앗을 심을 수 있는 밭으로 만들고, 일부 식물을 다른 곳으로 옮겨 심습니다."
   },
   {
     "anchor": "jump",
@@ -75,7 +94,10 @@
     "habitatId": 185,
     "unlockCondition": "为鲤鱼王打造海钓场，让他住下。",
     "usage": "跳上高一格的地面，或跨过小范围障碍。",
-    "boostEffect": ""
+    "boostEffect": "",
+    "korean": "튀어오르기",
+    "unlockConditionKo": "바다 낚시터를 만들어 잉어킹이 정착하게 합니다.",
+    "usageKo": "한 칸 높은 지형으로 올라가거나 작은 장애물을 뛰어넘습니다."
   },
   {
     "anchor": "surf",
@@ -88,7 +110,11 @@
     "habitatId": null,
     "unlockCondition": "清除 80 个泥垢，完成拉普拉斯的心愿。",
     "usage": "变成拉普拉斯，在水面移动。习得攀瀑后还可借瀑布上升。",
-    "boostEffect": "吃冰沙后可在深水中维持拉普拉斯形态，自由上浮或下潜，并破坏土壤和岩石。"
+    "boostEffect": "吃冰沙后可在深水中维持拉普拉斯形态，自由上浮或下潜，并破坏土壤和岩石。",
+    "korean": "파도타기",
+    "unlockConditionKo": "진흙 80개를 치워 라프라스의 소원을 완료합니다.",
+    "usageKo": "라프라스로 변신해 물 위를 이동합니다. 폭포오르기를 배우면 폭포도 거슬러 올라갑니다.",
+    "boostEffectKo": "스무디를 먹으면 깊은 물에서도 라프라스 형태를 유지하며 자유롭게 잠수·부상하고 암석을 부술 수 있습니다."
   },
   {
     "anchor": "camouflage",
@@ -101,7 +127,10 @@
     "habitatId": null,
     "unlockCondition": "找到扮成积木的索罗亚，再制作积木给他看。",
     "usage": "变成面前可以模仿的物件，例如积木或家具，可用于躲藏与捉迷藏。",
-    "boostEffect": ""
+    "boostEffect": "",
+    "korean": "보호색",
+    "unlockConditionKo": "관련 소원을 진행해 사물로 변신하는 기술을 배웁니다.",
+    "usageKo": "주변의 가구나 사물로 변신해 포켓몬에게 다가가거나 이벤트 수집에 활용합니다."
   },
   {
     "anchor": "suck-up-liquid",
@@ -114,7 +143,10 @@
     "habitatId": 54,
     "unlockCondition": "推进海边主线，按波加曼的指引打造沼泽的草丛，再把 3 个番茄交给帕底亚乌波。",
     "usage": "吸入并在另一处吐出液体，可调整放出的水位，制作池塘或瀑布。",
-    "boostEffect": ""
+    "boostEffect": "",
+    "korean": "물저장",
+    "unlockConditionKo": "물가 관련 소원을 완료해 액체를 흡수·방출하는 기술을 배웁니다.",
+    "usageKo": "물이나 액체를 빨아들여 다른 곳에 옮기거나 지형을 정리합니다."
   },
   {
     "anchor": "dive",
@@ -127,7 +159,10 @@
     "habitatId": null,
     "unlockCondition": "更新到 2.0.0，在海边完成“提升环境等级吧！”（环境等级达到 5 级），与宝可梦中心外的巨蔓藤博士交谈，然后在新出现的小岛上给玛纳霏 5 个海藻。",
     "usage": "可在水下自由移动、上浮或下潜，没有潜水时限。购买冒泡泡后可借此抵达海底大门。",
-    "boostEffect": ""
+    "boostEffect": "",
+    "korean": "다이빙",
+    "unlockConditionKo": "보글보글 해저 마을(2.0.0 무료 업데이트) 진행 중 습득합니다.",
+    "usageKo": "물속으로 잠수해 해저 구역을 탐험하고 해저 아이템을 수집합니다."
   },
   {
     "anchor": "strength",
@@ -140,7 +175,10 @@
     "habitatId": null,
     "unlockCondition": "在凸隆隆山地拾取豪力附近的 5 个石头，完成他的心愿。",
     "usage": "推拉沉重物件，例如挡路的怪力岩，也可以调整物件的朝向。",
-    "boostEffect": ""
+    "boostEffect": "",
+    "korean": "괴력",
+    "unlockConditionKo": "괴력 전수 포켓몬의 소원을 완료해 습득합니다.",
+    "usageKo": "무거운 바위나 대형 오브젝트를 밀어 이동시킵니다."
   },
   {
     "anchor": "rollout",
@@ -153,7 +191,10 @@
     "habitatId": 111,
     "unlockCondition": "按怪力的指引打造长满苔藓的岩石，让隆隆石现身并和他成为伙伴。",
     "usage": "变成隆隆石滚动，能加速，也可以在滚动时撞碎碎岩能破坏的物体。",
-    "boostEffect": ""
+    "boostEffect": "",
+    "korean": "구르기",
+    "unlockConditionKo": "구르기 전수 포켓몬의 소원을 완료해 습득합니다.",
+    "usageKo": "둥글게 말아 빠르게 굴러 이동하거나 장애물을 돌파합니다."
   },
   {
     "anchor": "glide",
@@ -166,7 +207,10 @@
     "habitatId": 145,
     "unlockCondition": "在亮晶晶空岛打造水边小船，让快龙现身并和他成为伙伴。",
     "usage": "变成快龙向前滑翔，可以跨过岛屿间的空隙，滑翔时高度会逐渐下降。",
-    "boostEffect": ""
+    "boostEffect": "",
+    "korean": "활강",
+    "unlockConditionKo": "부유섬/비행 관련 소원을 완료해 습득합니다.",
+    "usageKo": "높은 곳에서 바람을 타고 멀리 활강하며 이동합니다."
   },
   {
     "anchor": "waterfall",
@@ -179,7 +223,10 @@
     "habitatId": null,
     "unlockCondition": "在亮晶晶空岛西北找到暴鲤龙，做 1 个热腾腾的浓汤面包送给他。",
     "usage": "冲浪时靠近瀑布，可沿着瀑布从底部游到上方。",
-    "boostEffect": ""
+    "boostEffect": "",
+    "korean": "폭포오르기",
+    "unlockConditionKo": "폭포 관련 소원을 완료해 습득합니다.",
+    "usageKo": "파도타기 상태에서 폭포를 거슬러 올라 높은 수역으로 이동합니다."
   },
   {
     "anchor": "magnet-rise",
@@ -192,6 +239,9 @@
     "habitatId": 38,
     "unlockCondition": "完成主线进入通关后剧情，在干巴巴荒野的大洞里找到小磁怪，并为他打造工厂的储藏室。",
     "usage": "变成小磁怪，在空中自由移动、升降，还可在悬停时拾取或操作物品。",
-    "boostEffect": ""
+    "boostEffect": "",
+    "korean": "전자부유",
+    "unlockConditionKo": "전자부유 전수 포켓몬의 소원을 완료해 습득합니다.",
+    "usageKo": "자기력으로 공중에 떠서 장애물이나 위험 지형을 넘어 이동합니다."
   }
 ]

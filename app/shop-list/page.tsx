@@ -6,7 +6,7 @@ import { FC, Fragment, useEffect, useMemo, useState } from "react";
 
 import { ItemIcon, PageTitle } from "@/components";
 import { ItemDataById, ShopData } from "@/data";
-import { Link, TableCommonProps, useI18n } from "@/utils";
+import { Link, TableCommonProps, translateGameTerm, translateShopCondition, useI18n } from "@/utils";
 
 interface FlatShopRow {
   key: string;
@@ -22,7 +22,7 @@ interface FlatShopRow {
 }
 
 const ShopListPage: FC = () => {
-  const { t, getItemDisplayName, getLocationDisplayName } = useI18n();
+  const { t, locale, getItemDisplayName, getLocationDisplayName } = useI18n();
   const [query, setQuery] = useState("");
 
   useEffect(() => {
@@ -59,15 +59,17 @@ const ShopListPage: FC = () => {
         r.itemName,
         item ? getItemDisplayName(item) : "",
         r.shop,
+        translateGameTerm(r.shop, locale),
         r.region,
         getLocationDisplayName(r.region),
         r.condition,
+        translateShopCondition(r.condition, locale),
       ]
         .join(" ")
         .toLowerCase()
         .includes(q);
     });
-  }, [rows, query, getItemDisplayName, getLocationDisplayName]);
+  }, [rows, query, locale, getItemDisplayName, getLocationDisplayName]);
 
   const columns: TableColumnsType<FlatShopRow> = [
     {
@@ -92,36 +94,37 @@ const ShopListPage: FC = () => {
       },
     },
     {
-      title: "지역 / 상점",
+      title: t("locations"),
       dataIndex: "region",
-      width: 180,
+      width: 190,
       render: (region: string, row) => (
         <div className="flex flex-col text-xs">
-          <span className="font-medium">{getLocationDisplayName(region) || region}</span>
+          <span className="font-medium">{getLocationDisplayName(region) || translateGameTerm(region, locale)}</span>
           <span className="text-gray-500">
-            {row.shop} {row.isRandom ? <Tag color="orange">랜덤</Tag> : <Tag color="green">고정</Tag>}
+            {translateGameTerm(row.shop, locale)}{" "}
+            {row.isRandom ? <Tag color="orange">랜덤</Tag> : <Tag color="green">고정</Tag>}
           </span>
         </div>
       ),
     },
     {
-      title: "가격",
+      title: t("tradeValue"),
       dataIndex: "price",
       width: 100,
       sorter: (a, b) => a.price - b.price,
       render: (price: number) => `${price.toLocaleString()}`,
     },
     {
-      title: "수량 / 구매 제한",
+      title: "수량 / 제한",
       dataIndex: "quantity",
       width: 130,
-      render: (qty: number, row) => `${qty}개${row.limit ? ` (제한 ${row.limit})` : ""}`,
+      render: (qty: number, row) => `${qty}${row.limit ? ` (max ${row.limit})` : ""}`,
     },
     {
-      title: "해금 조건",
+      title: t("claimCondition"),
       dataIndex: "condition",
-      width: 240,
-      render: (cond: string) => <span className="text-xs text-gray-600">{cond || "—"}</span>,
+      width: 260,
+      render: (cond: string) => <span className="text-xs text-gray-600">{translateShopCondition(cond, locale)}</span>,
     },
   ];
 
