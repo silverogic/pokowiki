@@ -85,9 +85,7 @@ const DittoMovesPage: FC = () => {
     <Fragment key="ditto-moves">
       <section>
         <PageTitle titleKey="dittoMoves" />
-        <p className="mb-4 text-sm text-gray-600">
-          메타몽이 게임 진행 중 배울 수 있는 기술과 전수 포켓몬, 습득 조건, 요리 강화 효과 목록입니다.
-        </p>
+        <p className="mb-4 text-sm text-gray-600">{t("dittoMovesPageDesc")}</p>
         <Table<DittoMoveEntry>
           {...TableCommonProps}
           rowKey={(r) => r.anchor}

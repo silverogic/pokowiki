@@ -32,6 +32,7 @@ const getDescriptions = (
   getFavoriteDisplayName: (fav?: string | null) => string,
   getEnvironmentDisplayName: (env?: string | null) => string,
   getLocationDisplayName: (loc?: string | null) => string,
+  locale: string,
 ): DescriptionsProps["items"] => [
   {
     key: "dex",
@@ -168,7 +169,7 @@ const getDescriptions = (
     ? [
         {
           key: "flavorPreference",
-          label: "좋아하는 맛 / 싫어하는 맛",
+          label: t("flavorPreference"),
           children: (
             <div className="flex flex-wrap gap-1.5 py-0.5">
               {pokemon.likedFlavor && (
@@ -190,7 +191,7 @@ const getDescriptions = (
     ? [
         {
           key: "cry",
-          label: "울음소리",
+          label: t("pokemonCry"),
           children: <span className="font-medium text-gray-800">{pokemon.cry}</span>,
         },
       ]
@@ -199,29 +200,27 @@ const getDescriptions = (
     ? [
         {
           key: "accessorySlots",
-          label: "악세서리 장착 부위",
+          label: t("accessorySlots"),
           children: (
             <div className="flex flex-wrap gap-1.5 py-0.5">
-              {pokemon.accessorySlots.map((slot) => (
-                <span
-                  key={slot}
-                  className="inline-flex items-center rounded border border-indigo-200 bg-indigo-50 px-2 py-0.5 text-xs font-medium text-indigo-800"
-                >
-                  {slot === "头部"
-                    ? "머리"
-                    : slot === "脸部"
-                      ? "얼굴"
-                      : slot === "脖子"
-                        ? "목"
-                        : slot === "背部"
-                          ? "등"
-                          : slot === "尾巴"
-                            ? "꼬리"
-                            : slot === "特别的地方"
-                              ? "특수 부위"
-                              : slot}
-                </span>
-              ))}
+              {pokemon.accessorySlots.map((slot) => {
+                const slotMap: Record<string, Record<string, string>> = {
+                  头部: { ko: "머리", en: "Head", ja: "頭", zh: "头部" },
+                  脸部: { ko: "얼굴", en: "Face", ja: "顔", zh: "脸部" },
+                  脖子: { ko: "목", en: "Neck", ja: "首", zh: "脖子" },
+                  背部: { ko: "등", en: "Back", ja: "背中", zh: "背部" },
+                  尾巴: { ko: "꼬리", en: "Tail", ja: "尻尾", zh: "尾巴" },
+                  特别的地方: { ko: "특수 부위", en: "Special", ja: "特別な場所", zh: "特别的地方" },
+                };
+                return (
+                  <span
+                    key={slot}
+                    className="inline-flex items-center rounded border border-indigo-200 bg-indigo-50 px-2 py-0.5 text-xs font-medium text-indigo-800"
+                  >
+                    {slotMap[slot]?.[locale] || slot}
+                  </span>
+                );
+              })}
             </div>
           ),
           span: 2,
@@ -371,6 +370,7 @@ export const PokemonDetail: FC<IProps> = ({ pokemon }) => {
             getFavoriteDisplayName,
             getEnvironmentDisplayName,
             getLocationDisplayName,
+            locale,
           )}
         />
       </section>

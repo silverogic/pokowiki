@@ -18,9 +18,7 @@ const DreamIslandsPage: FC = () => {
     <Fragment key="dream-islands">
       <section>
         <PageTitle titleKey="dreamIslandList" />
-        <p className="mb-4 text-sm text-gray-600">
-          Pokopia 3.0.0 및 DLC 2에 등장하는 꿈의 섬 목록과 출현 전설 포켓몬·핵심 아이템·서식지 정보입니다.
-        </p>
+        <p className="mb-4 text-sm text-gray-600">{t("dreamIslandsPageDesc")}</p>
         <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
           {DreamIslandData.map((island) => (
             <Card

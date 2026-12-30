@@ -117,12 +117,10 @@ const CookingPage: FC = () => {
     <Fragment key="cooking">
       <section>
         <PageTitle titleKey="cookingList" />
-        <p className="text-sm text-gray-600">
-          Pokopia 3.0.0 기준 요리 도구별 요리 목록과 맛·PP 회복·기술 강화 효과입니다.
-        </p>
+        <p className="text-sm text-gray-600">{t("cookingPageDesc")}</p>
         <div className="mb-4 max-w-md">
           <Input.Search
-            placeholder="요리 이름, 조리 도구, 맛, 기술 검색..."
+            placeholder={t("searchPlaceholder")}
             allowClear
             value={query}
             onChange={(e) => setQuery(e.target.value)}

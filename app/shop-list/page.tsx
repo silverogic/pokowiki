@@ -130,11 +130,11 @@ const ShopListPage: FC = () => {
       <section>
         <PageTitle titleKey="shopList" />
         <p className="mb-4 text-sm text-gray-600">
-          지역별 상점 판매 아이템, 가격, 구매 제한 및 해금 조건 목록입니다. (총 {rows.length.toLocaleString()}건)
+          {t("shopListPageDesc")} ({rows.length.toLocaleString()})
         </p>
         <div className="mb-4 max-w-md">
           <Input.Search
-            placeholder="아이템, 지역, 상점, 조건 검색..."
+            placeholder={t("searchPlaceholder")}
             allowClear
             value={query}
             onChange={(e) => setQuery(e.target.value)}

@@ -9,10 +9,26 @@ import { Link, TableCommonProps, TableTitle, useI18n } from "@/utils";
 
 import { PokemonIconWithName } from "../pokemon";
 
-const parseDate = (dateStr: string) => {
+const formatEventDate = (dateStr: string, locale: string) => {
   const [year, month, day] = dateStr.split("-").map((x) => parseInt(x, 10));
-  const date = new Date(year, month - 1, day);
-  return `${date.getFullYear()} 年 ${date.getMonth() + 1} 月 ${date.getDate()} 日`;
+  if (locale === "ko") return `${year}년 ${month}월 ${day}일`;
+  if (locale === "ja") return `${year}年${month}月${day}日`;
+  if (locale === "zh") return `${year}年${month}月${day}日`;
+  return `${year}-${String(month).padStart(2, "0")}-${String(day).padStart(2, "0")}`;
+};
+
+const EventDatesCell = ({ dates }: { dates: Event["dates"] }) => {
+  const { locale } = useI18n();
+  if (!dates.length) return <span className="text-xs text-gray-400">TBA</span>;
+  return (
+    <div className="flex flex-wrap gap-4 text-center">
+      {dates.map(([start, end], i) => (
+        <div key={i}>
+          {formatEventDate(start, locale)} ~ {formatEventDate(end, locale)}
+        </div>
+      ))}
+    </div>
+  );
 };
 
 const EventTitleCell = ({ row }: { row: Event }) => {
@@ -33,7 +49,7 @@ const EventTitleCell = ({ row }: { row: Event }) => {
       {row.collectible && (
         <span className="text-xs text-gray-500">
           {row.collectible}
-          {row.exchangeCount ? ` · ${row.exchangeCount}종` : ""}
+          {row.exchangeCount ? ` · ${row.exchangeCount}` : ""}
         </span>
       )}
     </div>
@@ -67,18 +83,7 @@ export const EventTableColumns: TableColumnsType<Event> = [
     title: <TableTitle k="eventDates" />,
     dataIndex: "dates",
     width: 220,
-    render: (dates: Event["dates"]) =>
-      dates.length > 0 ? (
-        <div className="flex flex-wrap gap-4 text-center">
-          {dates.map(([start, end], i) => (
-            <div key={i}>
-              {parseDate(start)}～{parseDate(end)}
-            </div>
-          ))}
-        </div>
-      ) : (
-        <span className="text-xs text-gray-400">TBA</span>
-      ),
+    render: (dates: Event["dates"]) => <EventDatesCell dates={dates} />,
   },
   {
     title: <TableTitle k="pokemon" />,
