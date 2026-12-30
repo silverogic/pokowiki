@@ -52,6 +52,9 @@ export const ESpecialities = [
   "开派对",
   "DJ",
   "工匠",
+  "变身",
+  "擦亮",
+  "潮流",
 ] as const;
 
 export type Speciality = (typeof ESpecialities)[number] | "不明";
@@ -98,6 +101,11 @@ export interface Pokemon {
   habitatDetails?: PokemonHabitatDetail[];
   environment: string;
   favorites: string[];
+  flavorTag?: string;
+  likedFlavor?: string;
+  dislikedFlavor?: string;
+  cry?: string;
+  accessorySlots?: string[];
   category: string;
   description: string;
   height: string;

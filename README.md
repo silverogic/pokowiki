@@ -221,6 +221,8 @@ This site is not affiliated with, endorsed by, or sponsored by Nintendo or The P
 
 ---
 
-## 📄 License
+## 📄 License & Upstream Attribution
 
-This project is licensed under the [MIT License](LICENSE).
+This project is a derivative work based on **[Xzonn/PokemonPokopiaDatabase](https://github.com/Xzonn/PokemonPokopiaDatabase)** by **Xzonn**, modified to add multilingual (Korean/English/Japanese/Chinese) localization, community features, walkthroughs, and trainer sync.
+
+In compliance with the upstream project, this repository is licensed under the **[GNU General Public License v3.0 (GPLv3)](LICENSE.txt)**.

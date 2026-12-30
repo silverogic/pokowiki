@@ -164,6 +164,70 @@ const getDescriptions = (
         },
       ]
     : []),
+  ...(pokemon.likedFlavor || pokemon.dislikedFlavor
+    ? [
+        {
+          key: "flavorPreference",
+          label: "좋아하는 맛 / 싫어하는 맛",
+          children: (
+            <div className="flex flex-wrap gap-1.5 py-0.5">
+              {pokemon.likedFlavor && (
+                <span className="inline-flex items-center rounded border border-emerald-200 bg-emerald-50 px-2 py-0.5 text-xs font-medium text-emerald-800">
+                  ♥ {getFavoriteDisplayName(pokemon.likedFlavor)}
+                </span>
+              )}
+              {pokemon.dislikedFlavor && (
+                <span className="inline-flex items-center rounded border border-rose-200 bg-rose-50 px-2 py-0.5 text-xs font-medium text-rose-800">
+                  ✕ {getFavoriteDisplayName(pokemon.dislikedFlavor)}
+                </span>
+              )}
+            </div>
+          ),
+        },
+      ]
+    : []),
+  ...(pokemon.cry
+    ? [
+        {
+          key: "cry",
+          label: "울음소리",
+          children: <span className="font-medium text-gray-800">{pokemon.cry}</span>,
+        },
+      ]
+    : []),
+  ...(pokemon.accessorySlots && pokemon.accessorySlots.length > 0
+    ? [
+        {
+          key: "accessorySlots",
+          label: "악세서리 장착 부위",
+          children: (
+            <div className="flex flex-wrap gap-1.5 py-0.5">
+              {pokemon.accessorySlots.map((slot) => (
+                <span
+                  key={slot}
+                  className="inline-flex items-center rounded border border-indigo-200 bg-indigo-50 px-2 py-0.5 text-xs font-medium text-indigo-800"
+                >
+                  {slot === "头部"
+                    ? "머리"
+                    : slot === "脸部"
+                      ? "얼굴"
+                      : slot === "脖子"
+                        ? "목"
+                        : slot === "背部"
+                          ? "등"
+                          : slot === "尾巴"
+                            ? "꼬리"
+                            : slot === "特别的地方"
+                              ? "특수 부위"
+                              : slot}
+                </span>
+              ))}
+            </div>
+          ),
+          span: 2,
+        },
+      ]
+    : []),
   ...(pokemon.contentSource && pokemon.contentSource !== "base"
     ? [
         {

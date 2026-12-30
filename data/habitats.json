@@ -53,7 +53,9 @@
       "en": "A patch of tall grass formed by four adjacent clumps of green grass. A perfect hiding spot for small Pokémon.",
       "ko": "녹색 풀 4개가 모여 이룬 풀숲. 작은 포켓몬이 몸을 숨기기에 안성맞춤이다.",
       "ja": "4つの緑の草が寄り添ってできた草むら。小さなポケモンがかくれるのにぴったり。"
-    }
+    },
+    "x": 1,
+    "y": 0
   },
   {
     "id": 2,
@@ -113,7 +115,9 @@
       "en": "Tall grass nestled under tree shade that stays cool even during the day. Pokémon might stop by for a quick rest.",
       "ko": "나무 그늘 아래 자리한 풀숲으로 낮에도 시원하다. 포켓몬이 찾아와 잠시 쉬어 갈지도 모른다.",
       "ja": "木かげにある草むらは、昼間でもひんやり涼しい。ポケモンがひと休みしにやってくるかも。"
-    }
+    },
+    "x": 2,
+    "y": 0
   },
   {
     "id": 3,
@@ -158,7 +162,9 @@
       "en": "Tall grass hidden in the shadow of a huge boulder. Ideal for a game of hide-and-seek.",
       "ko": "거대한 바위 그늘에 자리 잡은 풀숲. 숨바꼭질하기에 안성맞춤이다.",
       "ja": "巨大な岩の影にある草むら。かくれんぼをするのにぴったり。"
-    }
+    },
+    "x": 3,
+    "y": 0
   },
   {
     "id": 4,
@@ -213,7 +219,9 @@
       "en": "A small patch of tall grass growing by the water. Always lush, dewy, and full of vitality.",
       "ko": "물가에 자라난 작은 풀숲. 언제나 물기를 머금어 촉촉하고 생기가 넘친다.",
       "ja": "水辺に生える小さな草むら。いつもみずみずしく、元気いっぱい。"
-    }
+    },
+    "x": 4,
+    "y": 0
   },
   {
     "id": 5,
@@ -258,7 +266,9 @@
       "en": "Resilient tall grass that thrives even in salty waters, easing the heat of the seaside.",
       "ko": "염분이 섞인 물가에서도 꿋꿋하게 자라나는 풀숲. 해변의 무더위를 부드럽게 식혀 준다.",
       "ja": "塩分を含んだ水辺でもたくましく育つ草むら。海辺の暑さを和らげてくれる。"
-    }
+    },
+    "x": 5,
+    "y": 0
   },
   {
     "id": 6,
@@ -308,7 +318,9 @@
       "en": "Tall grass growing in elevated terrain where it stays crisp and cool. Gentle breezes sweep deep into the grass.",
       "ko": "높은 지대에 자라나 매우 시원하다. 상쾌한 바람이 풀숲 깊은 곳까지 불어온다.",
       "ja": "高台に生えていて、とても涼しい環境。草むらの奥深くまで心地よい風が吹き抜ける。"
-    }
+    },
+    "x": 6,
+    "y": 0
   },
   {
     "id": 7,
@@ -348,7 +360,9 @@
       "en": "Tall grass bathed in a faint glow. The soft light draws Pokémon in.",
       "ko": "은은한 빛이 비쳐 드는 풀숲. 부드러운 불빛에 이끌려 포켓몬이 찾아온다.",
       "ja": "ほのかな明かりに照らされた草むら。やさしい光に誘われてポケモンがやってくる。"
-    }
+    },
+    "x": 7,
+    "y": 0
   },
   {
     "id": 8,
@@ -404,7 +418,9 @@
       "en": "A beautiful flower bed blossoming over lush green grass, wafting a subtle, sweet scent.",
       "ko": "초록 잔디 위에 핀 꽃들로 이루어진 아름다운 꽃밭. 은은하고 달콤한 향기가 감돈다.",
       "ja": "緑の草地に咲く花々でできた美しい花畑。ほのかに甘い香りがただよっている。"
-    }
+    },
+    "x": 8,
+    "y": 0
   },
   {
     "id": 9,
@@ -449,7 +465,9 @@
       "en": "Flowers that bloom beautifully even in the shade of trees. Pokémon are drawn to their moist fragrance.",
       "ko": "나무 그늘 아래에서도 아름답게 피어난 꽃들. 촉촉한 꽃향기에 이끌려 포켓몬이 찾아온다.",
       "ja": "木かげでも美しく咲き誇る花々。しっとりとした香りに誘われてポケモンが集まってくる。"
-    }
+    },
+    "x": 9,
+    "y": 0
   },
   {
     "id": 10,
@@ -489,7 +507,9 @@
       "en": "A flower bed flourishing beside the water. Clear streams and floral scents seem sure to attract Pokémon.",
       "ko": "물가에 활짝 핀 꽃밭. 맑은 물줄기와 향긋한 꽃내음에 포켓몬이 이끌려 올 듯하다.",
       "ja": "水辺に咲き誇る花畑。清らかな水の流れと花の香りに、ポケモンが引き寄せられそう。"
-    }
+    },
+    "x": 10,
+    "y": 0
   },
   {
     "id": 11,
@@ -530,7 +550,9 @@
       "en": "A vast expanse of blooming flowers, filling the entire area with a rich, sweet fragrance.",
       "ko": "드넓게 펼쳐진 꽃밭. 그윽하고 풍성한 꽃향기가 주변을 가득 채운다.",
       "ja": "見渡す限りに広がる花畑。芳しい香りがあたり一面に満ちている。"
-    }
+    },
+    "x": 11,
+    "y": 0
   },
   {
     "id": 12,
@@ -570,7 +592,9 @@
       "en": "Abundant flowers blossoming atop high ground, sending their sweet fragrance drifting on the wind.",
       "ko": "높은 언덕에서 피어난 꽃들. 달콤한 꽃향기가 바람을 타고 은은하게 퍼져 나간다.",
       "ja": "高台に咲き誇る色とりどりの花々。甘い花の香りが風に乗って広がっていく。"
-    }
+    },
+    "x": 12,
+    "y": 0
   },
   {
     "id": 13,
@@ -610,7 +634,9 @@
       "en": "Surrounded by a gentle and graceful ambiance, even Pokémon sleeping in the grave will surely smile.",
       "ko": "포근하고 화사한 분위기 속에서 묘지에 잠든 포켓몬도 기뻐할 것만 같다.",
       "ja": "やさしく華やかな雰囲気に包まれ、お墓で眠るポケモンもきっと喜んでくれるはず。"
-    }
+    },
+    "x": 13,
+    "y": 0
   },
   {
     "id": 14,
@@ -650,7 +676,9 @@
       "en": "Frame a blossoming flower bed with a floral hedge, and it instantly transforms into a charming little garden.",
       "ko": "꽃이 만발한 꽃밭에 꽃울타리를 두르니 순식간에 아기자기한 작은 정원이 되었다.",
       "ja": "花いっぱいの花畑に生け垣を添えれば、あっという間に小さな庭園のできあがり。"
-    }
+    },
+    "x": 14,
+    "y": 0
   },
   {
     "id": 15,
@@ -691,7 +719,9 @@
       "en": "A sprawling field planted with fresh vegetables. Pokémon who enjoy farming might come over to help.",
       "ko": "넓은 밭에 신선한 채소가 자라고 있다. 농사일을 좋아하는 포켓몬이 찾아올지도 모른다.",
       "ja": "広々とした畑で育つ新鮮な野菜。畑仕事が好きなポケモンがやってくるかもしれない。"
-    }
+    },
+    "x": 15,
+    "y": 0
   },
   {
     "id": 16,
@@ -722,7 +752,9 @@
       "en": "Air warmed by three campfires drifts leisurely up toward the high sky.",
       "ko": "모닥불 3개가 덥힌 따뜻한 공기가 하늘 높이 여유롭게 피어오른다.",
       "ja": "3つのかがり火で暖められた空気が、空高くのんびりと昇っていく。"
-    }
+    },
+    "x": 16,
+    "y": 0
   },
   {
     "id": 17,
@@ -761,7 +793,9 @@
       "en": "A campsite set that blends right into nature. Pokémon also gather around the fire to keep warm.",
       "ko": "자연 속에 녹아든 캠핑 세트. 포켓몬들도 모닥불 앞에 모여 몸을 녹인다.",
       "ja": "大自然に溶け込むキャンプセット。ポケモンたちも火のそばで温まる。"
-    }
+    },
+    "x": 17,
+    "y": 0
   },
   {
     "id": 18,
@@ -800,7 +834,9 @@
       "en": "The rushing cascade of the waterfall invigorates body and mind. Pokémon who love training might drop by.",
       "ko": "시원하게 쏟아지는 폭포수가 몸과 마음을 북돋아 준다. 단련을 좋아하는 포켓몬이 찾아올지도 모른다.",
       "ja": "滝に打たれれば身も心も引き締まる。トレーニング好きなポケモンがやってくるかも。"
-    }
+    },
+    "x": 18,
+    "y": 0
   },
   {
     "id": 19,
@@ -839,7 +875,9 @@
       "en": "A table and chairs set with an appetizing plate. Hungry Pokémon might just come wandering over.",
       "ko": "테이블과 의자에 접시까지 차려진 곳. 배가 고픈 포켓몬이 찾아올지도 모른다.",
       "ja": "テーブルとイスに、お皿を並べて。お腹をすかせたポケモンがやってくるかもしれない。"
-    }
+    },
+    "x": 19,
+    "y": 0
   },
   {
     "id": 20,
@@ -883,7 +921,9 @@
       "en": "Place a picnic basket on the table and you instantly feel like you're out on a picnic.",
       "ko": "테이블 위에 피크닉 바구니를 올려놓으니 마치 소풍을 나온 듯한 기분이 든다.",
       "ja": "テーブルの上にピクニックバスケットを置けば、すっかりピクニック気分。"
-    }
+    },
+    "x": 0,
+    "y": 1
   },
   {
     "id": 21,
@@ -927,7 +967,9 @@
       "en": "A lovely vase rests on the table. Pokémon might sit in the chairs to admire the flowers.",
       "ko": "테이블 위에 놓인 꽃병. 포켓몬도 의자에 앉아 느긋하게 꽃을 감상할지도 모른다.",
       "ja": "テーブルの上に飾られた花瓶。ポケモンもイスに座って花をながめるかもしれない。"
-    }
+    },
+    "x": 1,
+    "y": 1
   },
   {
     "id": 22,
@@ -972,7 +1014,9 @@
       "en": "A bench nestled beside a flower hedge where Pokémon can relax and soak in the natural surroundings.",
       "ko": "꽃울타리 곁에 놓인 벤치. 포켓몬도 자연의 숨결을 느끼며 잠시 쉬어 갈 수 있다.",
       "ja": "生け垣のそばに置かれたベンチ。ポケモンも自然を感じながらひと息つける。"
-    }
+    },
+    "x": 2,
+    "y": 1
   },
   {
     "id": 23,
@@ -1012,7 +1056,9 @@
       "en": "Chairs bathed in gentle lamplight. Pokémon might be drawn closer by the comforting glow.",
       "ko": "은은한 불빛이 비추는 의자. 포켓몬이 따스한 빛에 이끌려 다가올지도 모른다.",
       "ja": "やさしい明かりに照らされたイス。その光に誘われて、ポケモンがやってくるかも。"
-    }
+    },
+    "x": 3,
+    "y": 1
   },
   {
     "id": 24,
@@ -1047,7 +1093,9 @@
       "en": "After an intense training session, Pokémon can take a seat and catch their breath.",
       "ko": "격렬한 훈련을 마친 후, 포켓몬들도 의자에 걸터앉아 숨을 고른다.",
       "ja": "激しいトレーニングの後には、ポケモンたちもイスに座ってひと休み。"
-    }
+    },
+    "x": 4,
+    "y": 1
   },
   {
     "id": 25,
@@ -1086,7 +1134,9 @@
       "en": "Immediate first aid is vital when injuries strike. Pokémon skilled in healing might come over to help.",
       "ko": "상처를 입었을 때는 즉시 응급처치가 필요하다. 치유에 능숙한 포켓몬이 도우러 올지도 모른다.",
       "ja": "ケガをしたときはすぐに手当てを。癒やしが得意なポケモンが手伝いに来てくれるかもしれない。"
-    }
+    },
+    "x": 5,
+    "y": 1
   },
   {
     "id": 26,
@@ -1125,7 +1175,9 @@
       "en": "If any bumps happen while exercising, Pokémon can treat their scrapes with the first-aid kit.",
       "ko": "운동하다 다쳤을 때 포켓몬들도 구급상자를 이용해 응급처치를 한다.",
       "ja": "運動中にケガをしても、ポケモンたちは救急箱を使って応急処置ができる。"
-    }
+    },
+    "x": 6,
+    "y": 1
   },
   {
     "id": 27,
@@ -1165,7 +1217,9 @@
       "en": "A sign standing all alone in the middle of the path. Pokémon might follow the direction the arrow points.",
       "ko": "길 한가운데에 홀로 서 있는 표지판. 포켓몬도 화살표가 가리키는 방향을 따라 걸어갈지도 모른다.",
       "ja": "道の真ん中にぽつんと立つ看板。ポケモンも矢印の差すほうへ進んでいくかも。"
-    }
+    },
+    "x": 7,
+    "y": 1
   },
   {
     "id": 28,
@@ -1210,7 +1264,9 @@
       "en": "A wide, high-capacity luggage cart capable of carrying two large wooden crates.",
       "ko": "커다란 나무 상자 2개를 거뜬히 실을 수 있는 널찍한 대용량 짐마차.",
       "ja": "大きな木箱を2つも積める、広々とした大容量の荷車。"
-    }
+    },
+    "x": 8,
+    "y": 1
   },
   {
     "id": 29,
@@ -1263,7 +1319,9 @@
       "en": "Place logs brought by cart onto stumps to chop into firewood. When you're tired, sit down on a chair and rest.",
       "ko": "짐마차로 실어 온 통나무를 그루터기에 올려 장작을 팬다. 지쳤다면 의자에 앉아 잠시 쉬어 가자.",
       "ja": "荷車で運んできた丸太を切り株に置き、薪を割る。疲れたらイスに座ってひと休みしよう。"
-    }
+    },
+    "x": 9,
+    "y": 1
   },
   {
     "id": 30,
@@ -1313,7 +1371,9 @@
       "en": "A bed decorated with cute plushies where small Pokémon can drift off to sleep in peaceful comfort.",
       "ko": "귀여운 인형이 놓인 침대. 작은 포켓몬도 안심하고 곤히 잠들 수 있다.",
       "ja": "かわいいぬいぐるみが置かれたベッド。小さなポケモンも安心してぐっすり眠れそう。"
-    }
+    },
+    "x": 10,
+    "y": 1
   },
   {
     "id": 31,
@@ -1357,7 +1417,9 @@
       "en": "A cozy bed enveloped in soft, gentle lighting where Pokémon can unwind and sleep soundly.",
       "ko": "은은한 조명에 감싸인 포근한 침대. 포켓몬들도 편안하게 잠에 빠져들 수 있다.",
       "ja": "やさしい光に包まれたベッド。ポケモンたちもリラックスして心地よく眠れるはず。"
-    }
+    },
+    "x": 11,
+    "y": 1
   },
   {
     "id": 32,
@@ -1401,7 +1463,9 @@
       "en": "Candles and dishes arranged before a quiet grave, casting a subtly eerie and spooky atmosphere.",
       "ko": "고요한 묘지 앞에 촛대와 접시가 놓여 있어 어딘가 으스스한 분위기가 감돈다.",
       "ja": "静かなお墓の前に置かれたロウソクとお皿。ちょっぴり不気味な雰囲気がただよっている。"
-    }
+    },
+    "x": 12,
+    "y": 1
   },
   {
     "id": 33,
@@ -1450,7 +1514,9 @@
       "en": "Light the candles at the graveside and flickering blue flames appear, doubling the spooky vibes.",
       "ko": "묘지의 초에 불을 붙이면 푸른 불꽃이 일렁이며 기괴한 분위기가 한층 짙어진다.",
       "ja": "お墓のロウソクに火を灯すと、青い炎がゆらめいて不気味さがぐっと増す。"
-    }
+    },
+    "x": 13,
+    "y": 1
   },
   {
     "id": 34,
@@ -1494,7 +1560,9 @@
       "en": "Take a restful breather under Chansey's watchful care. A soothing sanctuary where body and mind can unwind.",
       "ko": "럭키의 따스한 보살핌 속에서 잠시 쉬어 가는 곳. 지친 몸과 마음을 편안하게 풀어 주는 치유의 공간이다.",
       "ja": "ラッキーに見守られながらひと休み。心も体もほぐれる癒やしの空間。"
-    }
+    },
+    "x": 14,
+    "y": 1
   },
   {
     "id": 35,
@@ -1538,7 +1606,9 @@
       "en": "Pokémon might be drawn in by the soft glow of luminous mushrooms and the fragrant blooms in the vase.",
       "ko": "버섯의 은은한 빛과 꽃병의 달콤한 향기에 이끌려 포켓몬이 다가올지도 모른다.",
       "ja": "キノコの明かりと花瓶の香りに誘われて、ポケモンがやってくるかもしれない。"
-    }
+    },
+    "x": 15,
+    "y": 1
   },
   {
     "id": 36,
@@ -1577,7 +1647,9 @@
       "en": "If you get tired after paddling around on the inflatable raft, take a nice shady break under the parasol.",
       "ko": "고무보트에서 신나게 물놀이를 즐기다 지쳤다면, 파라솔 그늘 아래에서 잠시 쉬어 가자.",
       "ja": "ボートで遊んで疲れたら、パラソルの下でひと休みしよう。"
-    }
+    },
+    "x": 16,
+    "y": 1
   },
   {
     "id": 37,
@@ -1612,7 +1684,9 @@
       "en": "Tall grass that has withered and lost its vitality under the desiccating power of a mysterious rock.",
       "ko": "바싹 마른 신비한 바위의 힘 때문에 메말라 생기를 잃어버린 풀숲.",
       "ja": "さらさらとした不思議な岩の力によって、すっかり枯れてしまった草むら。"
-    }
+    },
+    "x": 17,
+    "y": 1
   },
   {
     "id": 38,
@@ -1655,7 +1729,9 @@
       "en": "You hooked up the cables to the gigantic machine, but operating the controls gets no response whatsoever...",
       "ko": "거대한 기계에 전선을 연결해 보았지만, 조작해 보아도 아무런 반응이 없다…….",
       "ja": "巨大な機械に電線をつないでみたけれど、動かしてみても何の反応もない……。"
-    }
+    },
+    "x": 18,
+    "y": 1
   },
   {
     "id": 39,
@@ -1690,7 +1766,9 @@
       "en": "Bird Pokémon seem to enjoy pecking at all kinds of berries while resting comfortably in the nest box.",
       "ko": "새 포켓몬들이 갖가지 나무열매를 쪼아 먹으며 둥지 상자에서 편히 쉴 것만 같다.",
       "ja": "鳥ポケモンたちが色々な木の実を食べながら、巣箱でひと休みしていそう。"
-    }
+    },
+    "x": 19,
+    "y": 1
   },
   {
     "id": 40,
@@ -1733,7 +1811,9 @@
       "en": "Build a campfire beneath clear skies. Prepare a spread of delicious treats and relish the campout to the fullest.",
       "ko": "맑은 하늘 아래 피워 올린 캠프파이어. 맛있는 음식을 가득 준비해 캠핑을 마음껏 즐겨 보자.",
       "ja": "青空の下で焚き火をおこす。たくさんのごちそうを用意して、キャンプを思いっきり楽しもう。"
-    }
+    },
+    "x": 0,
+    "y": 2
   },
   {
     "id": 41,
@@ -1768,7 +1848,9 @@
       "en": "A complete spot equipped with dining plates and items that bring the pitter-patter of rain to mind.",
       "ko": "음식을 담는 접시와 비를 연상시키는 물건들이 한자리에 두루 갖춰져 있다.",
       "ja": "ごはんをのせるお皿と、雨を連想させるアイテムがずらりとそろった場所。"
-    }
+    },
+    "x": 1,
+    "y": 2
   },
   {
     "id": 42,
@@ -1803,7 +1885,9 @@
       "en": "A complete spot equipped with dining plates and items that bring bright, sunny skies to mind.",
       "ko": "음식을 담는 접시와 화창한 맑은 날을 연상시키는 물건들이 한자리에 두루 갖춰져 있다.",
       "ja": "ごはんをのせるお皿と、晴天を連想させるアイテムがずらりとそろった場所。"
-    }
+    },
+    "x": 2,
+    "y": 2
   },
   {
     "id": 43,
@@ -1842,7 +1926,9 @@
       "en": "It might look like a heap of scrap at first glance, but to the Professor, every piece is a treasure worthy of study.",
       "ko": "얼핏 고물 더미처럼 보이지만, 박사님에게는 모두 값진 연구 대상이다.",
       "ja": "一見ガラクタの山のように見えても、博士にとってはどれも貴重な研究対象。"
-    }
+    },
+    "x": 3,
+    "y": 2
   },
   {
     "id": 44,
@@ -1891,7 +1977,9 @@
       "en": "Rustic wooden furnishings all around that exude warmth, making you feel right inside a cozy mountain lodge.",
       "ko": "원목으로 만든 가구들이 아늑하게 늘어서 있다. 마치 산장 속에 머무는 듯한 기분이 든다.",
       "ja": "木のぬくもりあふれる家具がずらり。まるで山小屋にいるかのような心地よさ。"
-    }
+    },
+    "x": 4,
+    "y": 2
   },
   {
     "id": 45,
@@ -1934,7 +2022,9 @@
       "en": "Tables and beds decorated all over with berry motifs. Staring at them too long might just make your tummy rumble.",
       "ko": "테이블과 침대가 온통 나무열매 무늬로 가득하다. 가만히 바라보고 있으면 절로 군침이 돌 것 같다.",
       "ja": "テーブルもベッドも木の実の柄がいっぱい。見つめているだけでお腹がすいてきそう。"
-    }
+    },
+    "x": 5,
+    "y": 2
   },
   {
     "id": 46,
@@ -1977,7 +2067,9 @@
       "en": "Admire the flowers basking in soft lamplight while taking a peaceful break on a garden chair.",
       "ko": "은은한 불빛 아래 피어난 꽃을 감상하며 가든 의자에 앉아 잠시 쉬어 가자.",
       "ja": "やわらかな光を浴びた花をながめながら、ガーデンチェアに腰かけてひと息つこう。"
-    }
+    },
+    "x": 6,
+    "y": 2
   },
   {
     "id": 47,
@@ -2017,7 +2109,9 @@
       "en": "Other Pokémon might wander closer out of curiosity, mistaking the setup for a soundly sleeping Snorlax.",
       "ko": "다른 포켓몬들이 잠자는 잠만보가 누워 있는 줄 알고 호기심에 다가올지도 모른다.",
       "ja": "カビゴンがすやすや眠っていると勘違いして、ほかのポケモンが近づいてくるかも。"
-    }
+    },
+    "x": 7,
+    "y": 2
   },
   {
     "id": 48,
@@ -2065,7 +2159,9 @@
       "en": "Surrounded by antique furniture, soak in the timeless nostalgia of days gone by.",
       "ko": "고풍스러운 앤틱 가구들에 둘러싸여 아늑하고 클래식한 분위기를 만끽해 보자.",
       "ja": "アンティーク家具に囲まれて、どこか懐かしいレトロな雰囲気を楽しもう。"
-    }
+    },
+    "x": 8,
+    "y": 2
   },
   {
     "id": 49,
@@ -2108,7 +2204,9 @@
       "en": "You might expect nothing but Poké Balls, yet it turns out to be a surprisingly comfy and cozy living space.",
       "ko": "온통 몬스터볼투성이인 줄 알았는데, 뜻밖에도 안락하고 쾌적한 생활 공간이 되었다.",
       "ja": "モンスターボールだらけかと思いきや、意外にも居心地のいい快適な生活空間。"
-    }
+    },
+    "x": 9,
+    "y": 2
   },
   {
     "id": 50,
@@ -2149,7 +2247,9 @@
       "en": "A small clump of yellow tall grass, frequently spotted around coastal port towns.",
       "ko": "노란 풀들이 모여 이루어진 작은 풀숲. 항구 마을 등지에서 흔히 볼 수 있다.",
       "ja": "黄色い草が集まってできた小さな草むら。港町などでよく見かける。"
-    }
+    },
+    "x": 10,
+    "y": 2
   },
   {
     "id": 51,
@@ -2199,7 +2299,9 @@
       "en": "Yellow tall grass growing beneath the shade of trees, drenched in a wonderfully wistful and melancholic air.",
       "ko": "나무 그늘 아래 자라난 노란 풀숲. 어딘가 애틋하고 아련한 분위기를 흠뻑 느낄 수 있다.",
       "ja": "木かげに生える黄色い草むら。どこか哀愁ただよう雰囲気にじっくり浸れる。"
-    }
+    },
+    "x": 11,
+    "y": 2
   },
   {
     "id": 52,
@@ -2244,7 +2346,9 @@
       "en": "Yellow tall grass growing up on the heights, swaying gently in the ocean breeze.",
       "ko": "높은 언덕에 자라난 노란 풀숲. 살랑살랑 불어오는 바닷바람에 기분 좋게 흔들린다.",
       "ja": "高台に生える黄色い草むら。潮風に吹かれてやさしく揺れている。"
-    }
+    },
+    "x": 12,
+    "y": 2
   },
   {
     "id": 53,
@@ -2294,7 +2398,9 @@
       "en": "Yellow tall grass growing along the waterside where Pokémon coming ashore can dry off and take a breather.",
       "ko": "물가에 자라난 노란 풀숲. 물에서 뭍으로 올라온 포켓몬이 잠시 쉬어 가곤 한다.",
       "ja": "水辺に生える黄色い草むら。水から上がったポケモンがここでひと休みしていく。"
-    }
+    },
+    "x": 13,
+    "y": 2
   },
   {
     "id": 54,
@@ -2334,7 +2440,9 @@
       "en": "A small patch of tall grass growing in the marshlands. Some Pokémon use it to wipe mud off their bodies.",
       "ko": "늪지대에 자라난 작은 풀숲. 포켓몬들이 몸에 묻은 진흙을 닦아내는 데 쓰기도 한다.",
       "ja": "沼地に生える小さな草むら。体に付いた泥をこすり落とすために使うポケモンもいる。"
-    }
+    },
+    "x": 14,
+    "y": 2
   },
   {
     "id": 55,
@@ -2369,7 +2477,9 @@
       "en": "A vending machine standing tall right in the middle of yellow tall grass. Even out in the wild, staying hydrated is a breeze.",
       "ko": "노란 풀숲 한가운데에 우뚝 선 자동판매기. 야외에서도 시원하게 수분을 보충할 수 있다.",
       "ja": "黄色い草むらの中にたたずむ自動販売機。大自然の中でも水分補給はバッチリ。"
-    }
+    },
+    "x": 15,
+    "y": 2
   },
   {
     "id": 56,
@@ -2410,7 +2520,9 @@
       "en": "A refreshing flower bed made of seaside flowers. The delightfully refreshing fragrance attracts Pokémon.",
       "ko": "바닷가의 꽃으로 이루어진 시원한 꽃밭. 상쾌하게 퍼지는 향기에 이끌려 포켓몬이 찾아온다.",
       "ja": "うみべのはなが集まったすずしげな花畑。すっきりとしたいい香りに誘われてポケモンがやってくる。"
-    }
+    },
+    "x": 16,
+    "y": 2
   },
   {
     "id": 57,
@@ -2455,7 +2567,9 @@
       "en": "Seaside flowers bloom beneath a palm tree, filling the surrounding air with a delightful tropical fragrance.",
       "ko": "야자나무 아래에 바닷가의 꽃이 피어 있다. 주위에는 남국 분위기가 물씬 풍기는 향기가 감돈다.",
       "ja": "ヤシの木の下にうみべのはなが咲いている。あたりには南国らしさあふれる香りが漂う。"
-    }
+    },
+    "x": 17,
+    "y": 2
   },
   {
     "id": 58,
@@ -2495,7 +2609,9 @@
       "en": "A gentle breeze brings a refreshing coolness to this flower bed. The windmill carries the sweet floral scent far into the distance.",
       "ko": "솔솔 부는 바람에 시원한 기운이 감도는 꽃밭. 풍차가 꽃향기를 저 멀리까지 실어 나른다.",
       "ja": "そよ風が吹き抜ける、すずしい気配に満ちた花畑。風車が花の香りを遠くまで届けてくれる。"
-    }
+    },
+    "x": 18,
+    "y": 2
   },
   {
     "id": 59,
@@ -2535,7 +2651,9 @@
       "en": "With a palm tree serving as a parasol, Pokémon love taking relaxing naps on the beach chair.",
       "ko": "야자나무가 파라솔 대신 그늘을 만들어 주어, 포켓몬도 비치 체어에서 편안히 낮잠을 즐긴다.",
       "ja": "ヤシの木がパラソルの代わりになって、ポケモンもビーチチェアでひと休み。"
-    }
+    },
+    "x": 19,
+    "y": 2
   },
   {
     "id": 60,
@@ -2574,7 +2692,9 @@
       "en": "Relaxing by the palm tree with a gentle sea breeze makes you feel right at home in a tropical paradise.",
       "ko": "야자나무 곁에서 바닷바람을 맞으며 느긋하게 쉬다 보면, 마치 남국 리조트에 온 듯한 기분이 든다.",
       "ja": "ヤシの木のそばで潮風を感じながらのんびり過ごせば、すっかり南国リゾート気分。"
-    }
+    },
+    "x": 0,
+    "y": 3
   },
   {
     "id": 61,
@@ -2609,7 +2729,9 @@
       "en": "Between an empty cardboard box and a fluffy straw bed, Pokémon seem divided on which makes the cozier resting spot.",
       "ko": "빈 골판지 상자와 푹신한 짚 침대. 취향에 따라 어느 쪽에 누워 잘지 갈리는 모양이다.",
       "ja": "空のダンボール箱とふかふかのわらベッド。どちらで眠るかは好みによって分かれるようだ。"
-    }
+    },
+    "x": 1,
+    "y": 3
   },
   {
     "id": 62,
@@ -2649,7 +2771,9 @@
       "en": "Toys and cardboard boxes scattered all over the place. No sooner are they tidied up than they're messy all over again.",
       "ko": "바닥에 흩어진 장난감과 골판지 상자. 방금 치운 것 같은데 금세 또 어질러져 있다.",
       "ja": "あたり一面に散らかったおもちゃとダンボール箱。片づけたそばから、また散らかされてしまう。"
-    }
+    },
+    "x": 2,
+    "y": 3
   },
   {
     "id": 63,
@@ -2703,7 +2827,9 @@
       "en": "Where everyone's trash is gathered together. You might spot a curious Pokémon rummaging through the refuse.",
       "ko": "모두가 버린 쓰레기가 한데 모이는 곳. 쓰레기를 뒤지러 포켓몬이 슬그머니 찾아올지도 모른다.",
       "ja": "みんなのゴミが集まる場所。ゴミをあさりにポケモンがやってくるかもしれない。"
-    }
+    },
+    "x": 3,
+    "y": 3
   },
   {
     "id": 64,
@@ -2744,7 +2870,9 @@
       "en": "Lined with plenty of trash cans to prevent littering. Occasionally, a Pokémon might even be found hiding inside one.",
       "ko": "쓰레기 무단 투기를 막기 위해 쓰레기통을 여러 개 놓았다. 때로는 그 안에 포켓몬이 쏙 들어가 있기도 하다.",
       "ja": "ポイ捨てを防ぐためにたくさんのゴミ箱が並んでいる。たまに中にポケモンが入っていることも。"
-    }
+    },
+    "x": 4,
+    "y": 3
   },
   {
     "id": 65,
@@ -2779,7 +2907,9 @@
       "en": "Piles of trash left beneath a utility pole. It smells just a little foul around here.",
       "ko": "전신주 아래에 쌓인 쓰레기더미. 주변에서 살짝 퀴퀴한 냄새가 난다.",
       "ja": "電柱の足元に積まれたゴミ。あたりには少し嫌なにおいが漂っている。"
-    }
+    },
+    "x": 5,
+    "y": 3
   },
   {
     "id": 66,
@@ -2824,7 +2954,9 @@
       "en": "Be sure to throw your trash in the bin after finishing your snacks! Can the Pokémon manage that too?",
       "ko": "간식을 다 먹은 뒤에는 쓰레기통에 쏙! 포켓몬들도 착하게 쓰레기를 버릴 수 있을까?",
       "ja": "おやつを食べ終わったら、ゴミはゴミ箱へ。ポケモンたちにもちゃんとできるかな？"
-    }
+    },
+    "x": 6,
+    "y": 3
   },
   {
     "id": 67,
@@ -2872,7 +3004,9 @@
       "en": "With plates served on the table and even a menu stand, it looks just like an authentic restaurant.",
       "ko": "테이블에 놓인 접시와 가지런한 메뉴판까지. 마치 진짜 근사한 레스토랑에 온 것 같다.",
       "ja": "テーブルにお皿が並び、メニュー看板まであって、まるで本物のレストランのよう。"
-    }
+    },
+    "x": 7,
+    "y": 3
   },
   {
     "id": 68,
@@ -2919,7 +3053,9 @@
       "en": "Delicious dishes brought over on a serving cart. Once set on the table, it's time to dig in!",
       "ko": "카트로 정성스럽게 요리를 실어 나른다. 테이블에 음식이 차려지면 즐거운 식사 시작!",
       "ja": "ワゴンでゆっくりとお料理をお届け。テーブルに並べば、いよいよ楽しい食事の始まり。"
-    }
+    },
+    "x": 8,
+    "y": 3
   },
   {
     "id": 69,
@@ -2963,7 +3099,9 @@
       "en": "Bird Pokémon flutter over with eager anticipation to peck at the food served on the plate.",
       "ko": "접시 위에 놓인 맛있는 밥을 기대하며 새 포켓몬들이 포르르 날아온다.",
       "ja": "お皿の上のごはんを楽しみに、鳥ポケモンたちがパタパタと飛び立ってやってくる。"
-    }
+    },
+    "x": 9,
+    "y": 3
   },
   {
     "id": 70,
@@ -3015,7 +3153,9 @@
       "en": "Enjoying afternoon tea while admiring lush greenery. Pokémon can surely unwind and relax here too.",
       "ko": "싱그러운 식물을 바라보며 느긋하게 즐기는 티타임. 포켓몬들도 이곳에서 편안하게 쉴 수 있을 것이다.",
       "ja": "植物を眺めながらティータイムを満喫。ポケモンたちもきっと心落ち着く時間を過ごせるはず。"
-    }
+    },
+    "x": 10,
+    "y": 3
   },
   {
     "id": 71,
@@ -3064,7 +3204,9 @@
       "en": "Lounge beneath the parasol and soak up the tropical atmosphere. Pokémon might just lie down for a pleasant rest too.",
       "ko": "파라솔 그늘 아래 누워 만끽하는 남국의 여유. 포켓몬들도 나란히 누워 한숨 돌릴지도 모른다.",
       "ja": "パラソルの下でくつろぎ、南国気分を満喫。ポケモンたちもごろんと横になって休んでいくかも。"
-    }
+    },
+    "x": 11,
+    "y": 3
   },
   {
     "id": 72,
@@ -3104,7 +3246,9 @@
       "en": "A stage illuminated by dazzling spotlights. Pokémon that love the limelight are sure to make an appearance!",
       "ko": "눈부신 조명이 화려하게 비추는 무대. 주목받기 좋아하는 포켓몬이 신나게 뛰쳐나올 것만 같다.",
       "ja": "まばゆいライトに照らされたステージ。目立ちたがり屋なポケモンがきっと姿を現すはず。"
-    }
+    },
+    "x": 12,
+    "y": 3
   },
   {
     "id": 73,
@@ -3149,7 +3293,9 @@
       "en": "What could be hidden inside this trendy box surrounded by balloons? Open it up for a thrilling surprise!",
       "ko": "알록달록 풍선에 둘러싸인 트렌디한 상자 안에는 과연 무엇이 들어 있을까? 열어보는 순간 깜짝 놀랄 거야!",
       "ja": "風船に囲まれたおしゃれな箱の中には何が入っているのかな？開けてからのお楽しみ。"
-    }
+    },
+    "x": 13,
+    "y": 3
   },
   {
     "id": 74,
@@ -3184,7 +3330,9 @@
       "en": "Even when night falls, the festival entrance sparkles brilliantly under colorful neon lights.",
       "ko": "어두운 밤이 되어도 축제장 입구는 알록달록한 네온사인으로 환하게 빛난다.",
       "ja": "夜になっても、お祭り会場の入り口はカラフルなネオンでキラキラと輝いている。"
-    }
+    },
+    "x": 14,
+    "y": 3
   },
   {
     "id": 75,
@@ -3219,7 +3367,9 @@
       "en": "After changing outfits, check your reflection from head to toe in the full-length mirror. Step out looking your absolute best!",
       "ko": "옷을 갈아입은 뒤 전신거울 앞에서 꼼꼼히 체크! 이곳에서 꿈꾸던 이상적인 모습으로 변신해보자.",
       "ja": "着替えたあとは姿見の前で全身をチェック。ここで理想の自分に変身しよう。"
-    }
+    },
+    "x": 15,
+    "y": 3
   },
   {
     "id": 76,
@@ -3263,7 +3413,9 @@
       "en": "Screens set up to block curious eyes so no one peeks while getting all dressed up.",
       "ko": "예쁘게 꽃단장하는 모습을 들키지 않도록 병풍을 둘러 시선을 가렸다.",
       "ja": "おめかししている姿を見られないよう、ついたてを立てて目隠し。"
-    }
+    },
+    "x": 16,
+    "y": 3
   },
   {
     "id": 77,
@@ -3307,7 +3459,9 @@
       "en": "Handmade crafts woven from soft yarn pique the curiosity of passing Pokémon.",
       "ko": "포근한 털실로 정성껏 뜬 수공예품. 포켓몬들도 무척 호기심 어린 눈으로 바라본다.",
       "ja": "やわらかな毛糸で編んだ手芸品に、ポケモンたちも興味津々。"
-    }
+    },
+    "x": 17,
+    "y": 3
   },
   {
     "id": 78,
@@ -3351,7 +3505,9 @@
       "en": "Rinse off thoroughly at the washing stall before soaking in the hot spring. Pokémon might already be taking a relaxing dip!",
       "ko": "온천에 들어가기 전에 샤워장에서 몸을 깨끗이 씻자. 어쩌면 포켓몬들도 기분 좋게 몸을 담그고 있을지도?",
       "ja": "温泉に入る前に、洗い場で体をきれいに洗おう。ポケモンたちも気持ちよさそうに浸かっているかも。"
-    }
+    },
+    "x": 18,
+    "y": 3
   },
   {
     "id": 79,
@@ -3404,7 +3560,9 @@
       "en": "Gather around the campfire under a palm tree and leisurely prepare a delicious meal.",
       "ko": "야자나무 아래에서 모닥불을 피우고, 느긋하게 저녁밥을 준비해보자.",
       "ja": "ヤシの木の下でたき火を囲み、のんびりごはんの支度をはじめよう。"
-    }
+    },
+    "x": 19,
+    "y": 3
   },
   {
     "id": 80,
@@ -3449,7 +3607,9 @@
       "en": "Pack the empty cardboard boxes full of belongings, then stack them neatly onto the flatbed truck.",
       "ko": "빈 골판지 상자에 짐을 가득 채워 넣고, 트럭 위에 차곡차곡 쌓아 올리자.",
       "ja": "空のダンボール箱に荷物をいっぱいつめたら、台車に積み込んで出発進行。"
-    }
+    },
+    "x": 0,
+    "y": 4
   },
   {
     "id": 81,
@@ -3493,7 +3653,9 @@
       "en": "A good sleep is the best medicine for getting well. A caring Pokémon might even come by to look after you.",
       "ko": "아플 때는 푹 자는 게 최고의 명약! 정성껏 간호해 주기 좋아하는 포켓몬이 찾아올지도 모른다.",
       "ja": "病気を治すにはぐっすり眠るのが一番。お世話好きなポケモンが看病しにやってくるかも。"
-    }
+    },
+    "x": 1,
+    "y": 4
   },
   {
     "id": 82,
@@ -3532,7 +3694,9 @@
       "en": "With an alarm clock right by the bed, you never have to worry about oversleeping.",
       "ko": "침대 옆에 자명종을 놓아두면 늦잠 잘 걱정은 끝!",
       "ja": "ベッドの横に目覚まし時計を置いておけば、朝寝坊の心配もなし。"
-    }
+    },
+    "x": 2,
+    "y": 4
   },
   {
     "id": 83,
@@ -3572,7 +3736,9 @@
       "en": "A bench resting right next to the vending machine. Pokémon might stop by here to catch their breath too.",
       "ko": "자판기 옆에 놓인 벤치. 시원한 음료수를 마시며 포켓몬들도 잠시 쉬어 갈지 모른다.",
       "ja": "自動販売機の横に置かれたベンチ。ポケモンたちもひと息つきに寄っていくかも。"
-    }
+    },
+    "x": 3,
+    "y": 4
   },
   {
     "id": 84,
@@ -3612,7 +3778,9 @@
       "en": "A recycling bin sitting beside the vending machine. There don't seem to be any empty cans inside just yet.",
       "ko": "자판기 옆에 나란히 놓인 쓰레기통. 안에는 아직 빈 캔이 하나도 없는 모양이다.",
       "ja": "自動販売機の横に置かれたゴミ箱。中にはまだ空き缶が入っていないようだ。"
-    }
+    },
+    "x": 4,
+    "y": 4
   },
   {
     "id": 85,
@@ -3656,7 +3824,9 @@
       "en": "After playing some arcade games, work up a good sweat on the punching machine!",
       "ko": "오락실 아케이드 게임을 즐긴 뒤에는 펀치 머신으로 신나게 몸을 풀어보자!",
       "ja": "アーケードゲームで遊んだあとは、パンチングマシンで思いっきり体を動かそう。"
-    }
+    },
+    "x": 5,
+    "y": 4
   },
   {
     "id": 86,
@@ -3700,7 +3870,9 @@
       "en": "An impressive facility that harnesses the rushing torrent of a waterfall to generate electricity.",
       "ko": "폭포에서 힘차게 쏟아져 내리는 물줄기로 전기를 만들어내는 대단한 수력 발전 시설.",
       "ja": "滝から勢いよく流れ落ちる水の力を利用して電気をつくり出す、すごい施設。"
-    }
+    },
+    "x": 6,
+    "y": 4
   },
   {
     "id": 87,
@@ -3740,7 +3912,9 @@
       "en": "A remarkable facility that burns fuel to generate electric power from the heat of fire.",
       "ko": "연료를 넣으면 타오르는 불의 힘으로 전기를 만들어내는 놀라운 화력 발전 시설.",
       "ja": "燃料をくべることで炎の力を利用して電気を生み出す、すごい施設。"
-    }
+    },
+    "x": 7,
+    "y": 4
   },
   {
     "id": 88,
@@ -3784,7 +3958,9 @@
       "en": "A quaint little dock by the seaside. Pokémon swimming nearby might just stop by for a visit.",
       "ko": "해변가의 작은 선착장. 물속에서 헤엄치던 포켓몬이 슬그머니 들를지도 모른다.",
       "ja": "海辺にある小さな船着き場。気持ちよさそうに泳いでいたポケモンが立ち寄るかもしれない。"
-    }
+    },
+    "x": 8,
+    "y": 4
   },
   {
     "id": 89,
@@ -3832,7 +4008,9 @@
       "en": "Light a candle to enjoy a good book. As night falls, the atmosphere turns delightfully eerie.",
       "ko": "촛불을 켜고 책을 읽어보자. 밤이 깊어지면 으스스하고 신비로운 분위기가 감돈다.",
       "ja": "ろうそくに灯りをともして読書を楽しもう。夜になると少しあやしげな雰囲気が漂う。"
-    }
+    },
+    "x": 9,
+    "y": 4
   },
   {
     "id": 90,
@@ -3876,7 +4054,9 @@
       "en": "Stand at the ship's helm or behind the cannon, and you'll feel just like a brave sailor on the high seas.",
       "ko": "키를 잡거나 대포 앞에 서면, 마치 멋진 항해를 떠나는 선원이 된 기분이다.",
       "ja": "かじの前に立ったり大砲の後ろに陣取れば、気分はすっかり一人前の船乗り。"
-    }
+    },
+    "x": 10,
+    "y": 4
   },
   {
     "id": 91,
@@ -3926,7 +4106,9 @@
       "en": "Place a register on the counter and plug it in, and presto—the shop is open for business!",
       "ko": "테이블 위에 계산대를 올리고 전원을 켜면, 순식간에 멋진 상점이 오픈!",
       "ja": "机の上にレジを置いて電気を通せば、あっという間に小さなお店のオープン。"
-    }
+    },
+    "x": 11,
+    "y": 4
   },
   {
     "id": 92,
@@ -3961,7 +4143,9 @@
       "en": "Sitting on the chair and gazing at the canvas, creative inspiration is sure to start flowing.",
       "ko": "의자에 앉아 하얀 캔버스를 가만히 바라보고 있으면 영감이 마구 샘솟는 것 같다.",
       "ja": "椅子に座ってキャンバスを見つめていると、素敵なひらめきが湧いてきそう。"
-    }
+    },
+    "x": 12,
+    "y": 4
   },
   {
     "id": 93,
@@ -3992,7 +4176,9 @@
       "en": "Place delicious food upon the offering tray, and big-eating Pokémon will be thrilled to partake.",
       "ko": "제단 접시 위에 맛있는 음식을 올려두면, 먹보 포켓몬들이 신나서 기뻐할 것이다.",
       "ja": "お皿の上においしいごはんをお供えすれば、くいしんぼうなポケモンも大喜びするはず。"
-    }
+    },
+    "x": 13,
+    "y": 4
   },
   {
     "id": 94,
@@ -4027,7 +4213,9 @@
       "en": "Sofa and plush doll all modeled after Pikachu! A Pokémon might mistake them for the real deal and come visit.",
       "ko": "소파도 인형도 온통 귀여운 피카츄 모습! 진짜 피카츄인 줄 알고 다가오는 포켓몬이 있을지도 모른다.",
       "ja": "ソファもぬいぐるみもピカチュウのかたち。本物と見間違えたポケモンが寄ってくるかも。"
-    }
+    },
+    "x": 14,
+    "y": 4
   },
   {
     "id": 95,
@@ -4074,7 +4262,9 @@
       "en": "Surrounded by all things adorable, you can't help feeling like a pampered princess.",
       "ko": "사랑스럽고 귀여운 가구들에 둘러싸여 있으면 마치 동화 속 공주님이 된 듯한 기분이 든다.",
       "ja": "キュートな家具に囲まれていると、まるでお姫さまになったかのような気分。"
-    }
+    },
+    "x": 15,
+    "y": 4
   },
   {
     "id": 96,
@@ -4117,7 +4307,9 @@
       "en": "Kicking back on the stylish sofa or hammock makes you feel like a high-society celebrity at an exclusive resort.",
       "ko": "리조트 소파나 해먹에 누워 느긋하게 쉬고 있으면, 마치 유명 인사가 된 듯 호화로운 기분이 든다.",
       "ja": "リゾートソファやハンモックに身をゆだねれば、まるでセレブになったかのような優雅な気分。"
-    }
+    },
+    "x": 16,
+    "y": 4
   },
   {
     "id": 97,
@@ -4160,7 +4352,9 @@
       "en": "A simple yet soothing natural space where Pokémon can enjoy a tranquil, comfortable life.",
       "ko": "소박하면서도 아늑하고 편안한 공간. 포켓몬들도 더없이 편안한 일상을 보낼 수 있다.",
       "ja": "シンプルでありながら落ち着ける空間。ポケモンたちも心地よく暮らすことができる。"
-    }
+    },
+    "x": 17,
+    "y": 4
   },
   {
     "id": 98,
@@ -4211,7 +4405,9 @@
       "en": "A small thicket formed of red grass, commonly found in mountainous areas.",
       "ko": "붉은 풀이 모여 자라난 작은 풀숲. 산속에서 흔히 볼 수 있다.",
       "ja": "赤い草が集まってできた小さな草むら。山あいでよく見かける。"
-    }
+    },
+    "x": 18,
+    "y": 4
   },
   {
     "id": 99,
@@ -4261,7 +4457,9 @@
       "en": "Moist red grass exudes a sweet scent that draws Pokémon closer.",
       "ko": "촉촉한 붉은 풀이 은은한 향기를 풍겨 포켓몬들을 끌어당긴다.",
       "ja": "しっとりとした赤い草が良い香りを漂わせ、ポケモンたちを引き寄せる。"
-    }
+    },
+    "x": 19,
+    "y": 4
   },
   {
     "id": 100,
@@ -4305,7 +4503,9 @@
       "en": "Gaze up at the tall triangular tree while leaning against a rock nestled in the red grass for a tranquil break.",
       "ko": "키 큰 삼각 나무를 올려다보며, 풀숲 바위에 기대어 느긋하게 한숨 돌린다.",
       "ja": "背の高い三角の木を見上げながら、草むらの岩にもたれてひと休み。"
-    }
+    },
+    "x": 0,
+    "y": 5
   },
   {
     "id": 101,
@@ -4345,7 +4545,9 @@
       "en": "Though red grass is typically found in the mountains, it thrives wonderfully near water as well.",
       "ko": "산속에서 흔히 보이는 붉은 풀이지만, 물가에서도 건강하게 잘 자란다.",
       "ja": "山あいでよく見かける赤い草だが、水辺でも生き生きと元気に育つ。"
-    }
+    },
+    "x": 1,
+    "y": 5
   },
   {
     "id": 102,
@@ -4390,7 +4592,9 @@
       "en": "Vibrant red grass grows in abundance high atop hilltops and mountain peaks.",
       "ko": "산꼭대기처럼 시원하게 트인 높은 언덕에도 붉은 풀이 무성하게 자라나 있다.",
       "ja": "山の頂上などの見晴らしの良い高台にも、赤い草が一面に生い茂っている。"
-    }
+    },
+    "x": 2,
+    "y": 5
   },
   {
     "id": 103,
@@ -4430,7 +4634,9 @@
       "en": "Bags packed with soil make great makeshift dumbbells. Fitness-loving Pokémon are bound to gather here!",
       "ko": "흙이 가득 든 모래주머니는 아령 대용으로 딱! 단련을 좋아하는 포켓몬들이 모여들 것 같다.",
       "ja": "土の入った袋はダンベル代わり。体を鍛えるのが好きなポケモンが集まってきそう。"
-    }
+    },
+    "x": 3,
+    "y": 5
   },
   {
     "id": 104,
@@ -4481,7 +4687,9 @@
       "en": "An elegant and gorgeous flower bed filled with blooms that flourish even on rocky ground.",
       "ko": "바위투성이 땅에 핀 꽃들이 만발한 우아하고 아름다운 꽃밭.",
       "ja": "岩場に咲く花が一面に広がる、優雅で美しい花畑。"
-    }
+    },
+    "x": 4,
+    "y": 5
   },
   {
     "id": 105,
@@ -4526,7 +4734,9 @@
       "en": "Flowers of the rocky ground emit an elegant fragrance that drifts softly through the cool shade.",
       "ko": "바위땅의 꽃에서 피어나는 그윽하고 우아한 향기가 주위에 부드럽게 감돈다.",
       "ja": "岩場に咲く花が気品ある香りを放ち、あたり一面にふんわりと漂う。"
-    }
+    },
+    "x": 5,
+    "y": 5
   },
   {
     "id": 106,
@@ -4571,7 +4781,9 @@
       "en": "Even beside gentle waters, these flowers of the rocky terrain bloom with proud, radiant grace.",
       "ko": "촉촉한 물가에서도 바위땅의 꽃은 도도하고 아름답게 피어난다.",
       "ja": "みずみずしい水辺でも、岩場に咲く花は誇らしげに美しく咲き誇る。"
-    }
+    },
+    "x": 6,
+    "y": 5
   },
   {
     "id": 107,
@@ -4620,7 +4832,9 @@
       "en": "A stage set right in the middle of a flower garden. Standing atop the tree stump bathed in soft lamp light feels like being a star.",
       "ko": "꽃밭 한가운데 마련된 특별한 무대. 그루터기에 올라서서 은은한 버섯 조명을 받으면 스타가 된 기분이다.",
       "ja": "花畑の中に作られたステージ。切り株の上に立ちランプの光を浴びれば、気分はまさに大スター。"
-    }
+    },
+    "x": 7,
+    "y": 5
   },
   {
     "id": 108,
@@ -4655,7 +4869,9 @@
       "en": "The vegetables in the patch are growing healthy and strong! Be sure to turn the soil occasionally to keep them nourished.",
       "ko": "텃밭의 채소들이 무럭무럭 자라나고 있다. 가끔씩 흙을 갈아주고 든든하게 영양을 보충해 주자.",
       "ja": "畑の野菜たちがすくすくと育っている。たまには土を耕して、しっかりと栄養をあげよう。"
-    }
+    },
+    "x": 8,
+    "y": 5
   },
   {
     "id": 109,
@@ -4695,7 +4911,9 @@
       "en": "Hop across the duckweed as stepping stones, or simply drift along together on the rippling water.",
       "ko": "개구리밥을 밟고 깡충깡충 건너거나, 물 위에 둥둥 떠서 함께 흔들거릴 수 있다.",
       "ja": "ウキクサの上をぴょんぴょん渡ったり、水に身を任せていっしょにぷかぷか漂ったりできる。"
-    }
+    },
+    "x": 9,
+    "y": 5
   },
   {
     "id": 110,
@@ -4731,7 +4949,9 @@
       "en": "Damp and covered in lush moss all around. An ideal sanctuary for Pokémon that love moist habitats.",
       "ko": "촉촉하고 축축하게 이끼가 한가득 자라난 곳. 습한 환경을 좋아하는 포켓몬에게 안성맞춤이다.",
       "ja": "しっとりと湿って、コケがびっしり生えている。ジメジメした場所が好きなポケモンにぴったり。"
-    }
+    },
+    "x": 10,
+    "y": 5
   },
   {
     "id": 111,
@@ -4771,7 +4991,9 @@
       "en": "With moist air and a serene atmosphere, Pokémon are sure to enjoy a relaxing time here.",
       "ko": "공기가 촉촉하고 고요한 분위기. 포켓몬들도 느긋한 시간을 보낼 수 있을 것 같다.",
       "ja": "しっとりとした空気と穏やかな雰囲気。ポケモンたちも、のんびりと過ごせそうだ。"
-    }
+    },
+    "x": 11,
+    "y": 5
   },
   {
     "id": 112,
@@ -4806,7 +5028,9 @@
       "en": "A hot spring surrounded by lush moss. Soak in the quiet serenity and unwind completely.",
       "ko": "푸른 이끼에 둘러싸인 온천. 고즈넉한 정취를 느끼며 느긋한 시간을 만끽해 보자.",
       "ja": "緑に囲まれた苔むす温泉。わびさびの風情を感じながら、のんびりとしたひとときを。"
-    }
+    },
+    "x": 12,
+    "y": 5
   },
   {
     "id": 113,
@@ -4841,7 +5065,9 @@
       "en": "Pokémon can soak in the hot spring while taking in the scenic view.",
       "ko": "포켓몬들도 따뜻한 온천에 몸을 담그며 아름다운 경치를 즐긴다.",
       "ja": "ポケモンたちも温泉につかりながら、きれいな景色を楽しんでいる。"
-    }
+    },
+    "x": 13,
+    "y": 5
   },
   {
     "id": 114,
@@ -4880,7 +5106,9 @@
       "en": "Alternating between the hot spring and a cold dip leaves your body feeling light and revitalized.",
       "ko": "따뜻한 온천과 시원한 냉탕을 번갈아 오가면, 온몸이 가뿐하고 개운해진다.",
       "ja": "温かい温泉と冷たい水風呂を行き来すれば、体も軽くなってすっきり爽快。"
-    }
+    },
+    "x": 14,
+    "y": 5
   },
   {
     "id": 115,
@@ -4920,7 +5148,9 @@
       "en": "Lava is everywhere and it's boiling hot—absolutely irresistible for Fire-type Pokémon.",
       "ko": "사방에 마그마가 가득해 무척 뜨겁다. 불꽃타입 포켓몬에게는 최고의 쉼터다.",
       "ja": "あたり一面マグマだらけでアツアツ。ほのおタイプのポケモンにはたまらない。"
-    }
+    },
+    "x": 15,
+    "y": 5
   },
   {
     "id": 116,
@@ -4959,7 +5189,9 @@
       "en": "A massive furnace sits beside the tools. Maybe someone will come by to kindle the flames.",
       "ko": "작업 도구 옆에 커다란 화로가 놓여 있다. 누군가 불을 피우러 올지도 모른다.",
       "ja": "作業道具のそばに大きな炉が置いてある。誰かが火をつけにやって来るかも。"
-    }
+    },
+    "x": 16,
+    "y": 5
   },
   {
     "id": 117,
@@ -5007,7 +5239,9 @@
       "en": "Steel frame construction is well underway. Muscular Pokémon might drop by to lend a hand.",
       "ko": "철골 공사가 한창 진행 중이다. 힘센 포켓몬이 도우러 와줄 것만 같다.",
       "ja": "鉄骨工事が進行中。力自慢のポケモンがお手伝いに来てくれそうだ。"
-    }
+    },
+    "x": 17,
+    "y": 5
   },
   {
     "id": 118,
@@ -5055,7 +5289,9 @@
       "en": "Moss clings all around the towering rocks. Beneath the dim glow of lanterns, it looks rather eerie.",
       "ko": "높다란 바위 주위에 이끼가 가득 끼어 있다. 랜턴 불빛 아래에서 왠지 으스스한 분위기를 풍긴다.",
       "ja": "高くそびえる岩のまわりには苔がびっしり。ランタンの灯りに照らされて、どこか不気味だ。"
-    }
+    },
+    "x": 18,
+    "y": 5
   },
   {
     "id": 119,
@@ -5108,7 +5344,9 @@
       "en": "Sneaking a snack hidden among the crates. Pokémon might tiptoe over for a bite too.",
       "ko": "짐 보관소에 숨어 몰래 간식을 냠냠. 포켓몬들도 살금살금 다가올지 모른다.",
       "ja": "荷物置き場に隠れてつまみ食い。ポケモンたちもこっそり近寄ってくるかも。"
-    }
+    },
+    "x": 19,
+    "y": 5
   },
   {
     "id": 120,
@@ -5147,7 +5385,9 @@
       "en": "What's on the menu for today's main dish? Look forward to the moment the lid is lifted!",
       "ko": "오늘의 메인 요리는 무엇일까? 뚜껑이 열리는 순간을 두근거리며 기다려 보자.",
       "ja": "今日のメインディッシュは何かな？フタを開ける瞬間をお楽しみに。"
-    }
+    },
+    "x": 0,
+    "y": 6
   },
   {
     "id": 121,
@@ -5191,7 +5431,9 @@
       "en": "While waiting for the fresh bread to bake, let's prep some tasty side dishes.",
       "ko": "빵이 노릇노릇 구워지길 기다리는 동안, 곁들일 요리를 준비해 보자.",
       "ja": "パンが焼き上がるのを待ちながら、付け合わせの準備をしよう。"
-    }
+    },
+    "x": 1,
+    "y": 6
   },
   {
     "id": 122,
@@ -5234,7 +5476,9 @@
       "en": "Wash the ingredients and dishes, then fire up the stove. What should we cook today?",
       "ko": "재료와 그릇을 씻고 불을 올려 요리 시작! 오늘은 어떤 맛있는 걸 만들어 볼까?",
       "ja": "食材と食器を洗って、火をつけてお料理。今日は何を作ろうかな？"
-    }
+    },
+    "x": 2,
+    "y": 6
   },
   {
     "id": 123,
@@ -5278,7 +5522,9 @@
       "en": "Food and drinks are buffet-style. Gather round and enjoy the party with everyone!",
       "ko": "음식과 음료는 모두 뷔페 스타일. 모두 함께 마음껏 파티를 즐겨보자!",
       "ja": "食べ物も飲み物もビュッフェスタイル。みんなで一緒に思いきり楽しもう。"
-    }
+    },
+    "x": 3,
+    "y": 6
   },
   {
     "id": 124,
@@ -5313,7 +5559,9 @@
       "en": "Drink in one hand, take it easy and flip through photos on the tablet.",
       "ko": "한 손에 음료를 들고, 태블릿으로 느긋하게 추억 속 사진을 넘겨보자.",
       "ja": "片手にドリンクを持ちながら、タブレットでのんびりと思い出の写真を振り返ろう。"
-    }
+    },
+    "x": 4,
+    "y": 6
   },
   {
     "id": 125,
@@ -5353,7 +5601,9 @@
       "en": "A bird Pokémon might hop up to the microphone and show off its lovely singing voice.",
       "ko": "새 포켓몬이 마이크 앞으로 다가와 고운 노랫소리를 들려줄지도 모른다.",
       "ja": "マイクの前にとりポケモンがやって来て、美しい歌声を披露してくれるかも。"
-    }
+    },
+    "x": 5,
+    "y": 6
   },
   {
     "id": 126,
@@ -5397,7 +5647,9 @@
       "en": "Step onto your very own stage and sing your heart out!",
       "ko": "나만의 특별한 무대에 올라 멋지게 노래를 불러보자!",
       "ja": "自分だけの特別なステージに立って、思いっきり歌おう！"
-    }
+    },
+    "x": 6,
+    "y": 6
   },
   {
     "id": 127,
@@ -5446,7 +5698,9 @@
       "en": "Pokémon can punch and work out to the lively beat with gusto.",
       "ko": "포켓몬들도 신나는 리듬에 맞춰 즐겁게 원투 운동을 한다.",
       "ja": "ポケモンたちもリズムに合わせて、ノリノリで体を動かしている。"
-    }
+    },
+    "x": 7,
+    "y": 6
   },
   {
     "id": 128,
@@ -5495,7 +5749,9 @@
       "en": "Listening to tunes while reading makes you feel even more relaxed than usual.",
       "ko": "음악을 틀어놓고 책을 읽으면, 평소보다 훨씬 편안하게 힐링할 수 있다.",
       "ja": "音楽を聴きながら読書をすれば、いつもよりずっとリラックスできそう。"
-    }
+    },
+    "x": 8,
+    "y": 6
   },
   {
     "id": 129,
@@ -5539,7 +5795,9 @@
       "en": "Place anything on the display pedestal, and it instantly looks like a priceless treasure.",
       "ko": "전시대 위에 올려두기만 해도 무엇이든 진귀한 보물처럼 보인다.",
       "ja": "展示台に飾るだけで、どんなものでも貴重な宝物に見えてくる。"
-    }
+    },
+    "x": 9,
+    "y": 6
   },
   {
     "id": 130,
@@ -5587,7 +5845,9 @@
       "en": "Adding some houseplants turns a simple locker room into a fresh, breezy space.",
       "ko": "관엽식물을 놓아두면 평범한 라커룸도 상쾌하고 싱그러운 분위기로 바뀐다.",
       "ja": "観葉植物を置くだけで、シンプルなロッカールームもさわやかな雰囲気に早変わり。"
-    }
+    },
+    "x": 10,
+    "y": 6
   },
   {
     "id": 131,
@@ -5631,7 +5891,9 @@
       "en": "A photo-perfect bronze statue! The adorable trio of Pokémon captivates everyone.",
       "ko": "사진 찍기 딱 좋은 동상 명소. 세 마리 포켓몬의 사랑스러운 모습에 모두가 푹 빠져든다.",
       "ja": "記念撮影にぴったりの銅像。3匹の愛らしい姿にみんな夢中だ。"
-    }
+    },
+    "x": 11,
+    "y": 6
   },
   {
     "id": 132,
@@ -5676,7 +5938,9 @@
       "en": "No crossing while the gate is down. Will the Pokémon stop and wait patiently too...?",
       "ko": "차단기가 내려와 있을 때는 통행금지. 포켓몬들도 얌전히 멈춰 서서 기다릴까…?",
       "ja": "遮断機が下りている間は通行止め。ポケモンたちもちゃんと止まってくれるかな…。"
-    }
+    },
+    "x": 12,
+    "y": 6
   },
   {
     "id": 133,
@@ -5727,7 +5991,9 @@
       "en": "Stove, sink, and cooking utensils—any chef would adore everything here.",
       "ko": "조리대와 싱크대, 주방 기구까지, 일류 셰프라면 마음에 쏙 들어 할 주방.",
       "ja": "コンロにシンク、調理器具まで、シェフならきっと気に入る調理場。"
-    }
+    },
+    "x": 13,
+    "y": 6
   },
   {
     "id": 134,
@@ -5770,7 +6036,9 @@
       "en": "Every piece of furniture placed here is top-notch, creating a truly magnificent, opulent space.",
       "ko": "놓여 있는 가구 하나하나가 최고급 일품. 그야말로 더할 나위 없이 럭셔리한 공간이다.",
       "ja": "並べられた家具のすべてが最高級の逸品。この上なく豪華で贅沢な空間だ。"
-    }
+    },
+    "x": 14,
+    "y": 6
   },
   {
     "id": 135,
@@ -5813,7 +6081,9 @@
       "en": "A serene, monochrome interior. When the lights are lit, the room feels even more tranquil.",
       "ko": "차분하고 묵직한 모노톤 공간. 조명을 켜면 한층 더 아늑하고 고요한 분위기가 감돈다.",
       "ja": "落ち着いたモノトーンの空間。明かりを灯せば、いっそう穏やかな雰囲気に包まれる。"
-    }
+    },
+    "x": 15,
+    "y": 6
   },
   {
     "id": 136,
@@ -5852,7 +6122,9 @@
       "en": "Simple yet sophisticated. The modern design radiates a chic and trendy feel.",
       "ko": "심플하면서도 세련된 감각. 모던한 디자인이 도시적이고 스타일리시한 느낌을 준다.",
       "ja": "シンプルでスタイリッシュ。モダンなデザインがおしゃれな雰囲気を漂わせる。"
-    }
+    },
+    "x": 16,
+    "y": 6
   },
   {
     "id": 137,
@@ -5903,7 +6175,9 @@
       "en": "A small patch of pink tall grass, commonly spotted drifting around the Sky Island.",
       "ko": "분홍빛 풀들로 이루어진 아담한 풀숲. 하늘섬에서 흔히 볼 수 있다.",
       "ja": "ピンク色の草が集まった小さな草むら。空島ではよく見かける。"
-    }
+    },
+    "x": 17,
+    "y": 6
   },
   {
     "id": 138,
@@ -5953,7 +6227,9 @@
       "en": "Pink grass thriving in the shade beneath the trees. It feels pleasantly damp.",
       "ko": "나무 그늘 아래 자라난 분홍색 풀. 살짝 촉촉한 습기를 머금고 있다.",
       "ja": "木かげに生えたピンク色の草。ほんのりと湿り気を帯びている。"
-    }
+    },
+    "x": 18,
+    "y": 6
   },
   {
     "id": 139,
@@ -5998,7 +6274,9 @@
       "en": "The pink grass reflects against the water's surface, creating a truly enchanting view.",
       "ko": "분홍빛 풀과 맑은 물결이 서로 어우러져 무척이나 아름답다.",
       "ja": "ピンクの草と水面が互いに引き立て合い、とても美しい景色を見せてくれる。"
-    }
+    },
+    "x": 19,
+    "y": 6
   },
   {
     "id": 140,
@@ -6048,7 +6326,9 @@
       "en": "Pink grass that grows high above the clouds. Even in howling winds, it thrives with vigor.",
       "ko": "구름 위 높은 언덕에서 자라는 분홍 풀숲. 거센 바람이 불어와도 씩씩하게 자라난다.",
       "ja": "雲の上の高台に広がるピンクの草むら。強い風が吹きつけても力強く育っている。"
-    }
+    },
+    "x": 0,
+    "y": 7
   },
   {
     "id": 141,
@@ -6088,7 +6368,9 @@
       "en": "A long-abandoned concrete pipe. It's hollow inside, making it the ultimate secret base.",
       "ko": "오랫동안 쓰지 않은 토관. 안쪽이 뻥 뚫려 있어 비밀기지로 삼기에 안성맞춤이다.",
       "ja": "長いこと使われていない土管。中は空っぽで、秘密基地にするのにぴったりだ。"
-    }
+    },
+    "x": 1,
+    "y": 7
   },
   {
     "id": 142,
@@ -6139,7 +6421,9 @@
       "en": "A lovely flower bed bursting with soft, fluffy blossoms native to the Sky Island.",
       "ko": "하늘섬 특유의 보송보송하고 푹신한 꽃들이 가득 피어난 사랑스러운 꽃밭.",
       "ja": "空島ならではのフワフワな花が一面に咲き誇る、かわいらしい花畑。"
-    }
+    },
+    "x": 2,
+    "y": 7
   },
   {
     "id": 143,
@@ -6189,7 +6473,9 @@
       "en": "Beneath the cool shade of trees, Sky Island flowers bloom gently and cutely.",
       "ko": "시원한 나무 그늘 아래, 하늘섬의 꽃들이 보드랍고 사랑스럽게 피어 있다.",
       "ja": "涼しい木かげの下、空島の花たちがふんわりと可愛らしく咲いている。"
-    }
+    },
+    "x": 3,
+    "y": 7
   },
   {
     "id": 144,
@@ -6234,7 +6520,9 @@
       "en": "Even in moisture and water, these fluffy Sky Island blooms release a soft, soothing fragrance.",
       "ko": "촉촉한 물가 속에서도 하늘섬의 꽃들은 은은하고 부드러운 향기를 풍긴다.",
       "ja": "水辺にあっても、空島のフワフワな花はやさしい香りを漂わせている。"
-    }
+    },
+    "x": 4,
+    "y": 7
   },
   {
     "id": 145,
@@ -6277,7 +6565,9 @@
       "en": "Time drifts by peacefully at the water's edge. Step aboard the small boat and take it easy.",
       "ko": "물가에 잔잔하고 평화로운 시간이 흐른다. 작은 배에 올라타 느긋하게 하루를 보내보자.",
       "ja": "水辺を穏やかな時間が流れていく。小舟に揺られながら、のんびりと過ごそう。"
-    }
+    },
+    "x": 5,
+    "y": 7
   },
   {
     "id": 146,
@@ -6320,7 +6610,9 @@
       "en": "Light the fires to illuminate the path to the waterfall. Pokémon might come by to admire the falls!",
       "ko": "불을 밝혀 폭포로 향하는 길을 비춰보자. 포켓몬들도 시원한 폭포 구경을 올지도 모른다.",
       "ja": "明かりを灯して滝へと続く道を照らそう。ポケモンたちも滝を見に集まってくるかも。"
-    }
+    },
+    "x": 6,
+    "y": 7
   },
   {
     "id": 147,
@@ -6355,7 +6647,9 @@
       "en": "Cozy nest boxes and neatly trimmed flower hedges. You can almost hear birds warbling nearby.",
       "ko": "아늑한 새집과 정갈한 꽃 울타리. 어디선가 산뜻한 새들의 지저귐이 들려오는 듯하다.",
       "ja": "心地よい巣箱ときれいな生け垣。どこからか小鳥のさえずりが聞こえてきそうだ。"
-    }
+    },
+    "x": 7,
+    "y": 7
   },
   {
     "id": 148,
@@ -6395,7 +6689,9 @@
       "en": "A modest, straightforward bathroom. Pokémon might even come by for a refreshing bath.",
       "ko": "심플하고 평범한 욕실. 포켓몬들도 이곳에 찾아와 목욕을 즐길지도 모른다.",
       "ja": "ごく普通のバスルーム。ポケモンたちもここにお風呂に入りに来るかも。"
-    }
+    },
+    "x": 8,
+    "y": 7
   },
   {
     "id": 149,
@@ -6430,7 +6726,9 @@
       "en": "Park your bike and take a quick breather. Occasionally, Pokémon might be hiding behind the vending machine.",
       "ko": "자전거를 세워두고 잠시 쉬어가기. 자판기 뒤편에 포켓몬이 숨어있을 때도 있다.",
       "ja": "自転車を止めてちょっとひと休み。自販機の裏にポケモンが隠れていることも。"
-    }
+    },
+    "x": 9,
+    "y": 7
   },
   {
     "id": 150,
@@ -6470,7 +6768,9 @@
       "en": "Resting by the cozy fireplace, even chilly bodies will warm right up.",
       "ko": "따스한 벽난로 앞에 있으면, 꽁꽁 얼어붙었던 몸도 사르르 녹아내린다.",
       "ja": "暖炉の前にいれば、冷えきった体もじんわりと温まっていく。"
-    }
+    },
+    "x": 10,
+    "y": 7
   },
   {
     "id": 151,
@@ -6510,7 +6810,9 @@
       "en": "Chant a chant before the crystal, and you might wield unseen power... or maybe not!",
       "ko": "수정구 앞에서 주문을 외우면 보이지 않는 신비한 힘을 다룰 수 있게 될지도…?",
       "ja": "水晶の前で呪文を唱えれば、目に見えない不思議な力を操れる……かも？"
-    }
+    },
+    "x": 11,
+    "y": 7
   },
   {
     "id": 152,
@@ -6554,7 +6856,9 @@
       "en": "Gaze deep into the crystal with psychic power—you just might catch a glimpse of the future!",
       "ko": "신비로운 사이코 파워로 수정구를 들여다보면 머지않은 미래가 보일지도 몰라요!",
       "ja": "サイコパワーを込めて水晶をのぞき込めば、未来の姿が見えてくるかも？"
-    }
+    },
+    "x": 12,
+    "y": 7
   },
   {
     "id": 153,
@@ -6594,7 +6898,9 @@
       "en": "An old TV tossed out at the dump. Surprisingly, it still seems to turn on.",
       "ko": "쓰레기장에 버려진 낡은 TV. 신기하게도 아직 전원이 켜지는 모양이다.",
       "ja": "ゴミ捨て場に捨てられたテレビ。まだ電源がつくみたいだ。"
-    }
+    },
+    "x": 13,
+    "y": 7
   },
   {
     "id": 154,
@@ -6642,7 +6948,9 @@
       "en": "A drop-off point for oversized waste. Leave unwanted appliances right here.",
       "ko": "대형 폐기물을 버릴 수 있는 쓰레기장. 쓰지 않는 가전제품은 여기에 모아두자.",
       "ja": "大きな不用品を捨てられる粗大ゴミ置き場。いらなくなった家電はここに置こう。"
-    }
+    },
+    "x": 14,
+    "y": 7
   },
   {
     "id": 155,
@@ -6690,7 +6998,9 @@
       "en": "Conducting an intense investigation alongside Arcanine. A tense vibe fills the air.",
       "ko": "파트너 윈디와 함께 진지하게 심문 중. 팽팽한 긴장감이 방 안을 감돈다.",
       "ja": "相棒のウインディと一緒に取り調べの真っ最中。ピリッとした緊張感が漂っている。"
-    }
+    },
+    "x": 15,
+    "y": 7
   },
   {
     "id": 156,
@@ -6743,7 +7053,9 @@
       "en": "Manhole maintenance in progress. Unauthorized personnel, please keep away!",
       "ko": "맨홀 점검 작업 진행 중! 관계자 외 출입 금지, 가까이 오지 마세요.",
       "ja": "マンホールの点検中につき、関係者以外は立ち入り禁止！"
-    }
+    },
+    "x": 16,
+    "y": 7
   },
   {
     "id": 157,
@@ -6787,7 +7099,9 @@
       "en": "Wash up and towel off for instant refreshment! Don't forget to check the mirror and look your best.",
       "ko": "세수하고 수건으로 닦아내면 상쾌함이 가득! 거울을 보고 단정하게 옷매무새를 가다듬자.",
       "ja": "顔を洗ってタオルで拭けば気分爽快！鏡をのぞいて身だしなみチェックもお忘れなく。"
-    }
+    },
+    "x": 17,
+    "y": 7
   },
   {
     "id": 158,
@@ -6826,7 +7140,9 @@
       "en": "Set up big speakers and a huge TV, and it feels just like an actual movie theater.",
       "ko": "큼직한 스피커와 대형 TV를 배치해 두니, 마치 진짜 영화관에 온 듯한 기분이다.",
       "ja": "大きなスピーカーとテレビを置けば、気分はまるで本物の映画館。"
-    }
+    },
+    "x": 18,
+    "y": 7
   },
   {
     "id": 159,
@@ -6874,7 +7190,9 @@
       "en": "Just sitting at the desk with a pencil in hand makes you feel a whole lot smarter.",
       "ko": "연필을 쥐고 책상 앞에 앉기만 해도 어쩐지 머리가 똑똑해진 기분이 든다.",
       "ja": "鉛筆を握って机に向かうだけで、なんだか少し賢くなった気分になれる。"
-    }
+    },
+    "x": 19,
+    "y": 7
   },
   {
     "id": 160,
@@ -6918,7 +7236,9 @@
       "en": "Playing rhythm games on the big TV! Step and groove on the dance mat to the upbeat rhythm.",
       "ko": "대형 TV로 신나는 리듬 게임을 플레이! 비트에 맞춰 매트 위에서 스텝을 밟아보자.",
       "ja": "大画面テレビでリズムゲーム！ビートに合わせてマットの上でステップを踏もう。"
-    }
+    },
+    "x": 0,
+    "y": 8
   },
   {
     "id": 161,
@@ -6953,7 +7273,9 @@
       "en": "Lather up the Mareep sponge with soap and scrub that bathtub until it's squeaky clean!",
       "ko": "메리프 스펀지에 세제를 듬뿍 묻혀, 욕조를 반짝반짝 뽀득하게 닦아내자!",
       "ja": "メリープのスポンジに洗剤をたっぷりつけて、お風呂をキュキュッとピカピカに磨こう！"
-    }
+    },
+    "x": 1,
+    "y": 8
   },
   {
     "id": 162,
@@ -6997,7 +7319,9 @@
       "en": "Keep your skin hydrated and refreshed, and your makeup will turn out even more flawless.",
       "ko": "피부를 촉촉하게 수분 충전해 주면 화장이 평소보다 훨씬 더 예쁘게 잘 받는다.",
       "ja": "お肌をしっとり潤わせれば、いつものメイクもいっそう綺麗にキマりそう。"
-    }
+    },
+    "x": 2,
+    "y": 8
   },
   {
     "id": 163,
@@ -7040,7 +7364,9 @@
       "en": "Just flick on the light, and you can happily browse for books even in the middle of the night.",
       "ko": "따스한 스탠드 불빛만 켜두면 야심한 밤에도 책을 차분히 찾아 읽을 수 있다.",
       "ja": "明かりを灯せば、夜になってもゆっくりお気に入りの本を探せる。"
-    }
+    },
+    "x": 3,
+    "y": 8
   },
   {
     "id": 164,
@@ -7075,7 +7401,9 @@
       "en": "Sit side by side and let the arcade battle begin! Pokémon might jump in to play too.",
       "ko": "나란히 앉는 순간 신나는 대전 게임 시작! 포켓몬들도 승부를 겨루러 올지도 모른다.",
       "ja": "並んで座れば白熱の対戦ゲームがスタート！ポケモンたちも遊びに来てくれるかも。"
-    }
+    },
+    "x": 4,
+    "y": 8
   },
   {
     "id": 165,
@@ -7110,7 +7438,9 @@
       "en": "With a huge slide and loads of toys, it's hard to decide what to play with first!",
       "ko": "커다란 미끄럼틀과 알록달록 장난감이 가득해, 무엇부터 가지고 놀아야 할지 고민된다.",
       "ja": "大きなすべり台やいろんなオモチャがいっぱいで、どれから遊ぼうか迷っちゃう。"
-    }
+    },
+    "x": 5,
+    "y": 8
   },
   {
     "id": 166,
@@ -7153,7 +7483,9 @@
       "en": "Sit in the office chair and type away clackety-clack. When you get tired, take a break with a drink.",
       "ko": "사무용 의자에 앉아 타닥타닥 타이핑을 한다. 피곤할 땐 음료를 마시며 잠시 쉬어가자.",
       "ja": "オフィスチェアに座って、カタカタとタイピング。疲れたら飲み物を飲んでひと休みしよう。"
-    }
+    },
+    "x": 6,
+    "y": 8
   },
   {
     "id": 167,
@@ -7207,7 +7539,9 @@
       "en": "A place for storing old documents and unused items. Occasionally, a Pokémon might wander in by mistake.",
       "ko": "오래된 자료나 안 쓰는 물건들을 보관하는 장소. 가끔 포켓몬이 실수로 잘못 들어오기도 한다.",
       "ja": "古い資料や使わなくなった物を置く場所。たまにポケモンがうっかり迷い込んでくることも。"
-    }
+    },
+    "x": 7,
+    "y": 8
   },
   {
     "id": 168,
@@ -7246,7 +7580,9 @@
       "en": "A space where plenty of experiments can be conducted. Someone's research notes might still remain here.",
       "ko": "수많은 실험을 마음껏 할 수 있는 공간. 누군가의 연구 기록이 아직 남아 있을지도 모른다.",
       "ja": "たくさんの実験を行える空間。誰かの研究記録がまだ残っているかもしれない。"
-    }
+    },
+    "x": 8,
+    "y": 8
   },
   {
     "id": 169,
@@ -7289,7 +7625,9 @@
       "en": "Keep studying and researching, and you might become just as knowledgeable as Professor Tangrowth.",
       "ko": "연구를 꾸준히 하다 보면 덩쿠림보 박사처럼 박학다식해질 수 있을지도 모른다.",
       "ja": "研究を重ねていけば、モジャンボ博士のように物知りになれるかもしれない。"
-    }
+    },
+    "x": 9,
+    "y": 8
   },
   {
     "id": 170,
@@ -7328,7 +7666,9 @@
       "en": "The research theme is Pokémon and science. All the data has already been logged into the computer.",
       "ko": "연구 주제는 포켓몬과 과학. 데이터는 이미 컴퓨터에 입력되어 있다.",
       "ja": "研究のテーマはポケモンと科学。データはすでにパソコンに入力されている。"
-    }
+    },
+    "x": 10,
+    "y": 8
   },
   {
     "id": 171,
@@ -7368,7 +7708,9 @@
       "en": "Anyone is free to flip through the newspapers and magazines placed here.",
       "ko": "이곳에 놓인 신문과 잡지는 누구나 자유롭게 꺼내 읽을 수 있다.",
       "ja": "ここに置かれた新聞や雑誌は、誰でも自由に読むことができる。"
-    }
+    },
+    "x": 11,
+    "y": 8
   },
   {
     "id": 172,
@@ -7407,7 +7749,9 @@
       "en": "With spotlights shining to the rhythm of the drums, the suspense of opening the surprise box reaches its climax.",
       "ko": "스포트라이트가 켜지고 북소리 리듬이 울려 퍼지면, 깜짝 상자를 여는 긴장감도 최고조에 달한다.",
       "ja": "スポットライトと太鼓のリズムに合わせて、びっくり箱を開ける緊張感も最高潮に達する。"
-    }
+    },
+    "x": 12,
+    "y": 8
   },
   {
     "id": 173,
@@ -7447,7 +7791,9 @@
       "en": "A conspicuous switch right next to the surprise box. Whether to press it is entirely up to you.",
       "ko": "깜짝 상자 옆에 눈에 띄게 놓인 스위치. 누를지 말지는 당신의 선택에 달렸다.",
       "ja": "びっくり箱の隣にある目立つスイッチ。押すかどうかはあなた次第。"
-    }
+    },
+    "x": 13,
+    "y": 8
   },
   {
     "id": 174,
@@ -7491,7 +7837,9 @@
       "en": "As a memento of climbing to the top, poke your face through the cutout board and take a photo!",
       "ko": "높은 곳에 올라온 기념으로 패널 구멍에 얼굴을 쏙 내밀고 사진을 찍어보자.",
       "ja": "高い所に登った記念に、パネルの穴から顔を出して記念写真を撮ってみよう。"
-    }
+    },
+    "x": 14,
+    "y": 8
   },
   {
     "id": 175,
@@ -7530,7 +7878,9 @@
       "en": "Somehow the tires catch the eye more than the giant slide. Have fun playing with all kinds of tires!",
       "ko": "거대한 미끄럼틀보다 왠지 타이어가 더 눈에 띈다. 다양한 타이어로 신나게 놀아보자.",
       "ja": "大きなすべり台よりも、なぜかタイヤのほうが目を引く。色々なタイヤで思いきり遊ぼう。"
-    }
+    },
+    "x": 15,
+    "y": 8
   },
   {
     "id": 176,
@@ -7573,7 +7923,9 @@
       "en": "Power up the cash register, and you can trade with everyone even out in the heart of nature.",
       "ko": "계산대에 전기를 연결하면 대자연 속에서도 모두와 함께 거래를 즐길 수 있다.",
       "ja": "レジに電気を通せば、大自然の中でもみんなと取引ができる。"
-    }
+    },
+    "x": 16,
+    "y": 8
   },
   {
     "id": 177,
@@ -7612,7 +7964,9 @@
       "en": "Construction sites require plenty of power too. Use surplus wood as fuel!",
       "ko": "공사 현장에도 많은 전력이 필요한 법. 남은 목재를 땔감으로 활용해보자.",
       "ja": "工事現場でもたくさんの電力が必要。余った木材を燃料にしよう。"
-    }
+    },
+    "x": 17,
+    "y": 8
   },
   {
     "id": 178,
@@ -7652,7 +8006,9 @@
       "en": "If you master the spirit of martial arts, you might even be able to lift heavy boulders.",
       "ko": "무도의 정신을 깨우치면 무거운 바위라도 거뜬히 들어 올릴 수 있을지도 모른다.",
       "ja": "武道の精神を極めれば、重い岩だって軽々と持ち上げられるかもしれない。"
-    }
+    },
+    "x": 18,
+    "y": 8
   },
   {
     "id": 179,
@@ -7691,7 +8047,9 @@
       "en": "Sitting in the plush chair with the organization's emblem behind you makes you feel just like the boss.",
       "ko": "푹신한 의자에 앉아 등 뒤에 조직의 엠블럼을 두르면, 마치 자신이 보스가 된 듯한 기분이 든다.",
       "ja": "ふかふかのイスに座り、背後に組織のシンボルを背負えば、まるで自分がボスの気分。"
-    }
+    },
+    "x": 19,
+    "y": 8
   },
   {
     "id": 180,
@@ -7722,7 +8080,9 @@
       "en": "Nine flames flicker gently, casting a mysterious aura all around.",
       "ko": "아홉 개의 불꽃이 흔들흔들 일렁이며 주위에 신비로운 기운이 감돈다.",
       "ja": "9つの炎がゆらゆらと揺らめき、あたりに神秘的な空気が漂っている。"
-    }
+    },
+    "x": 0,
+    "y": 9
   },
   {
     "id": 181,
@@ -7770,7 +8130,9 @@
       "en": "Though they're all plush toys on display, some Pokémon might mistake them for the real thing.",
       "ko": "진열된 것은 전부 인형이지만, 진짜 포켓몬으로 착각하는 친구가 있을지도 모른다.",
       "ja": "並んでいるのはすべてぬいぐるみだが、本物と勘違いするポケモンもいるかもしれない。"
-    }
+    },
+    "x": 1,
+    "y": 9
   },
   {
     "id": 182,
@@ -7817,7 +8179,9 @@
       "en": "A super-effective comfort zone for gaming. Settle into the chair and immerse yourself in the gaming world.",
       "ko": "게임을 즐기기에 효과만점인 쾌적한 공간. 의자에 앉아 게임 속 세상에 푹 빠져보자.",
       "ja": "ゲームを遊ぶのにうってつけの快適な空間。イスに座って、ゲームの世界に没頭しよう。"
-    }
+    },
+    "x": 2,
+    "y": 9
   },
   {
     "id": 183,
@@ -7856,7 +8220,9 @@
       "en": "Surrounded by trendy, colorful pop furniture, your heart will leap with excitement.",
       "ko": "통통 튀는 컬러풀한 가구에 둘러싸여 있으면 마음까지 덩달아 들뜨고 즐거워진다.",
       "ja": "ポップでカラフルな家具に囲まれて、心までウキウキと弾んでくる。"
-    }
+    },
+    "x": 3,
+    "y": 9
   },
   {
     "id": 184,
@@ -7900,7 +8266,9 @@
       "en": "Cast your line and wait patiently—a Water-type Pokémon might come swimming by.",
       "ko": "낚싯줄을 드리우고 가만히 기다리면 물타입 포켓몬이 다가올지도 모른다.",
       "ja": "釣り糸を垂らしてじっと待てば、みずタイプのポケモンがやってくるかも。"
-    }
+    },
+    "x": 4,
+    "y": 9
   },
   {
     "id": 185,
@@ -7949,7 +8317,9 @@
       "en": "Enjoy the thrills of ocean fishing too. You might hook Pokémon quite different from those in rivers or lakes.",
       "ko": "바다에서도 낚시의 손맛을 즐겨보자. 강이나 호수와는 다른 포켓몬이 찾아올지도 모른다.",
       "ja": "海でも釣りの楽しさを満喫しよう。川や湖とはひと味違うポケモンがやってくるかも。"
-    }
+    },
+    "x": 5,
+    "y": 9
   },
   {
     "id": 186,
@@ -7998,7 +8368,9 @@
       "en": "Pokémon live in marshlands too. Cast your line down near the muddy waters.",
       "ko": "늪지대에도 포켓몬이 살고 있다. 진흙탕 근처에 낚싯줄을 드리워보자.",
       "ja": "沼地にもポケモンは暮らしている。泥水の近くに釣り糸を垂らしてみよう。"
-    }
+    },
+    "x": 6,
+    "y": 9
   },
   {
     "id": 187,
@@ -8042,7 +8414,9 @@
       "en": "A Pokémon relaxing in the hot spring might be drawn over by the bait.",
       "ko": "온천을 즐기던 포켓몬이 미끼에 이끌려 다가올지도 모른다.",
       "ja": "温泉に浸かっているポケモンが、釣りエサに惹かれて寄ってくるかも。"
-    }
+    },
+    "x": 7,
+    "y": 9
   },
   {
     "id": 188,
@@ -8081,7 +8455,9 @@
       "en": "Drop a line into the bubbling magma, and you might just catch a Pokémon...?",
       "ko": "마그마 속에 낚싯줄을 드리우면 포켓몬을 낚을 수 있을지도...?",
       "ja": "マグマの中に釣り糸を垂らせば、ポケモンが釣れるかも……。"
-    }
+    },
+    "x": 8,
+    "y": 9
   },
   {
     "id": 189,
@@ -8124,7 +8500,9 @@
       "en": "Strum the electrifying guitar, and an amped-up, fiery rock show kicks off.",
       "ko": "신나는 기타를 연주하면 하이하고 열정적인 라이브가 시작된다.",
       "ja": "ノリノリのギターをかき鳴らせば、ハイで熱狂的なパフォーマンスが幕を開ける。"
-    }
+    },
+    "x": 9,
+    "y": 9
   },
   {
     "id": 190,
@@ -8167,7 +8545,9 @@
       "en": "Pluck the deep bass, and a mellow, low-key rock show begins.",
       "ko": "묵직한 베이스를 연주하면 로우하고 쿨한 라이브가 시작된다.",
       "ja": "重低音のベースを奏でれば、ローでクールなパフォーマンスが幕を開ける。"
-    }
+    },
+    "x": 10,
+    "y": 9
   },
   {
     "id": 191,
@@ -8210,7 +8590,9 @@
       "en": "A gloomy and eerie space that looks as though mysterious rituals are performed here.",
       "ko": "어딘가 으스스한 어두운 공간. 기괴한 의식이 치러질 것만 같은 분위기다.",
       "ja": "どこか薄暗く不気味な空間。怪しげな儀式が行われそうな気配が漂っている。"
-    }
+    },
+    "x": 11,
+    "y": 9
   },
   {
     "id": 192,
@@ -8253,7 +8635,9 @@
       "en": "A somewhat mystical space that seems destined for sacred rituals.",
       "ko": "어딘가 신비로운 공간. 성스러운 의식이 거행될 것만 같은 분위기다.",
       "ja": "どこか神秘的な空間。厳かな儀式が行われそうな気配が漂っている。"
-    }
+    },
+    "x": 12,
+    "y": 9
   },
   {
     "id": 193,
@@ -8304,7 +8688,9 @@
       "en": "Displays the fossil of an ancient Pokémon. A majestic skeleton worthy of the king of the skies.",
       "ko": "고대 포켓몬의 화석을 전시하고 있다. 하늘의 제왕다운 위풍당당한 골격이다.",
       "ja": "古代のポケモンの化石を展示している。大空の王者にふさわしい堂々とした骨格だ。"
-    }
+    },
+    "x": 13,
+    "y": 9
   },
   {
     "id": 194,
@@ -8339,7 +8725,9 @@
       "en": "Displays the fossil of an ancient Pokémon. A skull as hard as solid iron.",
       "ko": "고대 포켓몬의 화석을 전시하고 있다. 마치 쇠처럼 단단한 두개골이다.",
       "ja": "古代のポケモンの化石を展示している。まるで鉄のように頑丈な頭蓋骨だ。"
-    }
+    },
+    "x": 14,
+    "y": 9
   },
   {
     "id": 195,
@@ -8382,7 +8770,9 @@
       "en": "Displays the fossil of an ancient Pokémon. A skull even harder than steel.",
       "ko": "고대 포켓몬의 화석을 전시하고 있다. 강철보다도 훨씬 단단한 두개골이다.",
       "ja": "古代のポケモンの化石を展示している。鋼鉄よりもさらに硬い頭蓋骨だ。"
-    }
+    },
+    "x": 15,
+    "y": 9
   },
   {
     "id": 196,
@@ -8417,7 +8807,9 @@
       "en": "Displays the fossil of an ancient Pokémon. A neck shield as sturdy as armor.",
       "ko": "고대 포켓몬의 화석을 전시하고 있다. 마치 방패처럼 단단한 목둘레 깃이다.",
       "ja": "古代のポケモンの化石を展示している。まるで盾のように頑丈な襟飾りだ。"
-    }
+    },
+    "x": 16,
+    "y": 9
   },
   {
     "id": 197,
@@ -8460,7 +8852,9 @@
       "en": "Displays the fossil of an ancient Pokémon. A neck shield as solid as a defensive wall.",
       "ko": "고대 포켓몬의 화석을 전시하고 있다. 방벽처럼 견고한 목둘레 깃이다.",
       "ja": "古代のポケモンの化石を展示している。防壁のように頑丈な襟飾りだ。"
-    }
+    },
+    "x": 17,
+    "y": 9
   },
   {
     "id": 198,
@@ -8495,7 +8889,9 @@
       "en": "Displays the fossil of an ancient Pokémon. Part of a massive jaw that could crush anything.",
       "ko": "고대 포켓몬의 화석을 전시하고 있다. 무엇이든 깨물어 부수는 턱의 일부분이다.",
       "ja": "古代のポケモンの化石を展示している。どんな物でも噛み砕く大アゴの一部だ。"
-    }
+    },
+    "x": 18,
+    "y": 9
   },
   {
     "id": 199,
@@ -8542,7 +8938,9 @@
       "en": "Displays the fossil of an ancient Pokémon. A mighty skeleton worthy of the king of the land.",
       "ko": "고대 포켓몬의 화석을 전시하고 있다. 대지의 제왕다운 위풍당당한 골격이다.",
       "ja": "古代のポケモンの化石を展示している。大地の王者にふさわしい威厳ある骨格だ。"
-    }
+    },
+    "x": 19,
+    "y": 9
   },
   {
     "id": 200,
@@ -8577,7 +8975,9 @@
       "en": "Displays the fossil of an ancient Pokémon. Part of a neck sail that was preserved in ice.",
       "ko": "고대 포켓몬의 화석을 전시하고 있다. 얼음에 갇혀 있던 목 지느러미의 일부분이다.",
       "ja": "古代のポケモンの化石を展示している。氷漬けになっていた首のヒレの一部だ。"
-    }
+    },
+    "x": 0,
+    "y": 10
   },
   {
     "id": 201,
@@ -8620,7 +9020,9 @@
       "en": "Displays the fossil of an ancient Pokémon. A neck sail as breathtakingly beautiful as an aurora.",
       "ko": "고대 포켓몬의 화석을 전시하고 있다. 마치 오로라처럼 아름다운 목 지느러미다.",
       "ja": "古代のポケモンの化石を展示している。まるでオーロラのように美しい首のヒレだ。"
-    }
+    },
+    "x": 1,
+    "y": 10
   },
   {
     "id": 202,
@@ -8659,7 +9061,9 @@
       "en": "A sparkling, translucent blue cream soda. Gazing at it feels just like looking into the ocean depths.",
       "ko": "투명하고 푸른 크림소다. 바라보고 있으면 마치 바닷속 풍경을 들여다보는 듯하다.",
       "ja": "透き通るような青いクリームソーダ。眺めているだけで海の中を覗いている気分になる。"
-    }
+    },
+    "x": 2,
+    "y": 10
   },
   {
     "id": 203,
@@ -8698,7 +9102,9 @@
       "en": "Crispy, golden-fried star-shaped potatoes. So delicious it sends a tingling thrill all over!",
       "ko": "바삭바삭하게 튀겨낸 별 모양 감자튀김. 온몸이 찌릿찌릿할 정도로 맛있다.",
       "ja": "カリッと香ばしく揚がった星型のポテト。全身がしびれるほどのおいしさ。"
-    }
+    },
+    "x": 3,
+    "y": 10
   },
   {
     "id": 204,
@@ -8737,7 +9143,9 @@
       "en": "A round pizza slathered with fiery sauce. Spicy enough to make you feel like breathing flames!",
       "ko": "매콤한 소스를 듬뿍 바른 둥근 피자. 입에서 불을 뿜을 수 있을 정도로 화끈하게 맵다.",
       "ja": "辛いソースがたっぷり塗られた丸いピザ。火を吹きそうなほどスパイシー。"
-    }
+    },
+    "x": 4,
+    "y": 10
   },
   {
     "id": 205,
@@ -8776,7 +9184,9 @@
       "en": "Afternoon tea enjoyed from a relaxing chair, savoring an elegant and graceful atmosphere.",
       "ko": "의자에 앉아 즐기는 나른한 오후의 티타임. 우아한 분위기를 마음껏 만끽할 수 있다.",
       "ja": "イスに座って楽しむ昼下がりのティータイム。優雅なひとときを味わえる。"
-    }
+    },
+    "x": 5,
+    "y": 10
   },
   {
     "id": 206,
@@ -8815,7 +9225,9 @@
       "en": "Cookies made with dark chocolate aren't overly sweet, carrying a gentle and soothing flavor.",
       "ko": "다크 초콜릿으로 구워낸 쿠키는 달지 않지만 은은하고 부드러운 맛이 감돈다.",
       "ja": "ブラックチョコで焼き上げたクッキーは甘さ控えめで、どこか優しい味わい。"
-    }
+    },
+    "x": 6,
+    "y": 10
   },
   {
     "id": 207,
@@ -8854,7 +9266,9 @@
       "en": "Bite into a sandwich packed full of fresh veggies, and your body will brim with vitality.",
       "ko": "신선한 채소가 듬뿍 들어간 샌드위치를 먹으면 온몸에서 활력이 샘솟는 것만 같다.",
       "ja": "野菜たっぷりのサンドイッチを食べれば、体の中から元気が湧いてくるよう。"
-    }
+    },
+    "x": 7,
+    "y": 10
   },
   {
     "id": 208,
@@ -8893,7 +9307,9 @@
       "en": "Chilly shaved ice served with crunchy ice bits. Eat it and you'll feel frozen from head to toe!",
       "ko": "얼음이 곁들여진 시원한 빙수. 먹다 보면 온몸이 오싹해져 꽁꽁 얼어붙을 것만 같다.",
       "ja": "氷が添えられた冷たいかき氷。食べれば全身ひんやり、凍りつきそうになる。"
-    }
+    },
+    "x": 8,
+    "y": 10
   },
   {
     "id": 209,
@@ -8932,7 +9348,9 @@
       "en": "Adorned with a giant ribbon and cute heart toppings, this sweet cake is simply lovely.",
       "ko": "커다란 리본과 하트 장식이 무척 사랑스럽고 달콤하기 그지없는 케이크.",
       "ja": "大きなリボンとハートの飾りがとてもキュート。とびきり甘くておいしい。"
-    }
+    },
+    "x": 9,
+    "y": 10
   },
   {
     "id": 210,
@@ -8973,7 +9391,9 @@
       "en": "A flower meadow blooming with warm yellow blossoms. Just gazing at it fills you with vitality.",
       "ko": "따스한 노란 꽃들이 만개한 꽃밭. 바라보고만 있어도 온몸에 활력이 차오른다.",
       "ja": "あたたかな黄色い花が一面に咲き誇るお花畑。見ているだけで元気が湧いてきそう。"
-    }
+    },
+    "x": 10,
+    "y": 10
   },
   {
     "id": 211,
@@ -9012,7 +9432,9 @@
       "en": "Tuck a lunchbox and water bottle into the backpack, and you're all set for a picnic.",
       "ko": "도시락과 물병을 배낭에 쏙 넣으면 신나는 피크닉 준비 완료!",
       "ja": "お弁当と水筒をリュックに詰めたら、ピクニックの準備はバッチリ。"
-    }
+    },
+    "x": 11,
+    "y": 10
   },
   {
     "id": 212,
@@ -9055,7 +9477,9 @@
       "en": "Lay out the lunchbox and cutlery set to start a relaxing picnic lunchtime.",
       "ko": "도시락과 식기 세트를 예쁘게 펼쳐 두고 기분 좋은 피크닉 점심시간을 즐겨보자.",
       "ja": "お弁当やカトラリーセットを並べて、ピクニックのランチタイムを楽しもう。"
-    }
+    },
+    "x": 12,
+    "y": 10
   },
   {
     "id": 213,
@@ -9094,7 +9518,9 @@
       "en": "A map and compass are essentials for any treasure hunt. Set off in search of precious gems!",
       "ko": "지도와 나침반은 보물찾기의 필수품. 반짝이는 보석을 찾으러 출발해보자!",
       "ja": "地図とコンパスは宝探しの必需品。宝石を探しにいざ出発！"
-    }
+    },
+    "x": 13,
+    "y": 10
   },
   {
     "id": 214,
@@ -9137,7 +9563,9 @@
       "en": "",
       "ko": "",
       "ja": ""
-    }
+    },
+    "x": 14,
+    "y": 10
   },
   {
     "id": 215,
@@ -9183,7 +9611,9 @@
       "en": "",
       "ko": "",
       "ja": ""
-    }
+    },
+    "x": 5,
+    "y": 11
   },
   {
     "id": 216,
@@ -9232,7 +9662,9 @@
       "en": "",
       "ko": "",
       "ja": ""
-    }
+    },
+    "x": 6,
+    "y": 11
   },
   {
     "id": 217,
@@ -9278,7 +9710,9 @@
       "en": "",
       "ko": "",
       "ja": ""
-    }
+    },
+    "x": 7,
+    "y": 11
   },
   {
     "id": 218,
@@ -9323,7 +9757,9 @@
       "en": "",
       "ko": "",
       "ja": ""
-    }
+    },
+    "x": 8,
+    "y": 11
   },
   {
     "id": 219,
@@ -9367,7 +9803,9 @@
       "en": "",
       "ko": "",
       "ja": ""
-    }
+    },
+    "x": 9,
+    "y": 11
   },
   {
     "id": 220,
@@ -9407,7 +9845,9 @@
       "en": "",
       "ko": "",
       "ja": ""
-    }
+    },
+    "x": 10,
+    "y": 11
   },
   {
     "id": 221,
@@ -9461,7 +9901,9 @@
       "en": "",
       "ko": "",
       "ja": ""
-    }
+    },
+    "x": 11,
+    "y": 11
   },
   {
     "id": 222,
@@ -9496,7 +9938,9 @@
       "en": "",
       "ko": "",
       "ja": ""
-    }
+    },
+    "x": 12,
+    "y": 11
   },
   {
     "id": 223,
@@ -9541,7 +9985,9 @@
       "en": "",
       "ko": "",
       "ja": ""
-    }
+    },
+    "x": 13,
+    "y": 11
   },
   {
     "id": 224,
@@ -9585,7 +10031,9 @@
       "en": "",
       "ko": "",
       "ja": ""
-    }
+    },
+    "x": 14,
+    "y": 11
   },
   {
     "id": 225,
@@ -9628,7 +10076,9 @@
       "en": "",
       "ko": "",
       "ja": ""
-    }
+    },
+    "x": 15,
+    "y": 11
   },
   {
     "id": 226,
@@ -9669,7 +10119,9 @@
       "en": "",
       "ko": "",
       "ja": ""
-    }
+    },
+    "x": 16,
+    "y": 11
   },
   {
     "id": 227,
@@ -9704,7 +10156,9 @@
       "en": "",
       "ko": "",
       "ja": ""
-    }
+    },
+    "x": 17,
+    "y": 11
   },
   {
     "id": 228,
@@ -9752,7 +10206,9 @@
       "en": "",
       "ko": "",
       "ja": ""
-    }
+    },
+    "x": 18,
+    "y": 11
   },
   {
     "id": 229,
@@ -9800,7 +10256,9 @@
       "en": "",
       "ko": "",
       "ja": ""
-    }
+    },
+    "x": 19,
+    "y": 11
   },
   {
     "id": 230,
@@ -9844,7 +10302,9 @@
       "en": "",
       "ko": "",
       "ja": ""
-    }
+    },
+    "x": 0,
+    "y": 12
   },
   {
     "id": 231,
@@ -9897,7 +10357,9 @@
       "en": "",
       "ko": "",
       "ja": ""
-    }
+    },
+    "x": 1,
+    "y": 12
   },
   {
     "id": 232,
@@ -9941,7 +10403,9 @@
       "en": "",
       "ko": "",
       "ja": ""
-    }
+    },
+    "x": 2,
+    "y": 12
   },
   {
     "id": 233,
@@ -9980,7 +10444,9 @@
       "en": "",
       "ko": "",
       "ja": ""
-    }
+    },
+    "x": 3,
+    "y": 12
   },
   {
     "id": 234,
@@ -10019,7 +10485,9 @@
       "en": "",
       "ko": "",
       "ja": ""
-    }
+    },
+    "x": 4,
+    "y": 12
   },
   {
     "id": 235,
@@ -10068,7 +10536,9 @@
       "en": "",
       "ko": "",
       "ja": ""
-    }
+    },
+    "x": 5,
+    "y": 12
   },
   {
     "id": 236,
@@ -10112,7 +10582,9 @@
       "en": "",
       "ko": "",
       "ja": ""
-    }
+    },
+    "x": 6,
+    "y": 12
   },
   {
     "id": 237,
@@ -10161,7 +10633,9 @@
       "en": "",
       "ko": "",
       "ja": ""
-    }
+    },
+    "x": 7,
+    "y": 12
   },
   {
     "id": 238,
@@ -10210,7 +10684,9 @@
       "en": "",
       "ko": "",
       "ja": ""
-    }
+    },
+    "x": 8,
+    "y": 12
   },
   {
     "id": 239,
@@ -10263,7 +10739,9 @@
       "en": "",
       "ko": "",
       "ja": ""
-    }
+    },
+    "x": 9,
+    "y": 12
   },
   {
     "id": 240,
@@ -10306,7 +10784,9 @@
       "en": "",
       "ko": "",
       "ja": ""
-    }
+    },
+    "x": 10,
+    "y": 12
   },
   {
     "id": 241,
@@ -10337,7 +10817,9 @@
       "en": "",
       "ko": "",
       "ja": ""
-    }
+    },
+    "x": 11,
+    "y": 12
   },
   {
     "id": 242,
@@ -10372,7 +10854,9 @@
       "en": "",
       "ko": "",
       "ja": ""
-    }
+    },
+    "x": 12,
+    "y": 12
   },
   {
     "id": 243,
@@ -10412,7 +10896,9 @@
       "en": "",
       "ko": "",
       "ja": ""
-    }
+    },
+    "x": 13,
+    "y": 12
   },
   {
     "id": 244,
@@ -10447,7 +10933,9 @@
       "en": "",
       "ko": "",
       "ja": ""
-    }
+    },
+    "x": 14,
+    "y": 12
   },
   {
     "id": 245,
@@ -10486,7 +10974,9 @@
       "en": "",
       "ko": "",
       "ja": ""
-    }
+    },
+    "x": 15,
+    "y": 12
   },
   {
     "id": 246,
@@ -10538,7 +11028,9 @@
       "en": "",
       "ko": "",
       "ja": ""
-    }
+    },
+    "x": 16,
+    "y": 12
   },
   {
     "id": 247,
@@ -10589,7 +11081,9 @@
       "en": "",
       "ko": "",
       "ja": ""
-    }
+    },
+    "x": 17,
+    "y": 12
   },
   {
     "id": 248,
@@ -10628,7 +11122,9 @@
       "en": "",
       "ko": "",
       "ja": ""
-    }
+    },
+    "x": 18,
+    "y": 12
   },
   {
     "id": 249,
@@ -10667,7 +11163,9 @@
       "en": "",
       "ko": "",
       "ja": ""
-    }
+    },
+    "x": 19,
+    "y": 12
   },
   {
     "id": 250,
@@ -10726,6 +11224,969 @@
       "en": "",
       "ko": "",
       "ja": ""
-    }
+    },
+    "x": 0,
+    "y": 13
+  },
+  {
+    "id": 251,
+    "index": 10006,
+    "isEvent": true,
+    "isBubblyBasin": false,
+    "name": "雀跃沙滩",
+    "japanese": "わくわくビーチサイド",
+    "english": "Exciting beach",
+    "korean": "두근두근 해변",
+    "description": "泡进可爱的沙浴场中，或者用大大的泳圈玩耍吧。",
+    "detail": [
+      {
+        "name": "沙浴场",
+        "count": 1
+      },
+      {
+        "name": "大泳圈",
+        "count": 1
+      }
+    ],
+    "pokemon": [
+      {
+        "form": "丑丑鱼",
+        "rarity": "普通",
+        "location": "全部",
+        "weight": 1300
+      }
+    ],
+    "x": 15,
+    "y": 10
+  },
+  {
+    "id": 252,
+    "index": 10007,
+    "isEvent": true,
+    "isBubblyBasin": false,
+    "name": "海洋风休闲处",
+    "japanese": "マリンなレジャー",
+    "english": "Marine leisure activities",
+    "korean": "마린 레저 휴식처",
+    "description": "可以玩沙滩排球，也可以浮在泳圈上放松。尽情享受大海吧。",
+    "detail": [
+      {
+        "name": "沙滩排球套组",
+        "count": 1
+      },
+      {
+        "name": "冷藏箱",
+        "count": 1
+      },
+      {
+        "name": "泳圈",
+        "count": 1
+      }
+    ],
+    "pokemon": [
+      {
+        "form": "美纳斯",
+        "rarity": "普通",
+        "location": "全部",
+        "weight": 1300
+      }
+    ],
+    "x": 16,
+    "y": 10
+  },
+  {
+    "id": 253,
+    "index": 10008,
+    "isEvent": true,
+    "isBubblyBasin": false,
+    "name": "不给糖就……？",
+    "japanese": "お菓子くれないと･･･？",
+    "english": "Give me something good to eat",
+    "korean": "맛있는 거 안 주면…?",
+    "description": "喜欢恶作剧的幽灵似乎正紧紧盯着美味的点心。",
+    "detail": [
+      {
+        "name": "糖果桶",
+        "count": 1
+      },
+      {
+        "name": "桌子（任意）",
+        "count": 1
+      },
+      {
+        "name": "幽灵烟雾",
+        "count": 1
+      }
+    ],
+    "pokemon": [
+      {
+        "form": "南瓜精",
+        "rarity": "普通",
+        "location": "全部",
+        "weight": 1300
+      }
+    ],
+    "x": 17,
+    "y": 10
+  },
+  {
+    "id": 254,
+    "index": 10009,
+    "isEvent": true,
+    "isBubblyBasin": false,
+    "name": "诡异的南瓜",
+    "japanese": "ブキミなカボチャ",
+    "english": "Creepy pumpkins",
+    "korean": "으스스한 호박",
+    "description": "宝可梦们或许会被它可疑的光线吸引过来。",
+    "detail": [
+      {
+        "name": "南瓜提灯",
+        "count": 1
+      },
+      {
+        "name": "南瓜提灯塔",
+        "count": 1
+      },
+      {
+        "name": "朽木妖路灯",
+        "count": 1
+      }
+    ],
+    "pokemon": [
+      {
+        "form": "南瓜怪人",
+        "rarity": "普通",
+        "location": "全部",
+        "weight": 1300
+      }
+    ],
+    "x": 18,
+    "y": 10
+  },
+  {
+    "id": 255,
+    "index": 10010,
+    "isEvent": true,
+    "isBubblyBasin": false,
+    "name": "苹果大丰收",
+    "japanese": "りんごがいっぱい",
+    "english": "Abundant apples",
+    "korean": "사과 대풍년",
+    "description": "大量收获的蜜汁苹果。周围都充满了甜甜的香味。",
+    "detail": [
+      {
+        "name": "蜜汁苹果树",
+        "count": 1
+      },
+      {
+        "name": "收获篮",
+        "count": 1
+      }
+    ],
+    "pokemon": [
+      {
+        "form": "啃果虫",
+        "rarity": "普通",
+        "location": "全部",
+        "weight": 1300
+      },
+      {
+        "form": "裹蜜虫",
+        "rarity": "稀有",
+        "location": "全部",
+        "weight": 50
+      },
+      {
+        "form": "蜜集大蛇",
+        "rarity": "稀有",
+        "location": "全部",
+        "weight": 6
+      }
+    ],
+    "x": 19,
+    "y": 10
+  },
+  {
+    "id": 256,
+    "index": 10011,
+    "isEvent": true,
+    "isBubblyBasin": false,
+    "name": "香甜苹果派",
+    "japanese": "あまーいアップルパイ",
+    "english": "Sweet apple pie",
+    "korean": "달콤한 애플파이",
+    "description": "烤得焦香的苹果派。吃进嘴里就会溢出甜甜的蜜。",
+    "detail": [
+      {
+        "name": "苹果派",
+        "count": 1
+      },
+      {
+        "name": "桌子（任意）",
+        "count": 1
+      },
+      {
+        "name": "椅子（任意）",
+        "count": 1
+      }
+    ],
+    "pokemon": [
+      {
+        "form": "啃果虫",
+        "rarity": "普通",
+        "location": "全部",
+        "weight": 1300
+      },
+      {
+        "form": "丰蜜龙",
+        "rarity": "稀有",
+        "location": "全部",
+        "weight": 50
+      }
+    ],
+    "x": 0,
+    "y": 11
+  },
+  {
+    "id": 257,
+    "index": 10012,
+    "isEvent": true,
+    "isBubblyBasin": false,
+    "name": "苹果厨房",
+    "japanese": "りんごキッチン",
+    "english": "Apple kitchen",
+    "korean": "사과 키친",
+    "description": "苹果厨具一应俱全的厨房。感觉忍不住想制作香甜的甜点。",
+    "detail": [
+      {
+        "name": "苹果榨汁机",
+        "count": 1
+      },
+      {
+        "name": "裹蜜虫圆盆",
+        "count": 1
+      },
+      {
+        "name": "厨房秤",
+        "count": 1
+      },
+      {
+        "name": "厨房桌子",
+        "count": 3
+      }
+    ],
+    "pokemon": [
+      {
+        "form": "啃果虫",
+        "rarity": "普通",
+        "location": "全部",
+        "weight": 1300
+      },
+      {
+        "form": "苹裹龙",
+        "rarity": "稀有",
+        "location": "全部",
+        "weight": 50
+      }
+    ],
+    "x": 1,
+    "y": 11
+  },
+  {
+    "id": 258,
+    "index": 10013,
+    "isEvent": true,
+    "isBubblyBasin": false,
+    "name": "配送礼物",
+    "japanese": "プレゼント届けます",
+    "english": "Present delivery",
+    "korean": "선물 배달",
+    "description": "拉着大雪橇的惊角鹿。它们似乎正在运送礼物。",
+    "detail": [
+      {
+        "name": "雪橇",
+        "count": 1
+      },
+      {
+        "name": "惊角鹿摆饰",
+        "count": 2
+      }
+    ],
+    "pokemon": [
+      {
+        "form": "信使鸟",
+        "rarity": "普通",
+        "location": "全部",
+        "weight": 1300
+      }
+    ],
+    "x": 2,
+    "y": 11
+  },
+  {
+    "id": 259,
+    "index": 10014,
+    "isEvent": true,
+    "isBubblyBasin": false,
+    "name": "咖啡馆豪华套餐",
+    "japanese": "カフェよくばりセット",
+    "english": "Deluxe café combo",
+    "korean": "카페 디럭스 세트",
+    "description": "能一次品尝到松饼和芭菲两种美味的超值套餐。",
+    "detail": [
+      {
+        "name": "松饼",
+        "count": 1
+      },
+      {
+        "name": "卷卷耳芭菲",
+        "count": 1
+      },
+      {
+        "name": "拿铁咖啡",
+        "count": 1
+      },
+      {
+        "name": "桌子（大）",
+        "count": 1
+      }
+    ],
+    "pokemon": [
+      {
+        "form": "绵绵泡芙",
+        "rarity": "普通",
+        "location": "全部",
+        "weight": 1300
+      }
+    ],
+    "x": 3,
+    "y": 11
+  },
+  {
+    "id": 260,
+    "index": 10015,
+    "isEvent": true,
+    "isBubblyBasin": false,
+    "name": "琳琅满目甜品店",
+    "japanese": "よりどりスイーツショップ",
+    "english": "Well-stocked patisserie",
+    "korean": "화려한 디저트 가게",
+    "description": "品类丰富的甜品店。自制咖啡的味道也很醇厚。",
+    "detail": [
+      {
+        "name": "烘焙点心架",
+        "count": 1
+      },
+      {
+        "name": "蛋糕展示柜",
+        "count": 1
+      },
+      {
+        "name": "桌子（任意）",
+        "count": 1
+      },
+      {
+        "name": "咖啡机",
+        "count": 1
+      }
+    ],
+    "pokemon": [
+      {
+        "form": "胖甜妮",
+        "rarity": "普通",
+        "location": "全部",
+        "weight": 1300
+      }
+    ],
+    "x": 4,
+    "y": 11
+  },
+  {
+    "id": 261,
+    "index": 30001,
+    "isEvent": false,
+    "isBubblyBasin": true,
+    "name": "时尚花田",
+    "japanese": "オシャレな花畑",
+    "english": "Stylish flower bed",
+    "korean": "나뭇잎 쉼터",
+    "description": "聚集着许多迷人的花，色彩鲜艳的花田。",
+    "detail": [
+      {
+        "name": "迷人的花",
+        "count": 4
+      }
+    ],
+    "pokemon": [
+      {
+        "form": "绿毛虫",
+        "rarity": "普通",
+        "location": "全部",
+        "weight": 500
+      },
+      {
+        "form": "草苗龟",
+        "rarity": "普通",
+        "location": "全部",
+        "weight": 10000
+      }
+    ],
+    "x": 1,
+    "y": 13
+  },
+  {
+    "id": 262,
+    "index": 30002,
+    "isEvent": false,
+    "isBubblyBasin": true,
+    "name": "树荫的时尚花田",
+    "japanese": "木かげのオシャレな花畑",
+    "english": "Tree-shaded stylish flower bed",
+    "korean": "달리기 트랙",
+    "description": "迷人的花在树荫下也娇俏又时尚地绽放着。",
+    "detail": [
+      {
+        "name": "树果树（任意）",
+        "count": 1
+      },
+      {
+        "name": "迷人的花",
+        "count": 4
+      }
+    ],
+    "pokemon": [
+      {
+        "form": "铁甲蛹",
+        "rarity": "普通",
+        "location": "全部",
+        "weight": 500
+      }
+    ],
+    "x": 2,
+    "y": 13
+  },
+  {
+    "id": 263,
+    "index": 30003,
+    "isEvent": false,
+    "isBubblyBasin": true,
+    "name": "湿润的时尚花田",
+    "japanese": "うるおうオシャレな花畑",
+    "english": "Hydrated stylish flower bed",
+    "korean": "세련된 리본 장식",
+    "description": "水边盛开的迷人的花，绝对会很上镜的花田。",
+    "detail": [
+      {
+        "name": "迷人的花",
+        "count": 4
+      },
+      {
+        "name": "水",
+        "count": 2
+      }
+    ],
+    "pokemon": [
+      {
+        "form": "树林龟",
+        "rarity": "普通",
+        "location": "全部",
+        "weight": 500
+      }
+    ],
+    "x": 3,
+    "y": 13
+  },
+  {
+    "id": 264,
+    "index": 30004,
+    "isEvent": false,
+    "isBubblyBasin": true,
+    "name": "花田的音乐会",
+    "japanese": "花畑で　コンサート",
+    "english": "Flowery concert",
+    "korean": "포근한 쿠션 휴식처",
+    "description": "在满是迷人的花的舞台上，让美妙的歌声回响吧。",
+    "detail": [
+      {
+        "name": "迷人的花",
+        "count": 4
+      },
+      {
+        "name": "三角钢琴",
+        "count": 1
+      },
+      {
+        "name": "椅子（长）",
+        "count": 1
+      },
+      {
+        "name": "立式麦克风",
+        "count": 1
+      }
+    ],
+    "pokemon": [
+      {
+        "form": "巴大蝶",
+        "rarity": "稀有",
+        "location": "全部",
+        "weight": 50
+      }
+    ],
+    "x": 4,
+    "y": 13
+  },
+  {
+    "id": 265,
+    "index": 30005,
+    "isEvent": false,
+    "isBubblyBasin": true,
+    "name": "做好准备睡觉",
+    "japanese": "準備をしてから　おやすみ",
+    "english": "Ready for night-night",
+    "korean": "작은 새싹 정원",
+    "description": "枕边摆放着换洗衣物和闹钟。做好早起的准备后，进入梦乡吧。",
+    "detail": [
+      {
+        "name": "被子",
+        "count": 1
+      },
+      {
+        "name": "平叠衬衫",
+        "count": 1
+      },
+      {
+        "name": "闹钟",
+        "count": 1
+      }
+    ],
+    "pokemon": [
+      {
+        "form": "布鲁",
+        "rarity": "普通",
+        "location": "全部",
+        "weight": 10000
+      }
+    ],
+    "x": 5,
+    "y": 13
+  },
+  {
+    "id": 266,
+    "index": 30006,
+    "isEvent": false,
+    "isBubblyBasin": true,
+    "name": "吹着风懒洋洋",
+    "japanese": "風を感じて　ゴロゴロ",
+    "english": "Breezy relaxation zone",
+    "korean": "햇살 가득 꽃밭",
+    "description": "吹着电风扇，懒洋洋地打滚。宝可梦们也沉迷于电视。",
+    "detail": [
+      {
+        "name": "被子",
+        "count": 1
+      },
+      {
+        "name": "复古电视",
+        "count": 1
+      },
+      {
+        "name": "电风扇",
+        "count": 1
+      }
+    ],
+    "pokemon": [
+      {
+        "form": "布鲁皇",
+        "rarity": "稀有",
+        "location": "全部",
+        "weight": 50
+      }
+    ],
+    "x": 6,
+    "y": 13
+  },
+  {
+    "id": 267,
+    "index": 30007,
+    "isEvent": false,
+    "isBubblyBasin": true,
+    "name": "饰品商店",
+    "japanese": "アクセサリーショップ",
+    "english": "Accessory shop",
+    "korean": "화려한 꽃다발 코너",
+    "description": "喜欢时尚的宝可梦摆放饰品的商店。",
+    "detail": [
+      {
+        "name": "书包",
+        "count": 1
+      },
+      {
+        "name": "桌子（任意）",
+        "count": 4
+      }
+    ],
+    "pokemon": [
+      {
+        "form": "霜奶仙-1",
+        "rarity": "普通",
+        "location": "全部",
+        "weight": 500
+      }
+    ],
+    "x": 7,
+    "y": 13
+  },
+  {
+    "id": 268,
+    "index": 30008,
+    "isEvent": false,
+    "isBubblyBasin": true,
+    "name": "成熟地梳妆打扮",
+    "japanese": "オトナみたいに　おめかし",
+    "english": "All-grown-up makeup stand",
+    "korean": "따뜻한 벽난로",
+    "description": "出门前照照镜子，打扮得漂漂亮亮吧。",
+    "detail": [
+      {
+        "name": "书包",
+        "count": 1
+      },
+      {
+        "name": "梳妆台（任意）",
+        "count": 1
+      },
+      {
+        "name": "椅子（任意）",
+        "count": 1
+      }
+    ],
+    "pokemon": [
+      {
+        "form": "火狐狸",
+        "rarity": "普通",
+        "location": "全部",
+        "weight": 1300
+      }
+    ],
+    "x": 8,
+    "y": 13
+  },
+  {
+    "id": 269,
+    "index": 30009,
+    "isEvent": false,
+    "isBubblyBasin": true,
+    "name": "试穿衣服",
+    "japanese": "お洋服を　フィッティング",
+    "english": "Fitting room and clothes",
+    "korean": "마법사의 서재",
+    "description": "选好多件衣服后，去试衣间开始试穿吧。",
+    "detail": [
+      {
+        "name": "试衣间",
+        "count": 1
+      },
+      {
+        "name": "挂衣架",
+        "count": 1
+      }
+    ],
+    "pokemon": [
+      {
+        "form": "裙儿小姐",
+        "rarity": "稀有",
+        "location": "全部",
+        "weight": 50
+      },
+      {
+        "form": "长尾火狐",
+        "rarity": "普通",
+        "location": "全部",
+        "weight": 10000
+      }
+    ],
+    "x": 9,
+    "y": 13
+  },
+  {
+    "id": 270,
+    "index": 30010,
+    "isEvent": false,
+    "isBubblyBasin": true,
+    "name": "爱心拍照点",
+    "japanese": "ハートフォトスポット",
+    "english": "Heart photo spot",
+    "korean": "달콤한 크림 테이블",
+    "description": "坐在长椅上，以爱心为背景拍摄可爱的照片吧。",
+    "detail": [
+      {
+        "name": "爱心装饰灯",
+        "count": 1
+      },
+      {
+        "name": "椅子（长）",
+        "count": 1
+      },
+      {
+        "name": "海边的花",
+        "count": 2
+      }
+    ],
+    "pokemon": [
+      {
+        "form": "向尾喵",
+        "rarity": "普通",
+        "location": "全部",
+        "weight": 10000
+      }
+    ],
+    "x": 10,
+    "y": 13
+  },
+  {
+    "id": 271,
+    "index": 30011,
+    "isEvent": false,
+    "isBubblyBasin": true,
+    "name": "嘟嘟嘟开火车",
+    "japanese": "パフパフ　でんしゃごっこ",
+    "english": "Squeezy-horn train tracks",
+    "korean": "디저트 쇼케이스",
+    "description": "随着喇叭声，出发前进！朝着积木塔开过去吧。",
+    "detail": [
+      {
+        "name": "玩具火车",
+        "count": 1
+      },
+      {
+        "name": "叭噗喇叭",
+        "count": 1
+      },
+      {
+        "name": "积木",
+        "count": 1
+      }
+    ],
+    "pokemon": [
+      {
+        "form": "百合根娃娃",
+        "rarity": "普通",
+        "location": "全部",
+        "weight": 1300
+      }
+    ],
+    "x": 11,
+    "y": 13
+  },
+  {
+    "id": 272,
+    "index": 30012,
+    "isEvent": false,
+    "isBubblyBasin": true,
+    "name": "软绵绵玩乐套组",
+    "japanese": "ふわふわ　じゃれつきセット",
+    "english": "Fluffy playtime",
+    "korean": "초승달의 제단",
+    "description": "玩上一阵子玩具后，宝可梦可能会在软绵绵的床上睡着。",
+    "detail": [
+      {
+        "name": "软垫床铺",
+        "count": 1
+      },
+      {
+        "name": "软绵绵骰子",
+        "count": 1
+      },
+      {
+        "name": "玩偶（任意）",
+        "count": 1
+      },
+      {
+        "name": "宝可尾草",
+        "count": 1
+      }
+    ],
+    "pokemon": [
+      {
+        "form": "优雅猫",
+        "rarity": "稀有",
+        "location": "全部",
+        "weight": 50
+      }
+    ],
+    "x": 12,
+    "y": 13
+  },
+  {
+    "id": 273,
+    "index": 30013,
+    "isEvent": false,
+    "isBubblyBasin": true,
+    "name": "艺术气球展示",
+    "japanese": "おひろめバルーンアート",
+    "english": "Balloon art display",
+    "korean": "트렌디 부티크",
+    "description": "在众多气球的环绕下，试着制作各种形状的气球艺术吧。",
+    "detail": [
+      {
+        "name": "气球",
+        "count": 2
+      },
+      {
+        "name": "桌子（任意）",
+        "count": 1
+      },
+      {
+        "name": "艺术气球",
+        "count": 1
+      }
+    ],
+    "pokemon": [
+      {
+        "form": "嘟嘟",
+        "rarity": "普通",
+        "location": "全部",
+        "weight": 1300
+      }
+    ],
+    "x": 13,
+    "y": 13
+  },
+  {
+    "id": 274,
+    "index": 30014,
+    "isEvent": false,
+    "isBubblyBasin": true,
+    "name": "饰品展览会",
+    "japanese": "アクセサリー展示会",
+    "english": "Accessory exhibition",
+    "korean": "패션 런웨이",
+    "description": "将饰品摆放在展示台上吧。光是看着就想打扮一番。",
+    "detail": [
+      {
+        "name": "台座／展示台",
+        "count": 3
+      },
+      {
+        "name": "饰品台子",
+        "count": 3
+      }
+    ],
+    "pokemon": [
+      {
+        "form": "嘟嘟利",
+        "rarity": "稀有",
+        "location": "全部",
+        "weight": 50
+      }
+    ],
+    "x": 14,
+    "y": 13
+  },
+  {
+    "id": 275,
+    "index": 30015,
+    "isEvent": false,
+    "isBubblyBasin": true,
+    "name": "神奇的魔术表演",
+    "japanese": "不思議なマジックショー",
+    "english": "Mysterious magic show",
+    "korean": "드레스룸",
+    "description": "点上烟雾，魔术准备得很完美。神秘的演出就要开演了。",
+    "detail": [
+      {
+        "name": "魔法盒子",
+        "count": 1
+      },
+      {
+        "name": "烟雾喷射机",
+        "count": 2
+      }
+    ],
+    "pokemon": [
+      {
+        "form": "妖火红狐",
+        "rarity": "稀有",
+        "location": "全部",
+        "weight": 50
+      }
+    ],
+    "x": 15,
+    "y": 13
+  },
+  {
+    "id": 276,
+    "index": 30016,
+    "isEvent": false,
+    "isBubblyBasin": true,
+    "name": "欣赏侘寂之美",
+    "japanese": "わびさび　鑑賞中",
+    "english": "Wabi-sabi zone",
+    "korean": "향기로운 티타임",
+    "description": "盆栽和挂轴放在一起展示。坐下来静静地欣赏吧。",
+    "detail": [
+      {
+        "name": "土台龟盆栽",
+        "count": 1
+      },
+      {
+        "name": "台座／展示台",
+        "count": 1
+      },
+      {
+        "name": "挂轴",
+        "count": 1
+      },
+      {
+        "name": "简约靠枕",
+        "count": 1
+      }
+    ],
+    "pokemon": [
+      {
+        "form": "土台龟",
+        "rarity": "稀有",
+        "location": "全部",
+        "weight": 50
+      }
+    ],
+    "x": 16,
+    "y": 13
+  },
+  {
+    "id": 277,
+    "index": 30017,
+    "isEvent": false,
+    "isBubblyBasin": true,
+    "name": "满是甜点",
+    "japanese": "スイーツまみれ",
+    "english": "Sweets overload",
+    "korean": "별빛 전망대",
+    "description": "被甜点主题的家具环绕，度过甜～蜜的时光吧。",
+    "detail": [
+      {
+        "name": "甜点床",
+        "count": 1
+      },
+      {
+        "name": "甜点桌子",
+        "count": 1
+      },
+      {
+        "name": "甜点凳子",
+        "count": 1
+      }
+    ],
+    "pokemon": [
+      {
+        "form": "小仙奶",
+        "rarity": "稀有",
+        "location": "全部",
+        "weight": 50
+      }
+    ],
+    "x": 17,
+    "y": 13
   }
 ]

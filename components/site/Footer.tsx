@@ -57,12 +57,21 @@ export const Footer: React.FC = () => {
         </a>
         {" · "}
         <a
-          href="https://creativecommons.org/licenses/by-nc-sa/4.0/"
+          href="https://github.com/Xzonn/PokemonPokopiaDatabase"
           target="_blank"
           rel="noopener noreferrer"
           className="hover:underline"
         >
-          CC BY-NC-SA 4.0
+          Upstream: Xzonn/PokemonPokopiaDatabase
+        </a>
+        {" · "}
+        <a
+          href="https://www.gnu.org/licenses/gpl-3.0.html"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="hover:underline"
+        >
+          GNU GPLv3
         </a>
       </p>
     </footer>

@@ -68,10 +68,10 @@ export const translations = {
     ja: "ポコウィキは非公式ファンデータベースであり、任天堂および株式会社ポケモンとは一切関係ありません。",
   },
   footerLicense: {
-    en: "Content is available under CC BY-NC-SA 4.0 unless otherwise noted.",
-    ko: "별도 명시가 없는 한, 사이트의 콘텐츠는 CC BY-NC-SA 4.0 라이선스에 따라 배포됩니다.",
-    zh: "除非另有声明，本网站内容采用 CC BY-NC-SA 4.0 许可协议授权。",
-    ja: "特に記載がない限り、サイトのコンテンツは CC BY-NC-SA 4.0 の下で提供されています。",
+    en: "Based on Xzonn/PokemonPokopiaDatabase. Licensed under GNU GPLv3.",
+    ko: "Xzonn/PokemonPokopiaDatabase를 기반으로 제작되었으며 GNU GPLv3 라이선스에 따라 배포됩니다.",
+    zh: "基于 Xzonn/PokemonPokopiaDatabase 修改，采用 GNU GPLv3 许可协议开源。",
+    ja: "Xzonn/PokemonPokopiaDatabase をベースに制作され、GNU GPLv3 ライセンスの下で公開されています。",
   },
   tableOfContents: {
     en: "Table of Contents",
@@ -114,6 +114,30 @@ export const translations = {
     ko: "이벤트 목록",
     zh: "活动一览",
     ja: "イベント一覧",
+  },
+  cookingList: {
+    en: "Cooking",
+    ko: "요리 도감",
+    zh: "料理一览",
+    ja: "料理一覧",
+  },
+  dreamIslandList: {
+    en: "Dream Islands",
+    ko: "꿈의 섬",
+    zh: "梦岛一览",
+    ja: "夢の島一覧",
+  },
+  dittoMoves: {
+    en: "Ditto Moves",
+    ko: "메타몽 기술",
+    zh: "百变怪招式",
+    ja: "メタモンの技",
+  },
+  shopList: {
+    en: "Shops",
+    ko: "상점 목록",
+    zh: "商店一览",
+    ja: "ショップ一覧",
   },
   walkthrough: {
     en: "Walkthrough",
@@ -1696,6 +1720,9 @@ export const SPECIALITY_TRANSLATIONS: Record<string, Record<SupportedLocale, str
   开派对: { zh: "开派对", en: "Party", ko: "파티", ja: "パーティー" },
   DJ: { zh: "DJ", en: "DJ", ko: "DJ", ja: "DJ" },
   工匠: { zh: "工匠", en: "Artisan", ko: "장인", ja: "職人" },
+  变身: { zh: "变身", en: "Transform", ko: "변신", ja: "へんしん" },
+  擦亮: { zh: "擦亮", en: "Polish", ko: "광택내기", ja: "みがく" },
+  潮流: { zh: "潮流", en: "Trend", ko: "트렌드", ja: "トレンド" },
   不明: { zh: "不明", en: "Unknown", ko: "불명", ja: "不明" },
 };
 

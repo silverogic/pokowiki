@@ -61,6 +61,14 @@ export const TopNavigation: FC<ITopNavigationProps> = ({ className, onClick }) =
         return t("habitatList");
       case "/item-list":
         return t("itemList");
+      case "/cooking":
+        return t("cookingList");
+      case "/dream-islands":
+        return t("dreamIslandList");
+      case "/ditto-moves":
+        return t("dittoMoves");
+      case "/shop-list":
+        return t("shopList");
       case "/event-list":
         return t("eventList");
       case "/community":
