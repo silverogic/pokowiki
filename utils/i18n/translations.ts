@@ -163,6 +163,36 @@ export const translations = {
     zh: "没有找到相关结果",
     ja: "該当する結果が見つかりません",
   },
+  itemHardness: {
+    en: "Hardness / Durability",
+    ko: "경도 / 내구도",
+    zh: "硬度 / 耐久值",
+    ja: "硬さ / 耐久値",
+  },
+  durability: {
+    en: "Durability",
+    ko: "내구도",
+    zh: "耐久值",
+    ja: "耐久値",
+  },
+  rockSmash: {
+    en: "Rock Smash",
+    ko: "바위깨기",
+    zh: "碎岩",
+    ja: "いわくだき",
+  },
+  cutMove: {
+    en: "Cut",
+    ko: "풀베기",
+    zh: "居合劈",
+    ja: "いあいぎり",
+  },
+  shopAvailability: {
+    en: "Available in Shops",
+    ko: "판매 상점",
+    zh: "商店购买",
+    ja: "ショップ購入",
+  },
   pokemonShort: {
     en: "Dex",
     ko: "도감",

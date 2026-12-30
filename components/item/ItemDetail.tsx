@@ -1,9 +1,9 @@
 "use client";
 
-import { Descriptions, DescriptionsProps } from "antd";
+import { Descriptions, DescriptionsProps, Tag } from "antd";
 import { FC } from "react";
 
-import { HabitatData, ItemData, ItemDataByName, ItemDataBySlug } from "@/data";
+import { HabitatData, ItemData, ItemDataByName, ItemDataBySlug, ShopData } from "@/data";
 import { Item } from "@/types";
 import { DescriptionsCommonProps2, Link, TranslationKey, useI18n } from "@/utils";
 
@@ -46,6 +46,31 @@ const getDescriptions = (
       "—"
     ),
   },
+  ...(item.hardness
+    ? [
+        {
+          key: "hardness",
+          label: t("itemHardness"),
+          children: (
+            <div className="flex flex-wrap gap-1.5 py-0.5 text-xs">
+              <Tag color="blue">
+                {t("durability")}: {item.hardness.durability}
+              </Tag>
+              {item.hardness.rockSmash ? (
+                <Tag color="orange">
+                  {t("rockSmash")}: {item.hardness.rockSmash}
+                </Tag>
+              ) : null}
+              {item.hardness.cut ? (
+                <Tag color="green">
+                  {t("cutMove")}: {item.hardness.cut}
+                </Tag>
+              ) : null}
+            </div>
+          ),
+        },
+      ]
+    : []),
   ...(item.contentSource && item.contentSource !== "base"
     ? [
         {
@@ -69,7 +94,27 @@ const getDescriptions = (
           span: 2,
         },
       ]
-    : []),
+    : item.obtains && item.obtains.length > 0
+      ? [
+          {
+            key: "obtainMethod",
+            label: t("obtainMethod"),
+            children: (
+              <div className="flex flex-wrap gap-1.5 py-0.5">
+                {item.obtains.map((o, i) => (
+                  <span
+                    key={i}
+                    className="inline-flex items-center rounded border border-gray-200 bg-gray-100 px-2 py-0.5 text-xs font-medium text-gray-700"
+                  >
+                    {o}
+                  </span>
+                ))}
+              </div>
+            ),
+            span: 2,
+          },
+        ]
+      : []),
   ...(item.locations && item.locations.length > 0
     ? [
         {
@@ -129,6 +174,20 @@ export const ItemDetail: FC<IProps> = ({ item }) => {
 
   const canCraft = ItemData.filter((i) =>
     i.craftingRecipe?.some((m) => m.slug === item.slug || m.name.toLowerCase() === item.english?.toLowerCase()),
+  );
+
+  const shopListings = ShopData.flatMap((entry) =>
+    entry.items
+      .filter((s) => (item.upstreamId ? s.itemId === item.upstreamId : s.itemName === item.name))
+      .map((s) => ({
+        shop: entry.shop,
+        region: entry.region,
+        condition: entry.condition,
+        isRandom: entry.isRandom,
+        price: s.price,
+        quantity: s.quantity,
+        limit: s.limit,
+      })),
   );
 
   return (
@@ -249,6 +308,28 @@ export const ItemDetail: FC<IProps> = ({ item }) => {
                 {t("andMore").replace("{0}", String(canCraft.length))}
               </span>
             ) : null}
+          </div>
+        </section>
+      )}
+
+      {shopListings.length > 0 && (
+        <section>
+          <h2>{t("shopAvailability")}</h2>
+          <div className="grid grid-cols-1 gap-2 sm:grid-cols-2">
+            {shopListings.slice(0, 20).map((s, idx) => (
+              <div
+                key={idx}
+                className="flex flex-col gap-1 rounded-lg border border-gray-200 bg-white p-3 text-sm"
+              >
+                <div className="flex items-center justify-between gap-2">
+                  <span className="font-semibold text-gray-800">
+                    {getLocationDisplayName(s.region) || s.region} · {s.shop}
+                  </span>
+                  <Tag color={s.isRandom ? "orange" : "green"}>{s.price.toLocaleString()}</Tag>
+                </div>
+                {s.condition ? <div className="text-xs text-gray-500">{s.condition}</div> : null}
+              </div>
+            ))}
           </div>
         </section>
       )}
