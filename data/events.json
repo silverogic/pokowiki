@@ -2,6 +2,7 @@
   {
     "id": 1,
     "name": "帮毽子草收集棉絮",
+    "korean": "통통코의 솜털 모으기",
     "dates": [
       [
         "2026-03-10",
@@ -14,21 +15,148 @@
       "毽子棉"
     ],
     "imageUrl": "https://www.pocoapokemon.jp/api/up/images/index/effada422506e76c0cf3df7883af30a1a3bad14c.jpg",
-    "newsUrl": "https://www.pocoapokemon.jp/sc/news/44/"
+    "newsUrl": "https://www.pocoapokemon.jp/sc/news/44/",
+    "collectible": "棉絮",
+    "collectionNotes": "311,03-10 05:00:00,03-25 04:59:59,,全部七种梦岛，用居合劈破坏棉絮。",
+    "exchangeCount": 10
   },
   {
     "id": 2,
-    "name": "（勾魂眼活动）",
+    "name": "帮勾魂眼收集宝石",
+    "korean": "깜까미의 보석 모으기",
     "dates": [
       [
         "2026-04-29",
-        "2026-05-13"
+        "2026-05-14"
       ]
     ],
     "pokemon": [
       "勾魂眼"
     ],
+    "imageUrl": "https://www.pocoapokemon.jp/api/up/images/index/532854fe8b14ea2bb42dd623f2b594ed6e79e9c7.png",
+    "newsUrl": "https://www.pocoapokemon.jp/sc/news/83/",
+    "collectible": "红色水晶碎片",
+    "collectionNotes": "323,04-29 05:00:00,05-14 04:59:59,,全部七种梦岛，用碎岩或强化居合劈破坏红色水晶。",
+    "exchangeCount": 10
+  },
+  {
+    "id": 3,
+    "name": "帮基拉祈收集亮晶晶许愿笺",
+    "korean": "지라치의 반짝반짝 소원쪽지 모으기",
+    "dates": [
+      [
+        "2026-06-23",
+        "2026-07-08"
+      ]
+    ],
+    "pokemon": [
+      "基拉祈"
+    ],
+    "imageUrl": "https://www.pocoapokemon.jp/api/up/images/index/2774255a680ec4875a165aaa0371dab135ad34e1.png",
+    "newsUrl": "https://www.pocoapokemon.jp/sc/news/107/",
+    "collectible": "亮晶晶许愿笺",
+    "collectionNotes": "433,2026-06-23 05:00:00,2026-07-08 04:59:59,需通过网络开放,接取居民的心愿时交付许愿笺，完成后获得亮晶晶许愿笺。",
+    "exchangeCount": 10
+  },
+  {
+    "id": 4,
+    "name": "帮丑丑鱼收集美丽鳞片",
+    "korean": "빈티나의 고운비늘 모으기",
+    "dates": [
+      [
+        "2026-08-13",
+        "2026-08-28"
+      ]
+    ],
+    "pokemon": [
+      "丑丑鱼",
+      "美纳斯"
+    ],
+    "imageUrl": "https://www.pocoapokemon.jp/api/up/images/index/e03bda46a998e7633205d1e3f4fecdfafa1e16fb.png",
+    "newsUrl": "https://www.pocoapokemon.jp/sc/news/155/",
+    "collectible": "美丽鳞片",
+    "collectionNotes": "437,2026-08-13 05:00:00,2026-08-28 04:59:59,需通过网络开放,全部七种梦岛，用碎岩或居合劈破坏美丽鳞片。",
+    "exchangeCount": 6
+  },
+  {
+    "id": 5,
+    "name": "帮南瓜精收集棒棒糖",
+    "korean": "호바귀의 호박 사탕 모으기",
+    "dates": [
+      [
+        "2026-10-17",
+        "2026-11-01"
+      ]
+    ],
+    "pokemon": [
+      "南瓜精",
+      "南瓜怪人"
+    ],
+    "imageUrl": "https://www.pocoapokemon.jp/api/up/images/index/7cfc641e47ef6fb390936d611c7eb308bd2b79dd.png",
+    "newsUrl": "https://www.pocoapokemon.jp/sc/news/179/",
+    "collectible": "南瓜棒棒糖",
+    "collectionNotes": "532,2026-10-17 05:00:00,2026-11-01 04:59:59,需通过网络开放，需学会“模仿”,变身为目标宝可梦喜欢的物品，等它注意到并靠近后解除变身。可获得 1～3 个，同一只宝可梦再次受惊需间隔 180 秒。",
+    "exchangeCount": 9
+  },
+  {
+    "id": 6,
+    "name": "帮啃果虫收集蜜汁苹果",
+    "korean": "과사삭벌레의 꿀사과 모으기",
+    "dates": [
+      [
+        "2026-11-16",
+        "2026-12-01"
+      ]
+    ],
+    "pokemon": [
+      "啃果虫",
+      "苹裹龙",
+      "丰蜜龙",
+      "裹蜜虫",
+      "蜜集大蛇"
+    ],
+    "imageUrl": "https://www.pocoapokemon.jp/api/up/images/index/7e917fb2b538180c90dccf6028fa83a815a0c9a6.png",
+    "newsUrl": "https://www.pocoapokemon.jp/sc/news/199/",
+    "collectible": "蜜汁苹果",
+    "collectionNotes": "708,2026-11-16 05:00:00,2026-12-01 04:59:59,需通过网络开放,全部七种梦岛，用头锤撞击结有果实的蜜汁苹果树。树下没有未捡起的果实时，蓄力完成可多获得一颗。",
+    "exchangeCount": 7
+  },
+  {
+    "id": 7,
+    "name": "帮信使鸟收集礼物",
+    "korean": "딜리버드의 선물 모으기",
+    "dates": [
+      [
+        "2026-12-11",
+        "2026-12-26"
+      ],
+      [
+        "2026-12-26",
+        "2027-01-10"
+      ]
+    ],
+    "pokemon": [
+      "信使鸟"
+    ],
+    "imageUrl": "https://www.pocoapokemon.jp/api/up/images/index/f6b90ba5f5a8284504dd99b49d1ac4ce92c4ebd2.png",
+    "newsUrl": "https://www.pocoapokemon.jp/sc/news/226/",
+    "collectible": "白色礼物盒|红色礼物盒",
+    "collectionNotes": "570,2026-12-11 05:00:00,2026-12-26 04:59:59,需通过网络开放,全部七种梦岛，用碎岩或居合劈破坏白色礼物盒、红色礼物盒。|571,2026-12-26 05:00:00,2027-01-10 04:59:59,需通过网络开放,全部七种梦岛，用碎岩或居合劈破坏红色礼物盒。",
+    "exchangeCount": 20
+  },
+  {
+    "id": 8,
+    "name": "装饰心形甜点兑换",
+    "korean": "하트 디저트 장식 교환 이벤트",
+    "dates": [],
+    "pokemon": [
+      "绵绵泡芙",
+      "胖甜妮"
+    ],
     "imageUrl": "",
-    "newsUrl": ""
+    "newsUrl": "",
+    "collectible": "装饰心形甜点",
+    "collectionNotes": "686,2027-01-31 05:00:00,2027-02-15 04:59:59,需通过网络开放,在荒野梦岛收取美丽的花，送给尚未回礼的宝可梦。通常回赠 1 个，友好度达到 4 级时回赠 3 个。",
+    "exchangeCount": 10
   }
 ]

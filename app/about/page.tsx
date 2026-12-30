@@ -24,6 +24,9 @@ const AboutPage: FC = () => {
         <p className="text-sm text-gray-500 leading-relaxed">
           {t("aboutDisclaimer")}
         </p>
+        <p className="text-sm text-gray-600 leading-relaxed">
+          {t("footerLicense")}
+        </p>
         <div className="pt-4 border-t border-gray-100 flex flex-wrap gap-4 text-sm">
           <a
             href="https://github.com/silverogic/pokowiki"
@@ -31,16 +34,25 @@ const AboutPage: FC = () => {
             rel="noopener noreferrer"
             className="text-link hover:underline"
           >
-            GitHub Repository
+            GitHub Repository (silverogic/pokowiki)
           </a>
           <span>·</span>
           <a
-            href="https://creativecommons.org/licenses/by-nc-sa/4.0/"
+            href="https://github.com/Xzonn/PokemonPokopiaDatabase"
             target="_blank"
             rel="noopener noreferrer"
             className="text-link hover:underline"
           >
-            CC BY-NC-SA 4.0
+            Upstream: Xzonn/PokemonPokopiaDatabase
+          </a>
+          <span>·</span>
+          <a
+            href="https://www.gnu.org/licenses/gpl-3.0.html"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-link hover:underline"
+          >
+            GNU GPLv3
           </a>
         </div>
       </section>

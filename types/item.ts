@@ -34,6 +34,12 @@ export interface Item {
   cookingEffect?: string | null;
   value: number;
   favorites?: string[];
+  upstreamId?: number;
+  hardness?: {
+    durability: number;
+    rockSmash: string;
+    cut: string;
+  };
   contentSource?: "base" | "free-update" | "event" | "expansion-pass";
   x?: number;
   y?: number;

@@ -5,7 +5,7 @@ import Image from "next/image";
 
 import { PokemonDataByName } from "@/data";
 import { Event } from "@/types";
-import { Link, TableCommonProps, TableTitle } from "@/utils";
+import { Link, TableCommonProps, TableTitle, useI18n } from "@/utils";
 
 import { PokemonIconWithName } from "../pokemon";
 
@@ -15,23 +15,38 @@ const parseDate = (dateStr: string) => {
   return `${date.getFullYear()} 年 ${date.getMonth() + 1} 月 ${date.getDate()} 日`;
 };
 
+const EventTitleCell = ({ row }: { row: Event }) => {
+  const { locale } = useI18n();
+  const displayName = locale === "ko" && row.korean ? row.korean : row.name;
+  return (
+    <div className="flex flex-col gap-1">
+      {row.newsUrl ? (
+        <Link
+          href={row.newsUrl}
+          target="_blank"
+        >
+          {displayName}
+        </Link>
+      ) : (
+        <span>{displayName}</span>
+      )}
+      {row.collectible && (
+        <span className="text-xs text-gray-500">
+          {row.collectible}
+          {row.exchangeCount ? ` · ${row.exchangeCount}종` : ""}
+        </span>
+      )}
+    </div>
+  );
+};
+
 export const EventTableColumns: TableColumnsType<Event> = [
   {
     title: <TableTitle k="name" />,
     dataIndex: "name",
     fixed: "left",
-    width: 160,
-    render: (name: string, row) =>
-      row.newsUrl ? (
-        <Link
-          href={row.newsUrl}
-          target="_blank"
-        >
-          {name}
-        </Link>
-      ) : (
-        name
-      ),
+    width: 180,
+    render: (_name: string, row) => <EventTitleCell row={row} />,
   },
   {
     title: <TableTitle k="image" />,
@@ -42,7 +57,7 @@ export const EventTableColumns: TableColumnsType<Event> = [
       imageUrl ? (
         <Image
           src={imageUrl}
-          alt={row.name}
+          alt={row.korean || row.name}
           width={160}
           height={90}
         />
@@ -52,15 +67,18 @@ export const EventTableColumns: TableColumnsType<Event> = [
     title: <TableTitle k="eventDates" />,
     dataIndex: "dates",
     width: 220,
-    render: (dates: Event["dates"]) => (
-      <div className="flex flex-wrap gap-4 text-center">
-        {dates.map(([start, end], i) => (
-          <div key={i}>
-            {parseDate(start)}～{parseDate(end)}
-          </div>
-        ))}
-      </div>
-    ),
+    render: (dates: Event["dates"]) =>
+      dates.length > 0 ? (
+        <div className="flex flex-wrap gap-4 text-center">
+          {dates.map(([start, end], i) => (
+            <div key={i}>
+              {parseDate(start)}～{parseDate(end)}
+            </div>
+          ))}
+        </div>
+      ) : (
+        <span className="text-xs text-gray-400">TBA</span>
+      ),
   },
   {
     title: <TableTitle k="pokemon" />,
