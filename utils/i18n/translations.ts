@@ -1847,6 +1847,7 @@ export const ITEM_CATEGORY_TRANSLATIONS: Record<string, Record<SupportedLocale, 
   "lost-relics-l": { zh: "遗失物(大)", en: "Lost Relics (L)", ko: "유실물(대)", ja: "落とし物(大)" },
   "lost-relics-s": { zh: "遗失物(小)", en: "Lost Relics (S)", ko: "유실물(소)", ja: "落とし物(小)" },
   fossils: { zh: "化石", en: "Fossils", ko: "화석", ja: "カセキ" },
+  accessories: { zh: "饰品", en: "Accessories", ko: "악세서리", ja: "アクセサリー" },
 };
 
 export const FAVORITE_TRANSLATIONS: Record<string, Record<SupportedLocale, string>> = {
