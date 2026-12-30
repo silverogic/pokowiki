@@ -157,6 +157,12 @@ export const translations = {
     zh: "更多",
     ja: "その他",
   },
+  noResults: {
+    en: "No matching results found",
+    ko: "검색 결과가 없습니다",
+    zh: "没有找到相关结果",
+    ja: "該当する結果が見つかりません",
+  },
   pokemonShort: {
     en: "Dex",
     ko: "도감",

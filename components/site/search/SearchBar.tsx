@@ -8,7 +8,7 @@ import React, { FC, useEffect, useState } from "react";
 
 import { HabitatData, ItemData, NAVIGATION_ITEMS as NAVIGATION_ITEMS_UNFILTERED, PokemonData } from "@/data";
 import { SearchResult } from "@/types";
-import { getPokemonFullId, useI18n } from "@/utils";
+import { Icon, Link, TranslationKey, getPokemonFullId, useI18n } from "@/utils";
 
 import { SearchHabitat } from "./SearchHabitat";
 import { SearchItem } from "./SearchItem";
@@ -16,13 +16,28 @@ import { SearchPokemon } from "./SearchPokemon";
 
 const NAV_ITEMS = [...NAVIGATION_ITEMS_UNFILTERED.filter((item) => item && !item.path.slice(1).includes("/"))];
 
+const NAV_PATH_TO_KEY: Record<string, TranslationKey> = {
+  "/": "home",
+  "/pokemon-list": "pokemonList",
+  "/habitat-list": "habitatList",
+  "/item-list": "itemList",
+  "/cooking": "cookingList",
+  "/dream-islands": "dreamIslandList",
+  "/ditto-moves": "dittoMoves",
+  "/shop-list": "shopList",
+  "/event-list": "eventList",
+  "/walkthrough": "walkthrough",
+  "/community": "community",
+  "/about": "about",
+};
+
 const parseKeywordNumber = (keyword: string) => {
   const number = parseInt(keyword, 10);
   if (number < 0) return NaN;
   return number;
 };
 
-const searchAll = (keyword: string): SearchResult[] => {
+const searchAll = (keyword: string, t: (k: TranslationKey) => string): SearchResult[] => {
   if (!keyword) {
     return [];
   }
@@ -86,7 +101,11 @@ const searchAll = (keyword: string): SearchResult[] => {
   }
 
   if (results.length < 10) {
-    NAV_ITEMS.filter((item) => item.label.includes(keywordParsed))
+    NAV_ITEMS.filter((item) => {
+      const key = NAV_PATH_TO_KEY[item.path];
+      const localized = key ? t(key).toLowerCase() : "";
+      return item.label.toLowerCase().includes(keywordParsed) || localized.includes(keywordParsed) || item.path.toLowerCase().includes(keywordParsed);
+    })
       .slice(0, 10 - results.length)
       .forEach((item) =>
         results.push({
@@ -99,7 +118,7 @@ const searchAll = (keyword: string): SearchResult[] => {
   return results;
 };
 
-const renderSearchResult = (result: SearchResult[], onClick: () => void) => {
+const renderSearchResult = (result: SearchResult[], onClick: () => void, t: (k: TranslationKey) => string) => {
   const { length } = result || {};
 
   if (!result || length === 0) {
@@ -108,7 +127,7 @@ const renderSearchResult = (result: SearchResult[], onClick: () => void) => {
         key="empty"
         className="px-4 py-3 text-gray-500"
       >
-        没有找到相关结果
+        {t("noResults")}
       </div>
     );
   }
@@ -143,6 +162,23 @@ const renderSearchResult = (result: SearchResult[], onClick: () => void) => {
                 onClick={onClick}
               />
             );
+          case "navigation": {
+            const key = NAV_PATH_TO_KEY[data.path];
+            const label = key ? t(key) : data.label;
+            return (
+              <Link
+                key={`n-${data.path}`}
+                href={data.path}
+                onClick={onClick}
+                className="flex items-center gap-2.5 px-4 py-2.5 text-sm text-gray-800 transition-colors hover:bg-gray-50"
+              >
+                <span className="inline-flex h-6 w-6 items-center justify-center">
+                  <Icon name={data.icon} />
+                </span>
+                <span className="font-medium">{label}</span>
+              </Link>
+            );
+          }
           default:
             return null;
         }
@@ -164,7 +200,7 @@ export const SearchBar: FC<IProps> = ({ onClick }) => {
 
   const { run: debounceSearch } = useDebounceFn(
     () => {
-      const result = searchAll(searchKeyword.trim());
+      const result = searchAll(searchKeyword.trim(), t);
       setSearchResult(result);
       setShowSearchResults(true);
     },
@@ -211,10 +247,14 @@ export const SearchBar: FC<IProps> = ({ onClick }) => {
       {/* 搜索结果下拉框 */}
       {showSearchResults ? (
         <div className="search-results">
-          {renderSearchResult(searchResult, () => {
-            handleClearSearch();
-            onClick?.();
-          })}
+          {renderSearchResult(
+            searchResult,
+            () => {
+              handleClearSearch();
+              onClick?.();
+            },
+            t,
+          )}
         </div>
       ) : null}
     </div>
